@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-11-28T08:19:36.792Z",
+    "updatedAt": "2026-11-28T20:30:00.056Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 400,
-      "endIdx": 408,
+      "startIdx": 408,
+      "endIdx": 416,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3632,35 +3632,35 @@
   },
   "Willie Canate": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:42:11.922Z"
+    "erroredAt": "2026-11-28T20:30:16.592Z"
   },
   "Willie Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:42:35.781Z"
+    "erroredAt": "2026-11-28T20:30:38.622Z"
   },
   "Willson Contreras": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:42:59.434Z"
+    "erroredAt": "2026-11-28T20:31:01.126Z"
   },
   "Wilmer Flores": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:43:20.411Z"
+    "erroredAt": "2026-11-28T20:31:23.541Z"
   },
   "Wilmer Font": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:43:41.120Z"
+    "erroredAt": "2026-11-28T20:31:44.094Z"
   },
   "Wilson Alvarez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:44:03.702Z"
+    "erroredAt": "2026-11-28T20:32:05.867Z"
   },
   "Wilson Ramos": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:44:23.835Z"
+    "erroredAt": "2026-11-28T20:32:25.740Z"
   },
   "Wilyer Abreu": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-01T06:44:45.456Z"
+    "erroredAt": "2026-11-28T20:32:47.564Z"
   },
   "Yangervis Solarte": {
     "error": "eBay fetch failed (403)",
