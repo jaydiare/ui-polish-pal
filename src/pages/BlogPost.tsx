@@ -116,7 +116,7 @@ const BlogPost = () => {
         )}
 
         {/* Text sections (facts, predictions, etc.) */}
-        {post.textSections && post.textSections.length > 0 && (
+        {post.type !== "article" && post.textSections && post.textSections.length > 0 && (
           <div className="max-w-3xl mb-12">
             {post.textSections.map((ts, i) => (
               <section key={i} className="mb-10 glass-panel p-6 rounded-xl">

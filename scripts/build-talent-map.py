@@ -33,6 +33,18 @@ out={"_meta":{"source":"venezuelan-bios.json","total":len(players),"active":sum(
  "states":states,
  "cities":[{"city":c,"state":s,"count":n} for (c,s),n in cities.most_common(15)],
  "abroad":[{k:r[k] for k in ("name","city","state","debut","last","active")} for r in sorted(abroad,key=key)]}
+# Map: outline from data/geo/venezuela-outline.geo.json, simple equirectangular projection
+S=50; LON0=-73.6; LAT0=12.5
+def proj(lon,lat): return round((lon-LON0)*S,1), round((LAT0-lat)*S,1)
+geo=json.load(open(root/"data/geo/venezuela-outline.geo.json"))["features"][0]["geometry"]
+polys=geo["coordinates"] if geo["type"]=="MultiPolygon" else [geo["coordinates"]]
+path=""
+for poly in polys:
+    ring=[proj(*pt) for pt in poly[0]]
+    path+="M"+" L".join(f"{x},{y}" for x,y in ring)+"Z "
+CENTER={"Caracas (Distrito Federal)":(-66.90,10.49),"Carabobo":(-68.0,10.18),"Zulia":(-71.64,10.65),"Aragua":(-67.6,10.25),"Lara":(-69.32,10.07),"Anzoátegui":(-64.68,10.13),"Miranda":(-66.4,10.25),"Bolívar":(-63.55,8.12),"Sucre":(-64.18,10.45),"La Guaira (Vargas)":(-66.93,10.6),"Guárico":(-67.35,9.9),"Falcón":(-69.67,11.4),"Monagas":(-63.18,9.75),"Yaracuy":(-68.74,10.34),"Trujillo":(-70.44,9.37),"Portuguesa":(-69.2,9.05),"Barinas":(-70.2,8.62),"Mérida":(-71.15,8.6),"Táchira":(-72.23,7.77),"Cojedes":(-68.58,9.66),"Apure":(-67.47,7.89),"Nueva Esparta":(-63.85,11.0),"Delta Amacuro":(-62.05,9.06),"Amazonas":(-67.62,5.66)}
+out["map"]={"width":round((-59.4-LON0)*S),"height":round((LAT0-0.4)*S),"path":path.strip(),
+  "points":[{"state":st["state"],"count":st["count"],"x":proj(*CENTER[st["state"]])[0],"y":proj(*CENTER[st["state"]])[1]} for st in states if st["state"] in CENTER]}
 json.dump(out,open(root/"public/data/venezuela-talent-map.json","w"),ensure_ascii=False,indent=1)
 print(out["_meta"]); print([(s["state"],s["count"],s["active"],s["recent"]) for s in states[:12]]); print(out["cities"][:12]); print([a["name"]+"/"+a["state"] for a in out["abroad"]])
 for s in states[:10]: print(s["state"], [p["name"] for p in s["players"][:6]])

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { buildEbaySearchUrl } from "@/lib/vzla-helpers";
 
@@ -7,7 +8,10 @@ interface TalentMap {
   _meta: { total: number; active: number; recent: number };
   states: TalentState[];
   cities: { city: string; state: string; count: number }[];
+  map?: { width: number; height: number; path: string; points: { state: string; count: number; x: number; y: number }[] };
 }
+
+const slugify = (s: string) => "tm-" + s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-");
 
 function PlayerLink({ p }: { p: TalentPlayer }) {
   return (
@@ -23,6 +27,7 @@ function PlayerLink({ p }: { p: TalentPlayer }) {
 }
 
 export default function BlogTalentMap() {
+  const [selected, setSelected] = useState<string | null>(null);
   const { data, isLoading, isError } = useQuery({
     queryKey: ["venezuela-talent-map"],
     queryFn: async () => {
@@ -38,8 +43,52 @@ export default function BlogTalentMap() {
   const top = data.states.slice(0, 10);
   const max = top[0]?.count || 1;
 
+  const map = data.map;
+  const sel = selected ? data.states.find((s) => s.state === selected) : null;
+  const mapMax = map ? Math.max(...map.points.map((p) => p.count)) : 1;
+
   return (
     <div className="max-w-3xl mb-12 space-y-10">
+      {map && (
+        <section className="glass-panel p-6 rounded-xl" aria-labelledby="tm-map">
+          <h2 id="tm-map" className="text-lg font-display font-bold text-flag-gradient mb-1">Interactive Talent Map</h2>
+          <p className="text-sm text-muted-foreground mb-4">Bigger dots mean more MLB players. Tap a dot to see the state, then open its player list.</p>
+          <svg viewBox={`0 0 ${map.width} ${map.height}`} className="w-full h-auto" role="group" aria-label="Map of Venezuela with MLB players by state">
+            <path d={map.path} className="fill-muted/40 stroke-border" strokeWidth={2} />
+            {[...map.points].sort((a, b) => b.count - a.count).map((p) => {
+              const r = 6 + Math.sqrt(p.count / mapMax) * 30;
+              const active = selected === p.state;
+              return (
+                <g
+                  key={p.state}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`${p.state}: ${p.count} players`}
+                  aria-pressed={active}
+                  className="cursor-pointer focus:outline-none"
+                  onClick={() => setSelected(active ? null : p.state)}
+                  onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setSelected(active ? null : p.state); } }}
+                >
+                  <circle cx={p.x} cy={p.y} r={r} className={active ? "fill-vzla-yellow stroke-foreground" : "fill-vzla-yellow/60 stroke-vzla-yellow"} strokeWidth={active ? 3 : 1.5} />
+                  {p.count >= 20 && <text x={p.x} y={p.y + 5} textAnchor="middle" className="fill-background font-bold pointer-events-none" fontSize={16}>{p.count}</text>}
+                </g>
+              );
+            })}
+          </svg>
+          <div className="mt-4 min-h-[3rem] text-sm" aria-live="polite">
+            {sel ? (
+              <p>
+                <span className="font-semibold text-foreground">{sel.state}</span>
+                <span className="text-muted-foreground">: {sel.count} MLB players, {sel.active} active, {sel.recent} debuts since 2021. Main cities: {sel.topCities.join(", ")}. </span>
+                <a href={`#${slugify(sel.state)}`} className="text-vzla-yellow font-semibold no-underline hover:underline">See the players</a>
+              </p>
+            ) : (
+              <p className="text-muted-foreground">No state selected.</p>
+            )}
+          </div>
+        </section>
+      )}
+
       <section className="glass-panel p-6 rounded-xl" aria-labelledby="tm-states">
         <h2 id="tm-states" className="text-lg font-display font-bold text-flag-gradient mb-4">Top 10 States by MLB Players Produced</h2>
         <div className="overflow-x-auto">
@@ -89,11 +138,11 @@ export default function BlogTalentMap() {
         <h2 id="tm-who" className="text-xl font-display font-bold text-flag-gradient mb-2">Who Are They? Region by Region</h2>
         <p className="text-sm text-muted-foreground mb-6">Tap any name to see that player's cards on eBay.</p>
         <div className="space-y-6">
-          {top.map((s) => {
+          {data.states.filter((s) => s.count >= 1).map((s) => {
             const notable = s.players.slice(0, 8);
             const active = s.players.filter((p) => p.active);
             return (
-              <article key={s.state} className="glass-panel p-6 rounded-xl">
+              <article key={s.state} id={slugify(s.state)} className="glass-panel p-6 rounded-xl scroll-mt-24">
                 <h3 className="text-base font-display font-bold text-foreground mb-3">{s.state} · {s.count} players</h3>
                 <p className="text-xs uppercase tracking-wide text-muted-foreground mb-2">Longest MLB careers</p>
                 <ul className="text-sm leading-7 mb-4 p-0 list-none">
