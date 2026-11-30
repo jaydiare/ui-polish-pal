@@ -15,6 +15,7 @@ import type { Athlete } from "@/data/athletes";
 
 const BlogDataTable = lazy(() => import("@/components/BlogDataTable"));
 const BlogShowRanking = lazy(() => import("@/components/BlogShowRanking"));
+const VISIBILITY_HEADING = "Player Visibility: Talent Has to Be Seen";
 const BlogTalentMap = lazy(() => import("@/components/BlogTalentMap"));
 const TALENT_MAP_SLUG = "venezuela-mlb-talent-map-scouting";
 
@@ -134,7 +135,7 @@ const BlogPost = () => {
 
         {post.type === "article" ? (
           <div className="max-w-3xl mb-12">
-            {post.textSections?.map((ts, i) => (
+            {post.textSections?.map((ts, i) => ts.heading === VISIBILITY_HEADING && post.slug === TALENT_MAP_SLUG ? null : (
               <section key={i}>
                 <div className="mb-10 glass-panel p-6 rounded-xl">
                   <h2 className="text-lg font-display font-bold text-flag-gradient mb-4">{ts.heading}</h2>
@@ -147,7 +148,17 @@ const BlogPost = () => {
                 {i === 1 && <AdSenseInArticle />}
                 {post.slug === TALENT_MAP_SLUG && i === 0 && (
                   <Suspense fallback={<p className="text-muted-foreground text-center py-8">Loading talent map…</p>}>
-                    <BlogTalentMap />
+                    <BlogTalentMap afterCities={(() => {
+                      const v = post.textSections?.find((t) => t.heading === VISIBILITY_HEADING);
+                      return v ? (
+                        <div className="glass-panel p-6 rounded-xl">
+                          <h2 className="text-lg font-display font-bold text-flag-gradient mb-4">{v.heading}</h2>
+                          {v.paragraphs.map((p, j) => (
+                            <p key={j} className="text-foreground/80 text-sm leading-7 text-justify mb-4 last:mb-0">{renderLinkedText(p)}</p>
+                          ))}
+                        </div>
+                      ) : null;
+                    })()} />
                   </Suspense>
                 )}
               </section>

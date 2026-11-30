@@ -1,3 +1,4 @@
+import type React from "react";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { buildEbaySearchUrl } from "@/lib/vzla-helpers";
@@ -26,7 +27,7 @@ function PlayerLink({ p }: { p: TalentPlayer }) {
   );
 }
 
-export default function BlogTalentMap() {
+export default function BlogTalentMap({ afterCities }: { afterCities?: React.ReactNode } = {}) {
   const [selected, setSelected] = useState<string | null>(null);
   const { data, isLoading, isError } = useQuery({
     queryKey: ["venezuela-talent-map"],
@@ -133,6 +134,8 @@ export default function BlogTalentMap() {
           ))}
         </ol>
       </section>
+
+      {afterCities}
 
       <section aria-labelledby="tm-who">
         <h2 id="tm-who" className="text-xl font-display font-bold text-flag-gradient mb-2">Who Are They? Region by Region</h2>
