@@ -14,7 +14,7 @@ for pid,p in bios.items():
     rec["seasons"]=(rec["last"]-rec["debut"]+1) if rec["debut"] and rec["last"] else 1
     rec["active"]=bool(rec["last"] and rec["last"]>=2025)
     st=p.get("birthState") or ""
-    st={"Caradobo":"Carabobo"}.get(st,st)
+    st={"Caradobo":"Carabobo","Valdez":"Sucre"}.get(st,st)  # Valdez = Guiria municipality, Sucre
     if st not in VE_STATES and st!="Lima": continue  # unknown/unparsed birthplace
     if st in VE_STATES: rec["state"]=PRETTY.get(st,st); players.append(rec)
     else: rec["state"]=st; abroad.append(rec)

@@ -1,9 +1,9 @@
 {
  "_meta": {
   "source": "venezuelan-bios.json",
-  "total": 523,
-  "active": 91,
-  "recent": 73
+  "total": 524,
+  "active": 92,
+  "recent": 74
  },
  "states": [
   {
@@ -3463,9 +3463,9 @@
   },
   {
    "state": "Sucre",
-   "count": 23,
-   "active": 3,
-   "recent": 5,
+   "count": 24,
+   "active": 4,
+   "recent": 6,
    "topCities": [
     "Cumaná",
     "Guiria",
@@ -3543,6 +3543,14 @@
      "last": 1985,
      "hof": false,
      "active": false
+    },
+    {
+     "name": "Jose Azocar",
+     "city": "Guiria",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
     },
     {
      "name": "Jose Butto",
