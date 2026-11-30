@@ -1,0 +1,4568 @@
+{
+ "_meta": {
+  "source": "venezuelan-bios.json",
+  "total": 523,
+  "active": 91,
+  "recent": 73
+ },
+ "states": [
+  {
+   "state": "Caracas (Distrito Federal)",
+   "count": 78,
+   "active": 7,
+   "recent": 8,
+   "topCities": [
+    "Caracas",
+    "Libertador"
+   ],
+   "players": [
+    {
+     "name": "Omar Vizquel",
+     "city": "Caracas",
+     "debut": 1989,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andres Galarraga",
+     "city": "Caracas",
+     "debut": 1985,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Henry Blanco",
+     "city": "Caracas",
+     "debut": 1997,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Francisco Rodriguez",
+     "city": "Caracas",
+     "debut": 2002,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Freddy Garcia",
+     "city": "Caracas",
+     "debut": 1999,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Magglio Ordonez",
+     "city": "Caracas",
+     "debut": 1997,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Hernandez",
+     "city": "Caracas",
+     "debut": 1999,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Sojo",
+     "city": "Caracas",
+     "debut": 1990,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Dioner Navarro",
+     "city": "Caracas",
+     "debut": 2004,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Franklin Gutierrez",
+     "city": "Caracas",
+     "debut": 2005,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Miguel Montero",
+     "city": "Caracas",
+     "debut": 2006,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yorvit Torrealba",
+     "city": "Caracas",
+     "debut": 2001,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cesar Tovar",
+     "city": "Caracas",
+     "debut": 1965,
+     "last": 1976,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jorge Velandia",
+     "city": "Caracas",
+     "debut": 1997,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Carrasquel",
+     "city": "Caracas",
+     "debut": 1939,
+     "last": 1949,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Pulido",
+     "city": "Caracas",
+     "debut": 1994,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gregor Blanco",
+     "city": "Caracas",
+     "debut": 2008,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ugueth Urbina",
+     "city": "Caracas",
+     "debut": 1995,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Chico Carrasquel",
+     "city": "Caracas",
+     "debut": 1950,
+     "last": 1959,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jeanmar Gomez",
+     "city": "Caracas",
+     "debut": 2010,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Avilan",
+     "city": "Caracas",
+     "debut": 2012,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gregory Infante",
+     "city": "Caracas",
+     "debut": 2010,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gus Polidor",
+     "city": "Caracas",
+     "debut": 1985,
+     "last": 1993,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jorge Julio",
+     "city": "Caracas",
+     "debut": 2001,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Richard Hidalgo",
+     "city": "Caracas",
+     "debut": 1997,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gleyber Torres",
+     "city": "Caracas",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Guillorme",
+     "city": "Caracas",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Miguel Socolovich",
+     "city": "Caracas",
+     "debut": 2012,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ronald Torreyes",
+     "city": "Libertador",
+     "debut": 2015,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Harold Castro",
+     "city": "Caracas",
+     "debut": 2018,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Mijares",
+     "city": "Caracas",
+     "debut": 2008,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Orber Moreno",
+     "city": "Caracas",
+     "debut": 1999,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Pedro Avila",
+     "city": "Caracas",
+     "debut": 2019,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edward Olivares",
+     "city": "Caracas",
+     "debut": 2020,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gus Gil",
+     "city": "Caracas",
+     "debut": 1967,
+     "last": 1971,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ossie Blanco",
+     "city": "Caracas",
+     "debut": 1970,
+     "last": 1974,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Guzman",
+     "city": "Caracas",
+     "debut": 2006,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edubray Ramos",
+     "city": "Caracas",
+     "debut": 2016,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Franklin Barreto",
+     "city": "Caracas",
+     "debut": 2017,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Lino Urdaneta",
+     "city": "Caracas",
+     "debut": 2004,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Roberto Rodriguez",
+     "city": "Caracas",
+     "debut": 1967,
+     "last": 1970,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Ramirez",
+     "city": "Caracas",
+     "debut": 1998,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anderson Machado",
+     "city": "Caracas",
+     "debut": 2003,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andruw Monasterio",
+     "city": "Caracas",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Anthony Castro",
+     "city": "Caracas",
+     "debut": 2020,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Brayan Rocchio",
+     "city": "Caracas",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Elio Chacon",
+     "city": "Caracas",
+     "debut": 1960,
+     "last": 1962,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Humberto Arteaga",
+     "city": "Caracas",
+     "debut": 2019,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Briceno",
+     "city": "Caracas",
+     "debut": 2018,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Yepez",
+     "city": "Caracas",
+     "debut": 2022,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Miguel Garcia",
+     "city": "Caracas",
+     "debut": 1987,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Tony Alvarez",
+     "city": "Caracas",
+     "debut": 2002,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "William Cuevas",
+     "city": "Caracas",
+     "debut": 2016,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Prieto",
+     "city": "Caracas",
+     "debut": 2003,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Hernandez",
+     "city": "Caracas",
+     "debut": 1999,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Torres",
+     "city": "Caracas",
+     "debut": 2016,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Ugueto",
+     "city": "Caracas",
+     "debut": 2002,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luisangel Acuna",
+     "city": "Caracas",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Max Castillo",
+     "city": "Caracas",
+     "debut": 2022,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Cabrera",
+     "city": "Caracas",
+     "debut": 2015,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alejandro Freire",
+     "city": "Caracas",
+     "debut": 2005,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alejandro Machado",
+     "city": "Caracas",
+     "debut": 2005,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Pacheco",
+     "city": "Caracas",
+     "debut": 1996,
+     "last": 1996,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anderson Espinoza",
+     "city": "Caracas",
+     "debut": 2022,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Mendez",
+     "city": "Caracas",
+     "debut": 2003,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Subero",
+     "city": "Caracas",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduardo Villacis",
+     "city": "Caracas",
+     "debut": 2004,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwar Colina",
+     "city": "Caracas",
+     "debut": 2020,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwin Moscoso",
+     "city": "Caracas",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Harvey Garcia",
+     "city": "Caracas",
+     "debut": 2007,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Joe Ortiz",
+     "city": "Caracas",
+     "debut": 2013,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Alguacil",
+     "city": "Caracas",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Castillo",
+     "city": "Caracas",
+     "debut": 1994,
+     "last": 1994,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Liu Rodriguez",
+     "city": "Caracas",
+     "debut": 1999,
+     "last": 1999,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luinder Avila",
+     "city": "Caracas",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Manny Gonzalez",
+     "city": "Caracas",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Maximo Acosta",
+     "city": "Caracas",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Miguel Perez",
+     "city": "Caracas",
+     "debut": 2005,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Carabobo",
+   "count": 74,
+   "active": 18,
+   "recent": 7,
+   "topCities": [
+    "Valencia",
+    "Puerto Cabello",
+    "Guacara"
+   ],
+   "players": [
+    {
+     "name": "Felix Hernandez",
+     "city": "Valencia",
+     "debut": 2005,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Altuve",
+     "city": "Puerto Cabello",
+     "debut": 2011,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Salvador Perez",
+     "city": "Valencia",
+     "debut": 2011,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alvaro Espinoza",
+     "city": "Valencia",
+     "debut": 1984,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andres Blanco",
+     "city": "Urama",
+     "debut": 2004,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Endy Chavez",
+     "city": "Valencia",
+     "debut": 2001,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Pablo Sandoval",
+     "city": "Puerto Cabello",
+     "debut": 2008,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Raul Chavez",
+     "city": "Valencia",
+     "debut": 1996,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Francisco Cervelli",
+     "city": "Valencia",
+     "debut": 2008,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilmer Flores",
+     "city": "Valencia",
+     "debut": 2013,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Zambrano",
+     "city": "Puerto Cabello",
+     "debut": 2001,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edward Mujica",
+     "city": "Valencia",
+     "debut": 2006,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilson Ramos",
+     "city": "Valencia",
+     "debut": 2010,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "David Peralta",
+     "city": "Valencia",
+     "debut": 2014,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduardo Rodriguez",
+     "city": "Valencia",
+     "debut": 2015,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Roger Cedeno",
+     "city": "Valencia",
+     "debut": 1995,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cesar Hernandez",
+     "city": "Valencia",
+     "debut": 2013,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ronny Cedeno",
+     "city": "Puerto Cabello",
+     "debut": 2005,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Willson Contreras",
+     "city": "Puerto Cabello",
+     "debut": 2016,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Antonio Senzatela",
+     "city": "Valencia",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Perez",
+     "city": "Valencia",
+     "debut": 2015,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Ruiz",
+     "city": "Guacara",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Torrens",
+     "city": "Valencia",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Robert Machado",
+     "city": "Puerto Cabello",
+     "debut": 1996,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Castillo",
+     "city": "Valencia",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Remy Hermoso",
+     "city": "Puerto Cabello",
+     "debut": 1967,
+     "last": 1974,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ricardo Pinto",
+     "city": "Guacara",
+     "debut": 2017,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andres Machado",
+     "city": "Urama",
+     "debut": 2017,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Henderson Alvarez",
+     "city": "Valencia",
+     "debut": 2011,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Suarez",
+     "city": "Naguanagua",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Rengifo",
+     "city": "Naguanagua",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Thairo Estrada",
+     "city": "Bejuma",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alex Escobar",
+     "city": "Valencia",
+     "debut": 2001,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Bruce Rondon",
+     "city": "Valencia",
+     "debut": 2013,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Felix Doubront",
+     "city": "Puerto Cabello",
+     "debut": 2010,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Keibert Ruiz",
+     "city": "Valencia",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Renato Nunez",
+     "city": "Valencia",
+     "debut": 2016,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "William Contreras",
+     "city": "Puerto Cabello",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Yangervis Solarte",
+     "city": "Valencia",
+     "debut": 2014,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Torres",
+     "city": "Valencia",
+     "debut": 2011,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Breyvic Valera",
+     "city": "Montalban",
+     "debut": 2017,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Fernando Nieve",
+     "city": "Puerto Cabello",
+     "debut": 2006,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Montero",
+     "city": "Guacara",
+     "debut": 2011,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jhonathan Diaz",
+     "city": "Valencia",
+     "debut": 2021,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Nieves",
+     "city": "Guacara",
+     "debut": 1998,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Hernandez",
+     "city": "Guacara",
+     "debut": 2001,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Felix Escalona",
+     "city": "Puerto Cabello",
+     "debut": 2002,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Josmil Pinto",
+     "city": "Valencia",
+     "debut": 2013,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ruben Quevedo",
+     "city": "Valencia",
+     "debut": 2000,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yohander Mendez",
+     "city": "Valencia",
+     "debut": 2016,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Al Pedrique",
+     "city": "Valencia",
+     "debut": 1987,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Horacio Estrada",
+     "city": "San Joaquin",
+     "debut": 1999,
+     "last": 2001,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Livan Soto",
+     "city": "Valencia",
+     "debut": 2022,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yoervis Medina",
+     "city": "Puerto Cabello",
+     "debut": 2013,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anthony Molina",
+     "city": "San Joaquin",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Perez",
+     "city": "Valencia",
+     "debut": 2022,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jorge Barrosa",
+     "city": "Puerto Cabello",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Nivaldo Rodriguez",
+     "city": "Naguanagua",
+     "debut": 2020,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alvin Colina",
+     "city": "Puerto Cabello",
+     "debut": 2006,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgar Ibarra",
+     "city": "Valencia",
+     "debut": 2015,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Enmanuel De Jesus",
+     "city": "Valencia",
+     "debut": 2023,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ivan Ochoa",
+     "city": "Guacara",
+     "debut": 2008,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jorbit Vivas",
+     "city": "Puerto Cabello",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Mujica",
+     "city": "Valencia",
+     "debut": 2020,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Ramirez",
+     "city": "Valencia",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Mauricio Robles",
+     "city": "Valencia",
+     "debut": 2013,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Mauro Zarate",
+     "city": "Valencia",
+     "debut": 2007,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Melvin Dorta",
+     "city": "Valencia",
+     "debut": 2006,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omar Lopez",
+     "city": "Valencia",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oswaldo Peraza",
+     "city": "Puerto Cabello",
+     "debut": 1988,
+     "last": 1988,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Castro",
+     "city": "Valencia",
+     "debut": 2004,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ricardo Sanchez",
+     "city": "Puerto Cabello",
+     "debut": 2020,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilking Rodriguez",
+     "city": "Puerto Cabello",
+     "debut": 2014,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "William Bergolla",
+     "city": "Naguanagua",
+     "debut": 2005,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Zulia",
+   "count": 67,
+   "active": 10,
+   "recent": 7,
+   "topCities": [
+    "Maracaibo",
+    "Cabimas",
+    "Santa Barbara"
+   ],
+   "players": [
+    {
+     "name": "Luis Aparicio",
+     "city": "Maracaibo",
+     "debut": 1956,
+     "last": 1973,
+     "hof": true,
+     "active": false
+    },
+    {
+     "name": "Vic Davalillo",
+     "city": "Cabimas",
+     "debut": 1963,
+     "last": 1980,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilson Alvarez",
+     "city": "Maracaibo",
+     "debut": 1989,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yusmeiro Petit",
+     "city": "Maracaibo",
+     "debut": 2006,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jhoulys Chacin",
+     "city": "Maracaibo",
+     "debut": 2009,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Sandy Leon",
+     "city": "Maracaibo",
+     "debut": 2012,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Gerardo Parra",
+     "city": "Santa Barbara",
+     "debut": 2009,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Gonzalez",
+     "city": "Maracaibo",
+     "debut": 2008,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Humberto Quintero",
+     "city": "Maracaibo",
+     "debut": 2003,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eddie Perez",
+     "city": "Ciudad Ojeda",
+     "debut": 1995,
+     "last": 2005,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Elias Diaz",
+     "city": "Maracaibo",
+     "debut": 2015,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Guillermo Quiroz",
+     "city": "Maracaibo",
+     "debut": 2004,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Valbuena",
+     "city": "Caja Seca",
+     "debut": 2008,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omar Daal",
+     "city": "Maracaibo",
+     "debut": 1993,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Geremi Gonzalez",
+     "city": "Maracaibo",
+     "debut": 1997,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Rincon",
+     "city": "Maracaibo",
+     "debut": 2001,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Ordaz",
+     "city": "Maracaibo",
+     "debut": 1997,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rougned Odor",
+     "city": "Maracaibo",
+     "debut": 2014,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ender Inciarte",
+     "city": "Maracaibo",
+     "debut": 2014,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Alvarado",
+     "city": "Maracaibo",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Silvino Bracho",
+     "city": "Maracaibo",
+     "debut": 2015,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jonathan Herrera",
+     "city": "Maracaibo",
+     "debut": 2008,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Odubel Herrera",
+     "city": "San Jose",
+     "debut": 2015,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Pablo Lopez",
+     "city": "Cabimas",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alberto Gonzalez",
+     "city": "Maracaibo",
+     "debut": 2007,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Maldonado",
+     "city": "Maracaibo",
+     "debut": 2006,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gustavo Chacin",
+     "city": "Maracaibo",
+     "debut": 2004,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Monzant",
+     "city": "Maracaibo",
+     "debut": 1954,
+     "last": 1960,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yonny Chirinos",
+     "city": "Bachaquero",
+     "debut": 2018,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Henry Rodriguez",
+     "city": "Santa Barbara",
+     "debut": 2009,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Adrian Sanchez",
+     "city": "Maracaibo",
+     "debut": 2017,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Darwin Cubillan",
+     "city": "Bobures",
+     "debut": 2000,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yohel Pozo",
+     "city": "Maracaibo",
+     "debut": 2021,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "J.C. Boscan",
+     "city": "Maracaibo",
+     "debut": 2010,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Johnny Paredes",
+     "city": "Maracaibo",
+     "debut": 1988,
+     "last": 1991,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Herrera",
+     "city": "San Lorenzo",
+     "debut": 1967,
+     "last": 1970,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Bravo",
+     "city": "Maracaibo",
+     "debut": 1969,
+     "last": 1971,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Ortega",
+     "city": "Caja Seca",
+     "debut": 2012,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Julio Machado",
+     "city": "San Carlos del Zulia",
+     "debut": 1989,
+     "last": 1991,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Miguel Yajure",
+     "city": "Cabimas",
+     "debut": 2020,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilyer Abreu",
+     "city": "Maracaibo",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alex Herrera",
+     "city": "Maracaibo",
+     "debut": 2002,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Romero",
+     "city": "Maracaibo",
+     "debut": 2008,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eddie Zambrano",
+     "city": "Maracaibo",
+     "debut": 1993,
+     "last": 1994,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Elvis Araujo",
+     "city": "Maracaibo",
+     "debut": 2015,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gabriel Moya",
+     "city": "Cabimas",
+     "debut": 2017,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jackson Chourio",
+     "city": "Maracaibo",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Godoy",
+     "city": "Maracaibo",
+     "debut": 2021,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Contreras",
+     "city": "Maracaibo",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alex Delgado",
+     "city": "Palmarejo",
+     "debut": 1996,
+     "last": 1996,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Arcenio Leon",
+     "city": "Maracaibo",
+     "debut": 2017,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Valderrama",
+     "city": "Bachaquero",
+     "debut": 2003,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Danny Leon",
+     "city": "La Concepcion",
+     "debut": 1992,
+     "last": 1992,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "David Arrieta",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwar Gonzalez",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwin Moreno",
+     "city": "El Mojan",
+     "debut": 2009,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eider Torres",
+     "city": "Maracaibo",
+     "debut": 2008,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Engelb Vielma",
+     "city": "Maracaibo",
+     "debut": 2018,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Morillo",
+     "city": "Maracaibo",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Kenedy Corona",
+     "city": "Maracaibo",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Leonel Carrion",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omer Munoz",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rolando Valles",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rouglas Odor",
+     "city": "Maracaibo",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilfredo Boscan",
+     "city": "Maracaibo",
+     "debut": 2016,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Willie Canate",
+     "city": "Bobures",
+     "debut": 1993,
+     "last": 1993,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yo-Yo Davalillo",
+     "city": "Cabimas",
+     "debut": 1953,
+     "last": 1953,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Aragua",
+   "count": 63,
+   "active": 11,
+   "recent": 14,
+   "topCities": [
+    "Maracay",
+    "Villa de Cura",
+    "Cagua"
+   ],
+   "players": [
+    {
+     "name": "Miguel Cabrera",
+     "city": "Maracay",
+     "debut": 2003,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Bobby Abreu",
+     "city": "Maracay",
+     "debut": 1996,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Dave Concepcion",
+     "city": "Ocumare de la Costa",
+     "debut": 1970,
+     "last": 1988,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Gonzalez",
+     "city": "Cagua",
+     "debut": 1998,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anibal Sanchez",
+     "city": "Maracay",
+     "debut": 2006,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Elvis Andrus",
+     "city": "Maracay",
+     "debut": 2009,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Guillen",
+     "city": "Maracay",
+     "debut": 1998,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Martin Prado",
+     "city": "Maracay",
+     "debut": 2006,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduardo Escobar",
+     "city": "Villa de Cura",
+     "debut": 2011,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rich Garces",
+     "city": "Maracay",
+     "debut": 1990,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alberto Callaspo",
+     "city": "Maracay",
+     "debut": 2006,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Hernan Perez",
+     "city": "Aragua",
+     "debut": 2012,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Aguilar",
+     "city": "Maracay",
+     "debut": 2014,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omar Narvaez",
+     "city": "Maracay",
+     "debut": 2016,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Ray Olmedo",
+     "city": "Maracay",
+     "debut": 2003,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oscar Salazar",
+     "city": "Maracay",
+     "debut": 2002,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yolmer Sanchez",
+     "city": "Maracay",
+     "debut": 2014,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Manny Sarmiento",
+     "city": "Cagua",
+     "debut": 1976,
+     "last": 1983,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wiki Gonzalez",
+     "city": "Aragua",
+     "debut": 1999,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Hector Sanchez",
+     "city": "Maracay",
+     "debut": 2011,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ronald Belisario",
+     "city": "Maracay",
+     "debut": 2009,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Rondon",
+     "city": "Villa de Cura",
+     "debut": 2016,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduard Bazardo",
+     "city": "Maracay",
+     "debut": 2021,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Guillermo Moscoso",
+     "city": "Maracay",
+     "debut": 2009,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Ascanio",
+     "city": "Maracay",
+     "debut": 2007,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oswaldo Navarro",
+     "city": "Villa de Cura",
+     "debut": 2006,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Sebastian Rivero",
+     "city": "Maracay",
+     "debut": 2021,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Yonathan Daza",
+     "city": "Maracay",
+     "debut": 2019,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yorman Bazardo",
+     "city": "Maracay",
+     "debut": 2005,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ezequiel Tovar",
+     "city": "Maracay",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Gabriel Arias",
+     "city": "La Victoria",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Juan Graterol",
+     "city": "Maracay",
+     "debut": 2016,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Lester Oliveros",
+     "city": "Maracay",
+     "debut": 2011,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduardo Sanchez",
+     "city": "Maracay",
+     "debut": 2011,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Gonzalez",
+     "city": "Maracay",
+     "debut": 2004,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rene Pinto",
+     "city": "Maracay",
+     "debut": 2022,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Narvaez",
+     "city": "Maracay",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Henry Rodriguez",
+     "city": "Maracay",
+     "debut": 2012,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Javier Sanoja",
+     "city": "Maracay",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Kervin Castro",
+     "city": "Maracay",
+     "debut": 2021,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Leo Rivas",
+     "city": "Maracay",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Pedro Pages",
+     "city": "Maracay",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Ramon Ramirez",
+     "city": "Cagua",
+     "debut": 2008,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ricardo Rodriguez",
+     "city": "Maracay",
+     "debut": 2017,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rosman Garcia",
+     "city": "Maracay",
+     "debut": 2003,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yohan Pino",
+     "city": "Turmero",
+     "debut": 2014,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alejandro Chacin",
+     "city": "Maracay",
+     "debut": 2017,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Nesbitt",
+     "city": "Maracay",
+     "debut": 2015,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Sanabria",
+     "city": "La Victoria",
+     "debut": 2020,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Tocci",
+     "city": "Maracay",
+     "debut": 2018,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Dilson Torres",
+     "city": "Maracay",
+     "debut": 1995,
+     "last": 1995,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Israel Pineda",
+     "city": "Maracay",
+     "debut": 2022,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Delgado",
+     "city": "Maracay",
+     "debut": 2008,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jobel Jimenez",
+     "city": "Maracay",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luarbert Arias",
+     "city": "Maracay",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Madero",
+     "city": "Maracay",
+     "debut": 2021,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Osmer Morales",
+     "city": "Villa de Cura",
+     "debut": 2018,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Borrega",
+     "city": "Maracay",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ronald Herrera",
+     "city": "Maracay",
+     "debut": 2017,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rudy Hernandez",
+     "city": "Turmero",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Victor Garate",
+     "city": "Maracay",
+     "debut": 2009,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wikelman Gonzalez",
+     "city": "Maracay",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Yorman Rodriguez",
+     "city": "Ocumare de la Costa",
+     "debut": 2014,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Lara",
+   "count": 43,
+   "active": 7,
+   "recent": 6,
+   "topCities": [
+    "Barquisimeto",
+    "Carora",
+    "Quibor"
+   ],
+   "players": [
+    {
+     "name": "Carlos Carrasco",
+     "city": "Barquisimeto",
+     "debut": 2009,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Tomas Perez",
+     "city": "Barquisimeto",
+     "debut": 1995,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cesar Izturis",
+     "city": "Barquisimeto",
+     "debut": 2001,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Manny Pina",
+     "city": "Barquisimeto",
+     "debut": 2011,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Maicer Izturis",
+     "city": "Barquisimeto",
+     "debut": 2004,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Tony Castillo",
+     "city": "Quibor",
+     "debut": 1988,
+     "last": 1998,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Hernan Iribarren",
+     "city": "Barquisimeto",
+     "debut": 2008,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juniel Querecuto",
+     "city": "Barquisimeto",
+     "debut": 2016,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ranger Suarez",
+     "city": "Carora",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Ali Sanchez",
+     "city": "Carora",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Andres Gimenez",
+     "city": "Barquisimeto",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Hernandez",
+     "city": "Quibor",
+     "debut": 2007,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Leal",
+     "city": "Barquisimeto",
+     "debut": 1980,
+     "last": 1985,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Pablo Torrealba",
+     "city": "Barquisimeto",
+     "debut": 1975,
+     "last": 1979,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alexis Infante",
+     "city": "Barquisimeto",
+     "debut": 1987,
+     "last": 1990,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gabriel Moreno",
+     "city": "Barquisimeto",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Josh Barfield",
+     "city": "Barquisimeto",
+     "debut": 2006,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oswald Peraza",
+     "city": "Barquisimeto",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Pedro Castellano",
+     "city": "Barquisimeto",
+     "debut": 1993,
+     "last": 1996,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Romulo Sanchez",
+     "city": "Carora",
+     "debut": 2007,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Asuaje",
+     "city": "Barquisimeto",
+     "debut": 2016,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Diego Castillo",
+     "city": "Barquisimeto",
+     "debut": 2022,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Donaldo Mendez",
+     "city": "Barquisimeto",
+     "debut": 2001,
+     "last": 2003,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwin Hurtado",
+     "city": "Barquisimeto",
+     "debut": 1995,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Everson Pereira",
+     "city": "Cabudare",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Guillermo Rodriguez",
+     "city": "Barquisimeto",
+     "debut": 2007,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Max Ramirez",
+     "city": "Barquisimeto",
+     "debut": 2008,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Pedro Hernandez",
+     "city": "Barquisimeto",
+     "debut": 2012,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Sergio Escalona",
+     "city": "El Tocuyo",
+     "debut": 2009,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Danny Sandoval",
+     "city": "Barquisimeto",
+     "debut": 2005,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Steve Torrealba",
+     "city": "Barquisimeto",
+     "debut": 2001,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Beiker Graterol",
+     "city": "Barquisimeto",
+     "debut": 1999,
+     "last": 1999,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Mendoza",
+     "city": "Barquisimeto",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Rivero",
+     "city": "Barquisimeto",
+     "debut": 2014,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Torres",
+     "city": "Barquisimeto",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eddy Diaz",
+     "city": "Barquisimeto",
+     "debut": 1997,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgar Caceres",
+     "city": "Barquisimeto",
+     "debut": 1995,
+     "last": 1995,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Guilder Rodriguez",
+     "city": "Barquisimeto",
+     "debut": 2014,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jermaine Palacios",
+     "city": "Barquisimeto",
+     "debut": 2022,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Navas",
+     "city": "La Guaira",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Antonio Jimenez",
+     "city": "Bobare",
+     "debut": 2012,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Oviedo",
+     "city": "Barquisimeto",
+     "debut": 2021,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Willie Martinez",
+     "city": "Barquisimeto",
+     "debut": 2000,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Anzoátegui",
+   "count": 34,
+   "active": 1,
+   "recent": 0,
+   "topCities": [
+    "Barcelona",
+    "El Tigre",
+    "Anaco"
+   ],
+   "players": [
+    {
+     "name": "Miguel Cairo",
+     "city": "Anaco",
+     "debut": 1996,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Asdrubal Cabrera",
+     "city": "Puerto la Cruz",
+     "debut": 2007,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omar Infante",
+     "city": "Puerto la Cruz",
+     "debut": 2002,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Tony Armas",
+     "city": "Puerto Piritu",
+     "debut": 1976,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Avisail Garcia",
+     "city": "Anaco",
+     "debut": 2012,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Salazar",
+     "city": "Barcelona",
+     "debut": 1980,
+     "last": 1992,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rafael Ortega",
+     "city": "El Tigre",
+     "debut": 2012,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Giovanni Carrara",
+     "city": "El Tigre",
+     "debut": 1995,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Alvarez",
+     "city": "Barcelona",
+     "debut": 2013,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Orlando Arcia",
+     "city": "Anaco",
+     "debut": 2016,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Tony Armas",
+     "city": "Puerto Piritu",
+     "debut": 1999,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Lopez",
+     "city": "Barcelona",
+     "debut": 2004,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Enzo Hernandez",
+     "city": "Valle de Guanape",
+     "debut": 1971,
+     "last": 1978,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Gutierrez",
+     "city": "Puerto la Cruz",
+     "debut": 2007,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alexi Amarista",
+     "city": "Barcelona",
+     "debut": 2011,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jairo Diaz",
+     "city": "Puerto la Cruz",
+     "debut": 2014,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Salazar",
+     "city": "Anaco",
+     "debut": 1983,
+     "last": 1988,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eliezer Alfonzo",
+     "city": "Puerto la Cruz",
+     "debut": 2006,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jean Machi",
+     "city": "El Tigre",
+     "debut": 2012,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Tabata",
+     "city": "El Tigre",
+     "debut": 2010,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Aponte",
+     "city": "El Tigre",
+     "debut": 1980,
+     "last": 1984,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Tomas Telis",
+     "city": "El Tigre",
+     "debut": 2014,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Victor Reyes",
+     "city": "Barcelona",
+     "debut": 2018,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Willians Astudillo",
+     "city": "Barcelona",
+     "debut": 2018,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Mauricio Llovera",
+     "city": "El Tigre",
+     "debut": 2020,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oswaldo Arcia",
+     "city": "Anaco",
+     "debut": 2013,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Fernando Lunar",
+     "city": "Cantaura",
+     "debut": 2000,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Mayckol Guaipe",
+     "city": "Barcelona",
+     "debut": 2015,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Niuman Romero",
+     "city": "Barcelona",
+     "debut": 2009,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Serrano",
+     "city": "Barcelona",
+     "debut": 2008,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Clemente Alvarez",
+     "city": "Guanta",
+     "debut": 2000,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Enderson Franco",
+     "city": "Anaco",
+     "debut": 2019,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Frank Mata",
+     "city": "Barcelona",
+     "debut": 2010,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Marcos Armas",
+     "city": "Puerto Piritu",
+     "debut": 1993,
+     "last": 1993,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Miranda",
+   "count": 31,
+   "active": 8,
+   "recent": 7,
+   "topCities": [
+    "Ocumare del Tuy",
+    "Guarenas",
+    "Guatire"
+   ],
+   "players": [
+    {
+     "name": "Ozzie Guillen",
+     "city": "Ocumare del Tuy",
+     "debut": 1985,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Bo Diaz",
+     "city": "Cua",
+     "debut": 1977,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgardo Alfonzo",
+     "city": "Santa Teresa",
+     "debut": 1995,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ehire Adrianza",
+     "city": "Guarenas",
+     "debut": 2013,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Rivera",
+     "city": "Guarenas",
+     "debut": 2001,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Miguel Rojas",
+     "city": "Los Teques",
+     "debut": 2014,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Gregorio Petit",
+     "city": "Ocumare del Tuy",
+     "debut": 2008,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilfredo Tovar",
+     "city": "Santa Teresa",
+     "debut": 2013,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Hector Rondon",
+     "city": "Guatire",
+     "debut": 2013,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Elieser Hernandez",
+     "city": "Ocumare del Tuy",
+     "debut": 2018,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Felipe Lira",
+     "city": "Santa Teresa",
+     "debut": 1995,
+     "last": 2001,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Victor Zambrano",
+     "city": "Los Teques",
+     "debut": 2001,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Quintana",
+     "city": "Mamporal",
+     "debut": 1988,
+     "last": 1993,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Leo Hernandez",
+     "city": "Santa Lucia",
+     "debut": 1982,
+     "last": 1986,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Renyel Pinto",
+     "city": "Cupira",
+     "debut": 2006,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Francisco Alvarez",
+     "city": "Guatire",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Oswaldo Cabrera",
+     "city": "Guarenas",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Damaso Blanco",
+     "city": "Curiepe",
+     "debut": 1972,
+     "last": 1974,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Diego Moreno",
+     "city": "Higuerote",
+     "debut": 2015,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Giomar Guevara",
+     "city": "Guarenas",
+     "debut": 1997,
+     "last": 1999,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Keider Montero",
+     "city": "Santa Teresa del Tuy",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Yilber Diaz",
+     "city": "Guatire",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Alfredo Gonzalez",
+     "city": "Santa Teresa del Tuy",
+     "debut": 2018,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anthony Ortega",
+     "city": "Ocumare del Tuy",
+     "debut": 2009,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Argenis Diaz",
+     "city": "Guatire",
+     "debut": 2010,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Bradgley Rodriguez",
+     "city": "Petare",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Ascanio",
+     "city": "Santa Lucia",
+     "debut": 1946,
+     "last": 1946,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Monasterios",
+     "city": "Higuerote",
+     "debut": 2010,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Curvelo",
+     "city": "Higuerote",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Moises Ballesteros",
+     "city": "Los Teques",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Nestor Chavez",
+     "city": "Chacao",
+     "debut": 1967,
+     "last": 1967,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Bolívar",
+   "count": 29,
+   "active": 8,
+   "recent": 4,
+   "topCities": [
+    "Ciudad Bolívar",
+    "San Félix",
+    "Bolivar"
+   ],
+   "players": [
+    {
+     "name": "Victor Martinez",
+     "city": "Ciudad Bolívar",
+     "debut": 2002,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eugenio Suarez",
+     "city": "Bolivar",
+     "debut": 2014,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Hernandez",
+     "city": "San Félix",
+     "debut": 1990,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Fred Manrique",
+     "city": "Ciudad Bolívar",
+     "debut": 1981,
+     "last": 1991,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Marwin Gonzalez",
+     "city": "Puerto Ordaz",
+     "debut": 2012,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Albert Suarez",
+     "city": "San Félix",
+     "debut": 2016,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "German Marquez",
+     "city": "San Félix",
+     "debut": 2016,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Carlos Silva",
+     "city": "Bolivar",
+     "debut": 2002,
+     "last": 2010,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Robert Perez",
+     "city": "Ciudad Bolívar",
+     "debut": 1994,
+     "last": 2001,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Deolis Guerra",
+     "city": "San Félix",
+     "debut": 2015,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Junior Guerra",
+     "city": "San Félix",
+     "debut": 2015,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Adbert Alzolay",
+     "city": "Puerto Ordaz",
+     "debut": 2019,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Hernandez",
+     "city": "Guayana",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Enrique Gonzalez",
+     "city": "Ciudad Bolívar",
+     "debut": 2006,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Garcia",
+     "city": "Bolivar",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Rodriguez",
+     "city": "Bolivar",
+     "debut": 2019,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Sardinas",
+     "city": "Upata",
+     "debut": 2014,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Mendoza",
+     "city": "Ciudad Bolívar",
+     "debut": 1997,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Darwinzon Hernandez",
+     "city": "Ciudad Bolívar",
+     "debut": 2019,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Freddy Fermin",
+     "city": "Puerto Ordaz",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Lenyn Sosa",
+     "city": "Puerto Ordaz",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Robert Suarez",
+     "city": "Bolivar",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Edwin Bellorin",
+     "city": "San Félix",
+     "debut": 2007,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Marcos Carvajal",
+     "city": "Ciudad Bolívar",
+     "debut": 2005,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Les Straker",
+     "city": "Ciudad Bolívar",
+     "debut": 1987,
+     "last": 1988,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgar Navarro",
+     "city": "Ciudad Bolívar",
+     "debut": 2023,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ubaldo Heredia",
+     "city": "Ciudad Bolívar",
+     "debut": 1987,
+     "last": 1987,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilfredo Rodriguez",
+     "city": "Ciudad Bolívar",
+     "debut": 2001,
+     "last": 2001,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yoel Hernandez",
+     "city": "Ciudad Bolívar",
+     "debut": 2007,
+     "last": 2007,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Sucre",
+   "count": 23,
+   "active": 3,
+   "recent": 5,
+   "topCities": [
+    "Cumaná",
+    "Guiria",
+    "Carupano"
+   ],
+   "players": [
+    {
+     "name": "Rafael Betancourt",
+     "city": "Cumaná",
+     "debut": 2003,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cesar Jimenez",
+     "city": "Cumaná",
+     "debut": 2006,
+     "last": 2015,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gorkys Hernandez",
+     "city": "Guiria",
+     "debut": 2012,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ezequiel Carrera",
+     "city": "Guiria",
+     "debut": 2011,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Sucre",
+     "city": "Cumaná",
+     "debut": 2013,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Armando Galarraga",
+     "city": "Cumaná",
+     "debut": 2007,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Flores",
+     "city": "Carupano",
+     "debut": 2007,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jesus Guzman",
+     "city": "Cumaná",
+     "debut": 2009,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Sanchez",
+     "city": "Cariaco",
+     "debut": 1981,
+     "last": 1985,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Butto",
+     "city": "Cumaná",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Eduardo Salazar",
+     "city": "Cumaná",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Gonzalo Marquez",
+     "city": "Carupano",
+     "debut": 1972,
+     "last": 1974,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oscar Azocar",
+     "city": "Soro",
+     "debut": 1990,
+     "last": 1992,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "David Martinez",
+     "city": "Cumaná",
+     "debut": 2013,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgardo Henriquez",
+     "city": "Cumaná",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "German Gonzalez",
+     "city": "Rio Caribe",
+     "debut": 1988,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Malave",
+     "city": "Cumaná",
+     "debut": 1996,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgar Ramos",
+     "city": "Cumaná",
+     "debut": 1997,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Eduardo Jimenez",
+     "city": "Cumaná",
+     "debut": 2019,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Maza",
+     "city": "Cumaná",
+     "debut": 2008,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Omar Malave",
+     "city": "Cumaná",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Osleivis Basabe",
+     "city": "Bobures",
+     "debut": 2023,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Simon Muzziotti",
+     "city": "Cumaná",
+     "debut": 2022,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "La Guaira (Vargas)",
+   "count": 20,
+   "active": 2,
+   "recent": 2,
+   "topCities": [
+    "La Guaira",
+    "La Sabana",
+    "Maiquetia"
+   ],
+   "players": [
+    {
+     "name": "Alcides Escobar",
+     "city": "La Sabana",
+     "debut": 2008,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Kelvim Escobar",
+     "city": "La Guaira",
+     "debut": 1997,
+     "last": 2009,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Rivas",
+     "city": "La Guaira",
+     "debut": 2000,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wilmer Font",
+     "city": "La Guaira",
+     "debut": 2012,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Carlos Martinez",
+     "city": "La Guaira",
+     "debut": 1988,
+     "last": 1995,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ronald Acuna",
+     "city": "La Guaira",
+     "debut": 2018,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Oscar Henriquez",
+     "city": "La Guaira",
+     "debut": 1997,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Gustavo Molina",
+     "city": "La Guaira",
+     "debut": 2007,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Martinez",
+     "city": "La Guaira",
+     "debut": 2016,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edgmer Escalona",
+     "city": "La Guaira",
+     "debut": 2010,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Maikel Garcia",
+     "city": "La Sabana",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Brayan Villarreal",
+     "city": "La Guaira",
+     "debut": 2011,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Edwin Escobar",
+     "city": "La Sabana",
+     "debut": 2014,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Juan Moreno",
+     "city": "Maiquetia",
+     "debut": 2001,
+     "last": 2002,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Escobar",
+     "city": "La Sabana",
+     "debut": 1988,
+     "last": 1988,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cris Colon",
+     "city": "La Guaira",
+     "debut": 1992,
+     "last": 1992,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Francisco Arcia",
+     "city": "Maiquetia",
+     "debut": 2018,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jairo Iriarte",
+     "city": "La Guaira",
+     "debut": 2024,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Escobar",
+     "city": "La Sabana",
+     "debut": 1991,
+     "last": 1991,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Vicente Campos",
+     "city": "La Guaira",
+     "debut": 2016,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Guárico",
+   "count": 9,
+   "active": 2,
+   "recent": 3,
+   "topCities": [
+    "San Juan de los Morros",
+    "Valle de la Pascua",
+    "Calabozo"
+   ],
+   "players": [
+    {
+     "name": "Franklin Morales",
+     "city": "San Juan de los Morros",
+     "debut": 2007,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Wil Ledezma",
+     "city": "Valle de la Pascua",
+     "debut": 2003,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Brusdar Graterol",
+     "city": "Calobozo",
+     "debut": 2019,
+     "last": 2024,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Angel Zerpa",
+     "city": "Valle de la Pascua",
+     "debut": 2021,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Castillo",
+     "city": "Las Mercedes",
+     "debut": 2004,
+     "last": 2008,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jorge Rondon",
+     "city": "Calabozo",
+     "debut": 2014,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jhonny Pereda",
+     "city": "San Juan de los Morros",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Francisco Morales",
+     "city": "San Juan de los Morros",
+     "debut": 2022,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Toby Hernandez",
+     "city": "Calabozo",
+     "debut": 1984,
+     "last": 1984,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Falcón",
+   "count": 9,
+   "active": 1,
+   "recent": 1,
+   "topCities": [
+    "Punto Fijo",
+    "Coro",
+    "Santa Ana de Coro"
+   ],
+   "players": [
+    {
+     "name": "Robinson Chirinos",
+     "city": "Punto Fijo",
+     "debut": 2011,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Freddy Galvis",
+     "city": "Punto Fijo",
+     "debut": 2012,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Oscar Hernandez",
+     "city": "Punto Fijo",
+     "debut": 2015,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Urbano Lugo",
+     "city": "Punto Fijo",
+     "debut": 1985,
+     "last": 1990,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Cesar Gutierrez",
+     "city": "Coro",
+     "debut": 1967,
+     "last": 1971,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andry Lara",
+     "city": "Coro",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Edwin Jimenez",
+     "city": "Santa Ana de Coro",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Emil Jimenez",
+     "city": "Santa Ana de Coro",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Dorante",
+     "city": "",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Monagas",
+   "count": 7,
+   "active": 3,
+   "recent": 1,
+   "topCities": [
+    "Caripito",
+    "Maturín",
+    "San Antonio de Maturin"
+   ],
+   "players": [
+    {
+     "name": "Manny Trillo",
+     "city": "Caripito",
+     "debut": 1973,
+     "last": 1989,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ildemaro Vargas",
+     "city": "Caripito",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jesus Tinoco",
+     "city": "San Antonio de Maturin",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Quijada",
+     "city": "Caripito",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Yonny Hernandez",
+     "city": "Maturín",
+     "debut": 2021,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Alex Cabrera",
+     "city": "Caripito",
+     "debut": 2000,
+     "last": 2000,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Chucho Ramos",
+     "city": "Maturín",
+     "debut": 1944,
+     "last": 1944,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Yaracuy",
+   "count": 6,
+   "active": 2,
+   "recent": 1,
+   "topCities": [
+    "San Felipe",
+    "Agua Negra",
+    "Nirgua"
+   ],
+   "players": [
+    {
+     "name": "Marco Scutaro",
+     "city": "San Felipe",
+     "debut": 2002,
+     "last": 2014,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Melvin Mora",
+     "city": "Agua Negra",
+     "debut": 1999,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Hector Gimenez",
+     "city": "San Felipe",
+     "debut": 2006,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Arraez",
+     "city": "San Felipe",
+     "debut": 2019,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Felipe Vazquez",
+     "city": "San Felipe",
+     "debut": 2015,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Yoendrys Gomez",
+     "city": "Nirgua",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    }
+   ]
+  },
+  {
+   "state": "Portuguesa",
+   "count": 6,
+   "active": 1,
+   "recent": 1,
+   "topCities": [
+    "Acarigua",
+    "Guanare",
+    "Araure"
+   ],
+   "players": [
+    {
+     "name": "Martin Perez",
+     "city": "Guanare",
+     "debut": 2012,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jose Lobaton",
+     "city": "Acarigua",
+     "debut": 2009,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Garcia",
+     "city": "Guanare",
+     "debut": 1991,
+     "last": 1997,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Williams Perez",
+     "city": "Acarigua",
+     "debut": 2015,
+     "last": 2016,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Erick Castillo",
+     "city": "Araure",
+     "debut": 2021,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Nestor Corredor",
+     "city": "Acarigua",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Trujillo",
+   "count": 5,
+   "active": 1,
+   "recent": 1,
+   "topCities": [
+    "Valera",
+    "Trujillo"
+   ],
+   "players": [
+    {
+     "name": "Jose Pirela",
+     "city": "Valera",
+     "debut": 2014,
+     "last": 2019,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Osuna",
+     "city": "Trujillo",
+     "debut": 2017,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Leonel Campos",
+     "city": "Valera",
+     "debut": 2014,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Luis Matos",
+     "city": "Valera",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Eduardo Paredes",
+     "city": "Valera",
+     "debut": 2017,
+     "last": 2018,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Nueva Esparta",
+   "count": 5,
+   "active": 1,
+   "recent": 0,
+   "topCities": [
+    "Porlamar",
+    "Margarita",
+    "Chacachacare"
+   ],
+   "players": [
+    {
+     "name": "Roberto Petagine",
+     "city": "Porlamar",
+     "debut": 1994,
+     "last": 2006,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Anthony Santander",
+     "city": "Margarita",
+     "debut": 2017,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Rene Reyes",
+     "city": "Margarita",
+     "debut": 2003,
+     "last": 2004,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Amalio Carreno",
+     "city": "Chacachacare",
+     "debut": 1991,
+     "last": 1991,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Miguel Gonzalez",
+     "city": "Porlamar",
+     "debut": 2013,
+     "last": 2013,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Táchira",
+   "count": 4,
+   "active": 1,
+   "recent": 0,
+   "topCities": [
+    "San Cristobal",
+    "Tachira"
+   ],
+   "players": [
+    {
+     "name": "Carlos Garcia",
+     "city": "Tachira",
+     "debut": 1990,
+     "last": 1999,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Dixon Machado",
+     "city": "San Cristobal",
+     "debut": 2015,
+     "last": 2022,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Rafael Marchan",
+     "city": "San Cristobal",
+     "debut": 2020,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Jorge Moncada",
+     "city": "San Cristobal",
+     "debut": null,
+     "last": null,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Mérida",
+   "count": 3,
+   "active": 1,
+   "recent": 1,
+   "topCities": [
+    "El Vigia",
+    "Tovar"
+   ],
+   "players": [
+    {
+     "name": "Johan Santana",
+     "city": "Tovar",
+     "debut": 2000,
+     "last": 2012,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Andres Chaparro",
+     "city": "El Vigia",
+     "debut": 2024,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Luis Basabe",
+     "city": "El Vigia",
+     "debut": 2020,
+     "last": 2020,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Cojedes",
+   "count": 3,
+   "active": 2,
+   "recent": 2,
+   "topCities": [
+    "San Carlos"
+   ],
+   "players": [
+    {
+     "name": "Luis Rodriguez",
+     "city": "San Carlos",
+     "debut": 2005,
+     "last": 2011,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Jose Herrera",
+     "city": "San Carlos",
+     "debut": 2022,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    },
+    {
+     "name": "Daniel Palencia",
+     "city": "San Carlos",
+     "debut": 2023,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    }
+   ]
+  },
+  {
+   "state": "Barinas",
+   "count": 2,
+   "active": 0,
+   "recent": 0,
+   "topCities": [
+    "Barinas"
+   ],
+   "players": [
+    {
+     "name": "Jose Peraza",
+     "city": "Barinas",
+     "debut": 2015,
+     "last": 2021,
+     "hof": false,
+     "active": false
+    },
+    {
+     "name": "Ramon Flores",
+     "city": "Barinas",
+     "debut": 2015,
+     "last": 2017,
+     "hof": false,
+     "active": false
+    }
+   ]
+  },
+  {
+   "state": "Apure",
+   "count": 1,
+   "active": 1,
+   "recent": 1,
+   "topCities": [
+    "San Fernando de Apure"
+   ],
+   "players": [
+    {
+     "name": "Jhostynxon Garcia",
+     "city": "San Fernando de Apure",
+     "debut": 2025,
+     "last": 2025,
+     "hof": false,
+     "active": true
+    }
+   ]
+  },
+  {
+   "state": "Delta Amacuro",
+   "count": 1,
+   "active": 0,
+   "recent": 1,
+   "topCities": [
+    "Tucupita"
+   ],
+   "players": [
+    {
+     "name": "Tucupita Marcano",
+     "city": "Tucupita",
+     "debut": 2021,
+     "last": 2023,
+     "hof": false,
+     "active": false
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "city": "Caracas",
+   "state": "Caracas (Distrito Federal)",
+   "count": 77
+  },
+  {
+   "city": "Maracay",
+   "state": "Aragua",
+   "count": 48
+  },
+  {
+   "city": "Maracaibo",
+   "state": "Zulia",
+   "count": 47
+  },
+  {
+   "city": "Valencia",
+   "state": "Carabobo",
+   "count": 40
+  },
+  {
+   "city": "Barquisimeto",
+   "state": "Lara",
+   "count": 34
+  },
+  {
+   "city": "Puerto Cabello",
+   "state": "Carabobo",
+   "count": 18
+  },
+  {
+   "city": "Cumaná",
+   "state": "Sucre",
+   "count": 15
+  },
+  {
+   "city": "La Guaira",
+   "state": "La Guaira (Vargas)",
+   "count": 13
+  },
+  {
+   "city": "Ciudad Bolívar",
+   "state": "Bolívar",
+   "count": 12
+  },
+  {
+   "city": "Barcelona",
+   "state": "Anzoátegui",
+   "count": 10
+  },
+  {
+   "city": "El Tigre",
+   "state": "Anzoátegui",
+   "count": 7
+  },
+  {
+   "city": "Anaco",
+   "state": "Anzoátegui",
+   "count": 6
+  },
+  {
+   "city": "San Félix",
+   "state": "Bolívar",
+   "count": 6
+  },
+  {
+   "city": "Guacara",
+   "state": "Carabobo",
+   "count": 6
+  },
+  {
+   "city": "Puerto la Cruz",
+   "state": "Anzoátegui",
+   "count": 5
+  }
+ ],
+ "abroad": [
+  {
+   "name": "Jesus Luzardo",
+   "city": "Lima",
+   "state": "Lima",
+   "debut": 2019,
+   "last": 2025,
+   "active": true
+  }
+ ]
+}

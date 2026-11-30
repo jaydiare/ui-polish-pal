@@ -15,6 +15,8 @@ import type { Athlete } from "@/data/athletes";
 
 const BlogDataTable = lazy(() => import("@/components/BlogDataTable"));
 const BlogShowRanking = lazy(() => import("@/components/BlogShowRanking"));
+const BlogTalentMap = lazy(() => import("@/components/BlogTalentMap"));
+const TALENT_MAP_SLUG = "venezuela-mlb-talent-map-scouting";
 
 /** Auto-link URLs in text */
 function renderLinkedText(text: string) {
@@ -143,6 +145,11 @@ const BlogPost = () => {
                   ))}
                 </div>
                 {i === 1 && <AdSenseInArticle />}
+                {post.slug === TALENT_MAP_SLUG && i === 0 && (
+                  <Suspense fallback={<p className="text-muted-foreground text-center py-8">Loading talent map…</p>}>
+                    <BlogTalentMap />
+                  </Suspense>
+                )}
               </section>
             ))}
           </div>
