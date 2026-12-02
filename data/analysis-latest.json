@@ -1,18 +1,18 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-01T12:27:34.636727Z",
+    "generatedAt": "2026-12-02T12:10:37.785063Z",
     "period": {
-      "start": "2026-11-17",
-      "end": "2026-12-01"
+      "start": "2026-11-18",
+      "end": "2026-12-02"
     },
     "focusSport": "Baseball",
     "version": "1.1",
-    "llmUsed": false
+    "llmUsed": true
   },
   "stats": {
     "period": {
-      "start": "2026-11-17",
-      "end": "2026-12-01"
+      "start": "2026-11-18",
+      "end": "2026-12-02"
     },
     "focusSport": "Baseball",
     "totalAthletes": 573,
@@ -26,13 +26,6 @@
       }
     },
     "indexTrend": [
-      {
-        "date": "2026-10-31",
-        "all": 459.3,
-        "baseball": 487,
-        "soccer": 221.6,
-        "basketball": 260.9
-      },
       {
         "date": "2026-11-01",
         "all": 457.1,
@@ -74,6 +67,13 @@
         "baseball": 469,
         "soccer": 223.2,
         "basketball": 258.7
+      },
+      {
+        "date": "2026-12-02",
+        "all": 461.4,
+        "baseball": 488.1,
+        "soccer": 231.2,
+        "basketball": 257.6
       }
     ],
     "topMovers": {
@@ -795,5 +795,27 @@
       }
     ]
   },
-  "textSummary": "=== VZLA Sports Baseball Market Report ===\nPeriod: 2026-11-17 → 2026-12-01\nBaseball athletes analyzed: 503\n\nAvg listed price: $6.03  |  Median: $2.70  |  Avg change: +11.6%\n\nTOP GAINERS:\n  ▲ Carlos Guillen: +123.4% ($3.82)\n  ▲ Freddy Fermin: +96.4% ($4.32)\n  ▲ Thairo Estrada: +86.5% ($2.22)\n  ▲ Tucupita Marcano: +84.0% ($6.92)\n  ▲ Ozzie Guillen: +81.8% ($5.00)\n\nANOMALIES (28):\n  ⚠ Asdrubal Cabrera: Price moved +54.6%\n  ⚠ Victor Reyes: Price moved +67.5%\n  ⚠ Alcides Escobar: Price moved +65.7%\n  ⚠ Brusdar Graterol: Price moved +66.5%\n  ⚠ Carlos Gonzalez: Price moved +51.4%\n\nVALUE PICKS (cheapest listed):\n  💰 Fred Manrique: $0.78\n  💰 Alvaro Espinoza: $0.82\n  💰 Carlos Quintana: $0.86\n  💰 Tony Castillo: $0.86\n  💰 Wilson Alvarez: $0.93\n"
+  "narrative": {
+    "headline": "Venezuelan Baseball Cards Surge with Strong Market Growth",
+    "summary": "The Venezuelan baseball card market experienced robust growth with a strong 11.56% average price increase. Led by massive surges from Carlos Guillen and Freddy Fermin, investor confidence remains high despite elevated volatility in veteran legends.",
+    "keyInsights": [
+      "Average prices climbed to $6.03 with a median of $2.70 across 503 athletes.",
+      "Carlos Guillen led all gainers with an impressive 123.39% price spike.",
+      "Multiple anomalies like Victor Reyes and Alcides Escobar saw gains exceeding 50%."
+    ],
+    "watchList": [
+      {
+        "name": "Carlos Guillen",
+        "reason": "Top gainer with massive 123.39% price surge."
+      },
+      {
+        "name": "Johan Santana",
+        "reason": "High market value with significant volatility."
+      }
+    ],
+    "riskAlerts": [
+      "High coefficient of variation in veterans like Omar Vizquel and Johan Santana signals potential price instability."
+    ]
+  },
+  "textSummary": "=== VZLA Sports Baseball Market Report ===\nPeriod: 2026-11-18 → 2026-12-02\nBaseball athletes analyzed: 503\n\nAvg listed price: $6.03  |  Median: $2.70  |  Avg change: +11.6%\n\nTOP GAINERS:\n  ▲ Carlos Guillen: +123.4% ($3.82)\n  ▲ Freddy Fermin: +96.4% ($4.32)\n  ▲ Thairo Estrada: +86.5% ($2.22)\n  ▲ Tucupita Marcano: +84.0% ($6.92)\n  ▲ Ozzie Guillen: +81.8% ($5.00)\n\nANOMALIES (28):\n  ⚠ Asdrubal Cabrera: Price moved +54.6%\n  ⚠ Victor Reyes: Price moved +67.5%\n  ⚠ Alcides Escobar: Price moved +65.7%\n  ⚠ Brusdar Graterol: Price moved +66.5%\n  ⚠ Carlos Gonzalez: Price moved +51.4%\n\nVALUE PICKS (cheapest listed):\n  💰 Fred Manrique: $0.78\n  💰 Alvaro Espinoza: $0.82\n  💰 Carlos Quintana: $0.86\n  💰 Tony Castillo: $0.86\n  💰 Wilson Alvarez: $0.93\n\nAI NARRATIVE:\nVenezuelan Baseball Cards Surge with Strong Market Growth\n\nThe Venezuelan baseball card market experienced robust growth with a strong 11.56% average price increase. Led by massive surges from Carlos Guillen and Freddy Fermin, investor confidence remains high despite elevated volatility in veteran legends."
 }
