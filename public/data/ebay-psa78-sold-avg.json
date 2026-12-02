@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-01T02:59:10.152Z",
+    "updatedAt": "2026-12-02T03:23:08.870Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 440,
-      "endIdx": 448,
+      "startIdx": 448,
+      "endIdx": 456,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-01T00:00:00.000Z"
+      "asOf": "2026-12-02T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3792,35 +3792,35 @@
   },
   "Dani Pereira": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:09:57.693Z"
+    "erroredAt": "2026-12-02T03:23:24.579Z"
   },
   "David Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:10:21.513Z"
+    "erroredAt": "2026-12-02T03:23:45.160Z"
   },
   "Emilio Renteria": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:10:41.854Z"
+    "erroredAt": "2026-12-02T03:24:06.788Z"
   },
   "Gustavo Caraballo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:11:04.345Z"
+    "erroredAt": "2026-12-02T03:24:30.652Z"
   },
   "Josef Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:11:26.177Z"
+    "erroredAt": "2026-12-02T03:24:51.654Z"
   },
   "Junior Moreno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:11:46.654Z"
+    "erroredAt": "2026-12-02T03:25:13.529Z"
   },
   "Kevin Kelsy": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:12:06.716Z"
+    "erroredAt": "2026-12-02T03:25:36.720Z"
   },
   "Rafael Romo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T07:12:29.038Z"
+    "erroredAt": "2026-12-02T03:25:59.979Z"
   },
   "Telasco Segovia": {
     "error": "eBay fetch failed (403)",
