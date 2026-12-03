@@ -26,7 +26,6 @@ const NotFound = lazyRetry(() => import("./pages/NotFound"));
 const Toaster = lazyRetry(() => import("@/components/ui/toaster").then(m => ({ default: m.Toaster })));
 const Sonner = lazyRetry(() => import("@/components/ui/sonner").then(m => ({ default: m.Toaster })));
 const CookieConsent = lazyRetry(() => import("./components/CookieConsent"));
-const MarketMoversPopup = lazyRetry(() => import("./components/MarketMoversPopup"));
 
 const queryClient = new QueryClient();
 
@@ -63,7 +62,6 @@ const App = () => (
         </Suspense>
         <Suspense fallback={null}>
           <CookieConsent />
-          <MarketMoversPopup />
         </Suspense>
       </BrowserRouter>
     </TooltipProvider>
