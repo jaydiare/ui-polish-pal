@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-02T03:23:08.870Z",
+    "updatedAt": "2026-12-03T08:04:47.457Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 448,
-      "endIdx": 456,
+      "startIdx": 456,
+      "endIdx": 464,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-02T00:00:00.000Z"
+      "asOf": "2026-12-04T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3824,35 +3824,35 @@
   },
   "Telasco Segovia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:45:04.585Z"
+    "erroredAt": "2026-12-03T08:05:03.050Z"
   },
   "Wikelman Carmona": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:45:25.511Z"
+    "erroredAt": "2026-12-03T08:05:23.849Z"
   },
   "Alejandro Marques": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:45:47.493Z"
+    "erroredAt": "2026-12-03T08:05:47.387Z"
   },
   "Jefferson Savarino": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:46:08.542Z"
+    "erroredAt": "2026-12-03T08:06:10.151Z"
   },
   "Tomas Rincon": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:46:30.867Z"
+    "erroredAt": "2026-12-03T08:06:30.637Z"
   },
   "Yeferson Soteldo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:46:52.652Z"
+    "erroredAt": "2026-12-03T08:06:52.086Z"
   },
   "Yordan Osorio": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:47:12.870Z"
+    "erroredAt": "2026-12-03T08:07:11.701Z"
   },
   "Garbine Muguruza": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-03T19:47:35.088Z"
+    "erroredAt": "2026-12-03T08:07:34.678Z"
   },
   "Victor Bericoto": {
     "error": "eBay fetch failed (403)",
