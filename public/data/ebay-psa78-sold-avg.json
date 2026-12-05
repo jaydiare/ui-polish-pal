@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-04T21:07:01.702Z",
+    "updatedAt": "2026-12-05T08:18:44.971Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 0,
-      "endIdx": 8,
+      "startIdx": 8,
+      "endIdx": 16,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-05T00:00:00.000Z"
+      "asOf": "2026-12-06T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -298,11 +298,11 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:14:49.823Z"
+    "erroredAt": "2026-12-05T08:19:00.945Z"
   },
   "Alex Carrasquel": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:15:12.851Z"
+    "erroredAt": "2026-12-05T08:19:23.558Z"
   },
   "Alex Escobar": {
     "psa7": {
@@ -332,7 +332,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:15:36.014Z"
+    "erroredAt": "2026-12-05T08:19:46.422Z"
   },
   "Alex Herrera": {
     "psa7": {
@@ -362,11 +362,11 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:15:56.908Z"
+    "erroredAt": "2026-12-05T08:20:08.242Z"
   },
   "Alex Prieto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:16:19.677Z"
+    "erroredAt": "2026-12-05T08:20:32.536Z"
   },
   "Alex Romero": {
     "psa7": {
@@ -396,7 +396,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:16:43.494Z"
+    "erroredAt": "2026-12-05T08:20:54.553Z"
   },
   "Alex Serrano": {
     "psa7": {
@@ -426,7 +426,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:17:06.102Z"
+    "erroredAt": "2026-12-05T08:21:14.200Z"
   },
   "Alex Torres": {
     "psa7": {
@@ -456,7 +456,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T07:17:26.814Z"
+    "erroredAt": "2026-12-05T08:21:36.694Z"
   },
   "Alexi Amarista": {
     "psa7": {
