@@ -43,6 +43,15 @@
         "paragraphs": [
           "Counts come from the biography records of every Venezuelan who has appeared in an MLB game, grouped by the birth city and state listed in those records. States use their historical names in the source data, so Distrito Federal is shown as Caracas and Vargas as La Guaira. A player is counted as active when his most recent MLB appearance is in 2025 or later. Within each region, players are listed by length of MLB career, with Hall of Famers first. Player names link to eBay searches for their baseball cards."
         ]
+      },
+      {
+        "heading": "MLB Players Relative to Venezuela's Population",
+        "paragraphs": [
+          "How rare is it to reach Major League Baseball? Using a round population estimate of 30 million and the 524 Venezuela-born MLB players documented in this map, the calculation is 30,000,000 ÷ 524 = approximately 57,252 residents per player. In everyday terms, that is about one documented all-time MLB player for every 57,000 residents, a ratio of roughly 1:57,000, not 1:2,000.",
+          "For a sourced population estimate, the United Nations Population Fund (UNFPA) lists Venezuela at 28.5 million people in 2025. Using that figure gives approximately one documented all-time MLB player per 54,389 residents, or about 18.4 players per million residents. This is a dated UN estimate, not a claim about the exact population today. Population source: https://www.unfpa.org/data/world-population/VE",
+          "The active-player comparison is much smaller: the 92 players classified in this dataset as active, meaning their most recent MLB appearance was in 2025 or later, correspond to approximately one player per 310,000 residents using the same 28.5 million population estimate. This is the article's activity definition, not a count of today's MLB rosters.",
+          "These ratios describe the scale of Venezuela's documented contribution to MLB; they do not measure an individual prospect's chance of reaching the majors. The all-time total spans multiple generations, while the population estimate represents one year and includes residents of every age and gender. The numerator is the Venezuela-born players in this map, not every player of Venezuelan ancestry born abroad. For scouts, a true regional production-rate comparison would also require comparable population figures for each state or city. The lesson is not that talent is absent outside the major centers, but that turning rare talent into an MLB career depends on development, opportunity and being seen."
+        ]
       }
     ]
   },
