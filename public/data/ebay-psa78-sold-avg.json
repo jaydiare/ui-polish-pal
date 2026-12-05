@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-05T08:18:44.971Z",
+    "updatedAt": "2026-12-05T20:49:19.988Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 8,
-      "endIdx": 16,
+      "startIdx": 16,
+      "endIdx": 24,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -486,7 +486,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:13:24.442Z"
+    "erroredAt": "2026-12-05T20:49:34.898Z"
   },
   "Alexis Infante": {
     "psa7": {
@@ -516,7 +516,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:13:48.359Z"
+    "erroredAt": "2026-12-05T20:49:59.054Z"
   },
   "Alfredo Gonzalez": {
     "psa7": {
@@ -546,7 +546,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:14:08.332Z"
+    "erroredAt": "2026-12-05T20:50:20.736Z"
   },
   "Ali Sanchez": {
     "psa7": {
@@ -576,7 +576,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:14:28.902Z"
+    "erroredAt": "2026-12-05T20:50:42.566Z"
   },
   "Alvaro Espinoza": {
     "psa7": {
@@ -606,7 +606,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:14:51.231Z"
+    "erroredAt": "2026-12-05T20:51:01.439Z"
   },
   "Anderson Espinoza": {
     "psa7": {
@@ -636,7 +636,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:15:10.917Z"
+    "erroredAt": "2026-12-05T20:51:23.863Z"
   },
   "Anderson Machado": {
     "psa7": {
@@ -666,11 +666,11 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:15:32.837Z"
+    "erroredAt": "2026-12-05T20:51:47.000Z"
   },
   "Andres Blanco": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-05T20:15:53.071Z"
+    "erroredAt": "2026-12-05T20:52:08.406Z"
   },
   "Andres Chaparro": {
     "error": "eBay fetch failed (403)",
