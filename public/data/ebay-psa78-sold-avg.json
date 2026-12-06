@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-06T08:01:34.602Z",
+    "updatedAt": "2026-12-06T20:51:10.144Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 24,
-      "endIdx": 32,
+      "startIdx": 32,
+      "endIdx": 40,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -888,7 +888,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:38:41.016Z"
+    "erroredAt": "2026-12-06T20:51:27.109Z"
   },
   "Angel Salazar": {
     "psa7": {
@@ -918,7 +918,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:39:03.195Z"
+    "erroredAt": "2026-12-06T20:51:48.692Z"
   },
   "Angel Zerpa": {
     "psa7": {
@@ -948,7 +948,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:39:25.991Z"
+    "erroredAt": "2026-12-06T20:52:10.997Z"
   },
   "Anibal Sanchez": {
     "psa7": {
@@ -978,7 +978,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:39:48.564Z"
+    "erroredAt": "2026-12-06T20:52:32.689Z"
   },
   "Anthony Molina": {
     "psa7": {
@@ -1008,7 +1008,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:40:09.821Z"
+    "erroredAt": "2026-12-06T20:52:53.046Z"
   },
   "Anthony Ortega": {
     "psa7": {
@@ -1038,7 +1038,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:40:32.690Z"
+    "erroredAt": "2026-12-06T20:53:16.949Z"
   },
   "Anthony Santander": {
     "psa7": {
@@ -1068,7 +1068,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:40:55.122Z"
+    "erroredAt": "2026-12-06T20:53:39.551Z"
   },
   "Antonio Senzatela": {
     "psa7": {
@@ -1098,7 +1098,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-06T19:41:16.565Z"
+    "erroredAt": "2026-12-06T20:54:01.780Z"
   },
   "Argenis Diaz": {
     "error": "eBay fetch failed (403)",
