@@ -130,6 +130,10 @@ export default function Auctions() {
           <p className="text-muted-foreground">{t("auctions.emptyFilter")}</p>
         )}
 
+        <p className="mb-6 max-w-3xl border-t border-border/60 pt-3 text-[11px] leading-relaxed text-muted-foreground text-pretty">
+          {t("auctions.disclaimer")}
+        </p>
+
         <ul className="grid gap-2 sm:gap-4 grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {shown.map((a) => {
             const left = Date.parse(a.endDate) - now;
