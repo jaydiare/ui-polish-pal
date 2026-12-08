@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-08T02:29:06.851Z",
+    "updatedAt": "2026-12-08T18:58:09.657Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 48,
-      "endIdx": 56,
+      "startIdx": 56,
+      "endIdx": 64,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-08T00:00:00.000Z"
+      "asOf": "2026-12-09T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -1478,7 +1478,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:14:07.376Z"
+    "erroredAt": "2026-12-08T18:58:25.723Z"
   },
   "Carlos Hernandez": {
     "psa7": {
@@ -1508,7 +1508,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:14:27.925Z"
+    "erroredAt": "2026-12-08T18:58:46.110Z"
   },
   "Carlos Maldonado": {
     "psa7": {
@@ -1538,7 +1538,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:14:50.029Z"
+    "erroredAt": "2026-12-08T18:59:08.529Z"
   },
   "Carlos Martinez": {
     "psa7": {
@@ -1568,7 +1568,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:15:12.984Z"
+    "erroredAt": "2026-12-08T18:59:30.648Z"
   },
   "Carlos Monasterios": {
     "psa7": {
@@ -1598,7 +1598,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:15:34.070Z"
+    "erroredAt": "2026-12-08T18:59:54.083Z"
   },
   "Carlos Narvaez": {
     "psa7": {
@@ -1628,7 +1628,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:15:56.279Z"
+    "erroredAt": "2026-12-08T19:00:16.649Z"
   },
   "Carlos Perez": {
     "psa7": {
@@ -1658,7 +1658,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:16:17.696Z"
+    "erroredAt": "2026-12-08T19:00:39.785Z"
   },
   "Carlos Pulido": {
     "psa7": {
@@ -1688,7 +1688,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-07T22:16:37.922Z"
+    "erroredAt": "2026-12-08T19:01:01.025Z"
   },
   "Carlos Quintana": {
     "error": "eBay fetch failed (403)",
