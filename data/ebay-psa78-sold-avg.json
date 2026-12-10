@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-10T03:30:06.457Z",
+    "updatedAt": "2026-12-10T23:22:11.148Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 72,
-      "endIdx": 80,
+      "startIdx": 80,
+      "endIdx": 88,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-10T00:00:00.000Z"
+      "asOf": "2026-12-11T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -1808,23 +1808,23 @@
   },
   "Daniel Palencia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:23:19.340Z"
+    "erroredAt": "2026-12-10T23:22:27.079Z"
   },
   "Danny Leon": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:23:39.127Z"
+    "erroredAt": "2026-12-10T23:22:47.440Z"
   },
   "Danny Sandoval": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:24:01.080Z"
+    "erroredAt": "2026-12-10T23:23:10.151Z"
   },
   "Darwin Cubillan": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:24:24.657Z"
+    "erroredAt": "2026-12-10T23:23:33.165Z"
   },
   "Darwinzon Hernandez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:24:46.820Z"
+    "erroredAt": "2026-12-10T23:23:54.540Z"
   },
   "Dave Concepcion": {
     "psa7": {
@@ -1854,7 +1854,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:25:07.545Z"
+    "erroredAt": "2026-12-10T23:24:15.261Z"
   },
   "David Peralta": {
     "psa7": {
@@ -1884,11 +1884,11 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:25:31.421Z"
+    "erroredAt": "2026-12-10T23:24:35.037Z"
   },
   "Deolis Guerra": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-08T22:25:55.282Z"
+    "erroredAt": "2026-12-10T23:24:57.820Z"
   },
   "Diego Castillo": {
     "error": "eBay fetch failed (403)",
