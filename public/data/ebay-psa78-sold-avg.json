@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-12T09:52:40.732Z",
+    "updatedAt": "2026-12-13T04:49:23.008Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 96,
-      "endIdx": 104,
+      "startIdx": 104,
+      "endIdx": 112,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2138,23 +2138,23 @@
   },
   "Edubray Ramos": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:40:09.417Z"
+    "erroredAt": "2026-12-13T04:49:39.311Z"
   },
   "Edwar Colina": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:40:29.733Z"
+    "erroredAt": "2026-12-13T04:50:03.116Z"
   },
   "Edward Mujica": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:40:53.099Z"
+    "erroredAt": "2026-12-13T04:50:23.672Z"
   },
   "Edward Olivares": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:41:17.729Z"
+    "erroredAt": "2026-12-13T04:50:47.259Z"
   },
   "Edwin Escobar": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:41:41.189Z"
+    "erroredAt": "2026-12-13T04:51:06.169Z"
   },
   "Edwin Hurtado": {
     "psa7": {
@@ -2184,7 +2184,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:42:05.099Z"
+    "erroredAt": "2026-12-13T04:51:28.480Z"
   },
   "Edwin Moreno": {
     "psa7": {
@@ -2214,7 +2214,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:42:29.295Z"
+    "erroredAt": "2026-12-13T04:51:50.113Z"
   },
   "Ehire Adrianza": {
     "psa7": {
@@ -2244,7 +2244,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-10T07:42:51.733Z"
+    "erroredAt": "2026-12-13T04:52:14.085Z"
   },
   "Eider Torres": {
     "error": "eBay fetch failed (403)",
