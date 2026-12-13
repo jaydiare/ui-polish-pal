@@ -1,1318 +1,22 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-13T05:58:34.970Z",
+    "generatedAt": "2026-12-13T21:34:29.978Z",
     "athletes": 100,
     "failed": 0,
-    "count": 503
+    "count": 504
   },
   "auctions": [
     {
-      "itemId": "v1|407414295117|0",
-      "athlete": "Asdrubal Cabrera",
-      "sport": "Baseball",
-      "title": "2021 Topps Heritage - Asdrubal Cabrera #66",
-      "image": "https://i.ebayimg.com/images/g/AsYAAeSwIOZq1FOL/s-l225.jpg",
-      "currentBid": 0.19,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:06:48.000Z",
-      "url": "https://www.ebay.com/itm/407414295117?_skw=Asdrubal+Cabrera+Baseball&hash=item5edbc8ca4d:g:AsYAAeSwIOZq1FOL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|168908474215|0",
+      "itemId": "v1|880184768074|0",
       "athlete": "Andres Galarraga",
       "sport": "Baseball",
-      "title": "1997 Upper Deck Collector's Choice - Premier Power Andres Galarraga #PP6 Gold",
-      "image": "https://i.ebayimg.com/images/g/ZVwAAeSwot9q-Ues/s-l225.jpg",
-      "currentBid": 5,
+      "title": "1999 Topps - Andres Galarraga #2 **ERROR - Missing Foil**",
+      "image": "https://i.ebayimg.com/images/g/TfoAAeSw-bFrB0U6/s-l225.jpg",
+      "currentBid": 1.79,
       "currency": "USD",
       "bidCount": 0,
-      "endDate": "2026-12-13T06:10:08.000Z",
-      "url": "https://www.ebay.com/itm/168908474215?_skw=Andres+Galarraga+Baseball&hash=item2753bac767:g:ZVwAAeSwot9q-Ues&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|287782829641|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1988 Panini Baseball Stickers Andres Galarraga #323 Montreal Expos",
-      "image": "https://i.ebayimg.com/images/g/brQAAeSwqW5rC8Jc/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:13:23.000Z",
-      "url": "https://www.ebay.com/itm/287782829641?_skw=Andres+Galarraga+Baseball&hash=item4301317e49:g:brQAAeSwqW5rC8Jc&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|206749922654|0",
-      "athlete": "Anderson Espinoza",
-      "sport": "Baseball",
-      "title": "2017 Topps PATCH -Anderson Espinoza #PP-AE (4/99)",
-      "image": "https://i.ebayimg.com/images/g/qucAAeSw3slq8BJv/s-l225.jpg",
-      "currentBid": 6.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:23:21.000Z",
-      "url": "https://www.ebay.com/itm/206749922654?_skw=Anderson+Espinoza+Baseball&hash=item302341755e:g:qucAAeSw3slq8BJv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880182656770|0",
-      "athlete": "Antonio Senzatela",
-      "sport": "Baseball",
-      "title": "Graded 10 - 2022 Topps Chrome Sapphire Edition #508 Antonio Senzatela ",
-      "image": "https://i.ebayimg.com/images/g/5nsAAeSwYtBqd~4J/s-l225.jpg",
-      "currentBid": 15,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:23:35.000Z",
-      "url": "https://www.ebay.com/itm/880182656770?_skw=Antonio+Senzatela+Baseball&hash=itemcceef97f02:g:5nsAAeSwYtBqd~4J&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820451991262|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "2025 Topps Series 1 - Image Variation Andres Gimenez #270 Golden Mirror",
-      "image": "https://i.ebayimg.com/images/g/wa8AAeSw5KRq8BY0/s-l225.jpg",
-      "currentBid": 9.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:28:26.000Z",
-      "url": "https://www.ebay.com/itm/820451991262?_skw=Andres+Gimenez+Baseball&hash=itembf06bfdede:g:wa8AAeSw5KRq8BY0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407414376834|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Topps 2019 Bowman Chrome Prospects Andres Gimenez #BCP-186 Green Shimmer",
-      "image": "https://i.ebayimg.com/images/g/HKAAAeSwdfNq1FzH/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T06:46:04.000Z",
-      "url": "https://www.ebay.com/itm/407414376834?_skw=Andres+Gimenez+Baseball&hash=item5edbca0982:g:HKAAAeSwdfNq1FzH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|801009385940|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "2021 Bowman Chrome - SP Rookie Image Variation Andres Gimenez #12 (RC)",
-      "image": "https://i.ebayimg.com/images/g/xqoAAeSw0Lpqyyu~/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T07:26:46.000Z",
-      "url": "https://www.ebay.com/itm/801009385940?_skw=Andres+Gimenez+Baseball&hash=itemba7fe141d4:g:xqoAAeSw0Lpqyyu~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|377708514147|0",
-      "athlete": "Carlos Gonzalez",
-      "sport": "Baseball",
-      "title": "2012 Topps Allen & Ginter's - What's in a Name? Carlos Gonzalez #WIN2",
-      "image": "https://i.ebayimg.com/images/g/FNYAAeSwJPJpsNSu/s-l225.jpg",
-      "currentBid": 1.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T07:55:55.000Z",
-      "url": "https://www.ebay.com/itm/377708514147?_skw=Carlos+Gonzalez+Baseball&hash=item57f12e8b63:g:FNYAAeSwJPJpsNSu&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|860208598155|0",
-      "athlete": "Felix Doubront",
-      "sport": "Baseball",
-      "title": "2013 Topps Supreme Stylings /20 Felix Doubront #SS-FD",
-      "image": "https://i.ebayimg.com/images/g/GcQAAeSwPXdqmQLt/s-l225.jpg",
-      "currentBid": 9.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T08:00:33.000Z",
-      "url": "https://www.ebay.com/itm/860208598155?_skw=Felix+Doubront+Baseball&hash=itemc8486d8c8b:g:GcQAAeSwPXdqmQLt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307320831715|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Topps 2026 Holiday Andres Gimenez Toronto Blue Jays Baseball Card #H-115",
-      "image": "https://i.ebayimg.com/images/g/X10AAeSwHWJq-Wuy/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T08:23:10.000Z",
-      "url": "https://www.ebay.com/itm/307320831715?_skw=Andres+Gimenez+Baseball&hash=item478dbfbee3:g:X10AAeSwHWJq-Wuy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|227644554471|0",
-      "athlete": "Anibal Sanchez",
-      "sport": "Baseball",
-      "title": "2006 Topps Updates & Highlights - Anibal Sanchez #UH142 (RC)",
-      "image": "https://i.ebayimg.com/images/g/nVMAAeSwCbZqER5P/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T09:22:33.000Z",
-      "url": "https://www.ebay.com/itm/227644554471?_skw=Anibal+Sanchez+Baseball&hash=item3500ac3ce7:g:nVMAAeSwCbZqER5P&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|287782993662|0",
-      "athlete": "Carlos Garcia",
-      "sport": "Baseball",
-      "title": "Topps 1996 Finest Gamers Refractor #187 Carlos Garcia Pittsburgh Pirates",
-      "image": "https://i.ebayimg.com/images/g/hOYAAeSwP8Fq1ILI/s-l225.jpg",
-      "currentBid": 1.5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T09:28:14.000Z",
-      "url": "https://www.ebay.com/itm/287782993662?_skw=Carlos+Garcia+Baseball&hash=item430133fefe:g:hOYAAeSwP8Fq1ILI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|198848548322|0",
-      "athlete": "Brusdar Graterol",
-      "sport": "Baseball",
-      "title": "Topps 2021 Topps Chrome Future Stars Brusdar Graterol #FS-6 Dodgers",
-      "image": "https://i.ebayimg.com/images/g/LOgAAeSwMrpq-X3I/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T09:40:19.000Z",
-      "url": "https://www.ebay.com/itm/198848548322?_skw=Brusdar+Graterol+Baseball&hash=item2e4c4c0de2:g:LOgAAeSwMrpq-X3I&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|860208865667|0",
-      "athlete": "Franklin Gutierrez",
-      "sport": "Baseball",
-      "title": "2011 Topps - Franklin Gutierrez #477",
-      "image": "https://i.ebayimg.com/images/g/YKMAAeSwXQFq3c2f/s-l225.jpg",
-      "currentBid": 0.81,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T10:39:14.000Z",
-      "url": "https://www.ebay.com/itm/860208865667?_skw=Franklin+Gutierrez+Baseball&hash=itemc84871a183:g:YKMAAeSwXQFq3c2f&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|801010111523|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Topps Holiday Baseball 2026 Holiday Plaid Andres Gimenez Toronto Blue Jays H115",
-      "image": "https://i.ebayimg.com/images/g/szkAAeSw9AFrFUR2/s-l225.jpg",
-      "currentBid": 1.06,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T11:19:44.000Z",
-      "url": "https://www.ebay.com/itm/801010111523?_skw=Andres+Gimenez+Baseball&hash=itemba7fec5423:g:szkAAeSw9AFrFUR2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|137989513719|0",
-      "athlete": "Elias Diaz",
-      "sport": "Baseball",
-      "title": "Elias Diaz Blue Foil 016/150 Texas Rangers Topps Series",
-      "image": "https://i.ebayimg.com/images/g/j7MAAeSwGIhrDBFI/s-l225.jpg",
-      "currentBid": 19.57,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T11:50:28.000Z",
-      "url": "https://www.ebay.com/itm/137989513719?_skw=Elias+Diaz+Baseball&hash=item2020d0e1f7:g:j7MAAeSwGIhrDBFI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|801010455370|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Topps Holiday Baseball 2026 Metallic Blue Holiday Lights #H115 Andrés Giménez",
-      "image": "https://i.ebayimg.com/images/g/ZOkAAeSwt9NrFVsL/s-l225.jpg",
-      "currentBid": 2.49,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T12:56:19.000Z",
-      "url": "https://www.ebay.com/itm/801010455370?_skw=Andres+Gimenez+Baseball&hash=itemba7ff1934a:g:ZOkAAeSwt9NrFVsL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|801010513901|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "Topps Holiday Baseball 2026 Holiday Blue Metallic Lights Eugenio Suarez #H138",
-      "image": "https://i.ebayimg.com/images/g/GPIAAeSwsmVrFVz-/s-l225.jpg",
-      "currentBid": 1.09,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:04:33.000Z",
-      "url": "https://www.ebay.com/itm/801010513901?_skw=Eugenio+Suarez+Baseball&hash=itemba7ff277ed:g:GPIAAeSwsmVrFVz-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880183571181|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1996 Topps Finest - Andres Galarraga #345 Refractor",
-      "image": "https://i.ebayimg.com/images/g/iO4AAeSwUXpqjyAH/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:19:41.000Z",
-      "url": "https://www.ebay.com/itm/880183571181?_skw=Andres+Galarraga+Baseball&hash=itemccef0772ed:g:iO4AAeSwUXpqjyAH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|900150495518|0",
-      "athlete": "Carlos Narvaez",
-      "sport": "Baseball",
-      "title": "2025 Topps Pristine -Autographs Carlos Narvaez #PA-CN Blue Pristine Pulsar RC/AU",
-      "image": "https://i.ebayimg.com/images/g/Eb0AAeSw2gNqJZoN/s-l225.jpg",
-      "currentBid": 10.75,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:29:09.000Z",
-      "url": "https://www.ebay.com/itm/900150495518?_skw=Carlos+Narvaez+Baseball&hash=itemd19526891e:g:Eb0AAeSw2gNqJZoN&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|227649442488|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Andres Gimenez 2020 Topps Update #1 Prospects #P-16 Mets Cleveland Guardians",
-      "image": "https://i.ebayimg.com/images/g/fJ4AAOSw60dnDoAs/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:50:56.000Z",
-      "url": "https://www.ebay.com/itm/227649442488?_skw=Andres+Gimenez+Baseball&hash=item3500f6d2b8:g:fJ4AAOSw60dnDoAs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|257887803065|0",
-      "athlete": "Carlos Zambrano",
-      "sport": "Baseball",
-      "title": "Topps 2000 Chrome Carlos Zambrano Cubs Rookie Baseball Trading Card",
-      "image": "https://i.ebayimg.com/images/g/LyMAAeSw5Rdq50OT/s-l225.jpg",
-      "currentBid": 1.49,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:51:26.000Z",
-      "url": "https://www.ebay.com/itm/257887803065?_skw=Carlos+Zambrano+Baseball&hash=item3c0b4f96b9:g:LyMAAeSw5Rdq50OT&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|860209323118|0",
-      "athlete": "Elias Diaz",
-      "sport": "Baseball",
-      "title": "Topps Update Series Elias Díaz #US243 Base Set Texas Rangers 2026",
-      "image": "https://i.ebayimg.com/images/g/780AAeSwQ9tq50SK/s-l225.jpg",
-      "currentBid": 2,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:55:49.000Z",
-      "url": "https://www.ebay.com/itm/860209323118?_skw=Elias+Diaz+Baseball&hash=itemc848789c6e:g:780AAeSwQ9tq50SK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407414982230|0",
-      "athlete": "Carlos Valderrama",
-      "sport": "Baseball",
-      "title": "2001 Fleer Authority Figures Barry Bonds/Carlos Valderrama #10 AF 1203/1750",
-      "image": "https://i.ebayimg.com/images/g/cpwAAeSwKVhqkirf/s-l225.jpg",
-      "currentBid": 7,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T13:59:37.000Z",
-      "url": "https://www.ebay.com/itm/407414982230?_skw=Carlos+Valderrama+Baseball&hash=item5edbd34656:g:cpwAAeSwKVhqkirf&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880183703179|0",
-      "athlete": "Brayan Rocchio",
-      "sport": "Baseball",
-      "title": "2024 Topps Tier One - Breakout Autographs Brayan Rocchio #BOA-BRO Green Foil /49",
-      "image": "https://i.ebayimg.com/images/g/FOoAAeSw2ERq3Yfo/s-l225.jpg",
-      "currentBid": 10,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:10:33.000Z",
-      "url": "https://www.ebay.com/itm/880183703179?_skw=Brayan+Rocchio+Baseball&hash=itemccef09768b:g:FOoAAeSw2ERq3Yfo&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307321260463|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "2025 Topps Chrome Black Andres Gimenez #147 - /50",
-      "image": "https://i.ebayimg.com/images/g/KCgAAeSwKZRq~PbW/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:13:59.000Z",
-      "url": "https://www.ebay.com/itm/307321260463?_skw=Andres+Gimenez+Baseball&hash=item478dc649af:g:KCgAAeSwKZRq~PbW&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880183742905|0",
-      "athlete": "Brusdar Graterol",
-      "sport": "Baseball",
-      "title": "2021 Topps Archives Signature Buybacks Brusdar Graterol #20B-89 2020 Bowman /56 ",
-      "image": "https://i.ebayimg.com/images/g/rrEAAeSwWUhq2DkN/s-l225.jpg",
-      "currentBid": 10,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:24:45.000Z",
-      "url": "https://www.ebay.com/itm/880183742905?_skw=Brusdar+Graterol+Baseball&hash=itemccef0a11b9:g:rrEAAeSwWUhq2DkN&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|237231257260|0",
-      "athlete": "Angel Zerpa",
-      "sport": "Baseball",
-      "title": "Angel Zerpa 2022 Panini Diamond Kings Baseball Rookie #81 RC Kansas City Royals",
-      "image": "https://i.ebayimg.com/images/g/SAMAAOSwN~9kieAe/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:27:23.000Z",
-      "url": "https://www.ebay.com/itm/237231257260?_skw=Angel+Zerpa+Baseball&hash=item373c15b6ac:g:SAMAAOSwN~9kieAe&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820453571075|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "2018 Topps Bowman Andres Gimenez Sky Blue /499 New York Mets",
-      "image": "https://i.ebayimg.com/images/g/-1IAAeSwoi5qcpTX/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:32:31.000Z",
-      "url": "https://www.ebay.com/itm/820453571075?_skw=Andres+Gimenez+Baseball&hash=itembf06d7fa03:g:-1IAAeSwoi5qcpTX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880183779022|0",
-      "athlete": "Avisail Garcia",
-      "sport": "Baseball",
-      "title": "2011 Bowman Chrome Prospect Purple Refractor Avisail Garcia #BCP72 /700 Tigers",
-      "image": "https://i.ebayimg.com/images/g/AogAAeSwh~pq91vK/s-l225.jpg",
-      "currentBid": 0.24,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:34:43.000Z",
-      "url": "https://www.ebay.com/itm/880183779022?_skw=Avisail+Garcia+Baseball&hash=itemccef0a9ece:g:AogAAeSwh~pq91vK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|960280571280|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "FELIX HERNANDEZ 2013 AMERICA'S PASTIME DUAL JERSEY CARD #123/125. MARINERS.",
-      "image": "https://i.ebayimg.com/images/g/zBYAAeSw8gxn1wUK/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:41:12.000Z",
-      "url": "https://www.ebay.com/itm/960280571280?_skw=Felix+Hernandez+Baseball&hash=itemdf952ead90:g:zBYAAeSw8gxn1wUK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|801010945396|0",
-      "athlete": "Brayan Rocchio",
-      "sport": "Baseball",
-      "title": "Topps 2026 Series 2 Brayan Rocchio Serial Numbered /2026 Parallel Guardians #370",
-      "image": "https://i.ebayimg.com/images/g/MiEAAeSwGMZrAwEL/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:50:45.000Z",
-      "url": "https://www.ebay.com/itm/801010945396?_skw=Brayan+Rocchio+Baseball&hash=itemba7ff90d74:g:MiEAAeSwGMZrAwEL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307321299070|0",
-      "athlete": "Angel Zerpa",
-      "sport": "Baseball",
-      "title": "Panini Prizm 2022 Rookie Autographs Angel Zerpa RC Auto Royals #RA-AZ",
-      "image": "https://i.ebayimg.com/images/g/m1cAAeSwJwZrFXb0/s-l225.jpg",
-      "currentBid": 1.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:55:05.000Z",
-      "url": "https://www.ebay.com/itm/307321299070?_skw=Angel+Zerpa+Baseball&hash=item478dc6e07e:g:m1cAAeSwJwZrFXb0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820444694239|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "2026 Panini Donruss Félix Hernández Seattle Mariners rocket Parallel #41",
-      "image": "https://i.ebayimg.com/images/g/0YkAAeSwPphqr~Ox/s-l225.jpg",
-      "currentBid": 1.5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T14:57:44.000Z",
-      "url": "https://www.ebay.com/itm/820444694239?_skw=Felix+Hernandez+Baseball&hash=itembf065086df:g:0YkAAeSwPphqr~Ox&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|168909210381|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "2019 Prizm Baseball - Felix Hernandez #78 Orange Disco Prizm 19/150 Mariners",
-      "image": "https://i.ebayimg.com/images/g/Dq0AAeSwbxNq51Oy/s-l225.jpg",
-      "currentBid": 1.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:03:40.000Z",
-      "url": "https://www.ebay.com/itm/168909210381?_skw=Felix+Hernandez+Baseball&hash=item2753c6030d:g:Dq0AAeSwbxNq51Oy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307324708582|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2026 Topps Series 2 Eugenio Suarez Aqua Rainbow Foil Parallel #446 Reds",
-      "image": "https://i.ebayimg.com/images/g/k2wAAeSwRSVq98Sa/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:06:09.000Z",
-      "url": "https://www.ebay.com/itm/307324708582?_skw=Eugenio+Suarez+Baseball&hash=item478dfae6e6:g:k2wAAeSwRSVq98Sa&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|920214204994|0",
-      "athlete": "Andres Gimenez",
-      "sport": "Baseball",
-      "title": "Andres Gimenez 2021 Topps Bowman Platinum RC #76 Cleveland Indians",
-      "image": "https://i.ebayimg.com/images/g/c2MAAeSwa~5q9yhp/s-l225.jpg",
-      "currentBid": 0.89,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:12:31.000Z",
-      "url": "https://www.ebay.com/itm/920214204994?_skw=Andres+Gimenez+Baseball&hash=itemd6410a7242:g:c2MAAeSwa~5q9yhp&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407415150959|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1988 Donruss Diamond Kings Andres Galarraga #14 Montreal Expos Baseball Card",
-      "image": "https://i.ebayimg.com/images/g/tTgAAeSw7ltq8JZs/s-l225.jpg",
-      "currentBid": 2,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:35:37.000Z",
-      "url": "https://www.ebay.com/itm/407415150959?_skw=Andres+Galarraga+Baseball&hash=item5edbd5d96f:g:tTgAAeSw7ltq8JZs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|960280714633|0",
-      "athlete": "Antonio Senzatela",
-      "sport": "Baseball",
-      "title": "ANTONIO SENZATELA 2017 DONRUSS SIGNATURE SERIES AUTOGRAPHED ROOKIE CARD.",
-      "image": "https://i.ebayimg.com/images/g/4YMAAeSwEqxrFYEs/s-l225.jpg",
-      "currentBid": 4.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:41:30.000Z",
-      "url": "https://www.ebay.com/itm/960280714633?_skw=Antonio+Senzatela+Baseball&hash=itemdf9530dd89:g:4YMAAeSwEqxrFYEs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147716861734|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1998 Leaf Rookies & Stars - Andres Galarraga #15 Longevity /50",
-      "image": "https://i.ebayimg.com/images/g/ghsAAeSw03Nq5118/s-l225.jpg",
-      "currentBid": 60,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:43:49.000Z",
-      "url": "https://www.ebay.com/itm/147716861734?_skw=Andres+Galarraga+Baseball&hash=item22649c6f26:g:ghsAAeSw03Nq5118&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820444824799|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "Andres Galarraga 1986 Fleer Update RC U-44 Set Break NM",
-      "image": "https://i.ebayimg.com/images/g/FxAAAeSwe6Fq-dV8/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T15:55:00.000Z",
-      "url": "https://www.ebay.com/itm/820444824799?_skw=Andres+Galarraga+Baseball&hash=itembf065284df:g:FxAAAeSwe6Fq-dV8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407415179584|0",
-      "athlete": "Bradgley Rodriguez",
-      "sport": "Baseball",
-      "title": "Topps Chrome 2026 Bradgley Rodriguez San Diego Padres RC Auto #RA-BR /199",
-      "image": "https://i.ebayimg.com/images/g/vfcAAeSw0FZqjQ41/s-l225.jpg",
-      "currentBid": 25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:04:01.000Z",
-      "url": "https://www.ebay.com/itm/407415179584?_skw=Bradgley+Rodriguez+Baseball&hash=item5edbd64940:g:vfcAAeSw0FZqjQ41&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|960280769961|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "FELIX HERNANDEZ 2011 TOPPS DIAMOND 💎 ANNIVERSARY CARD 168. MARINERS. ",
-      "image": "https://i.ebayimg.com/images/g/2BgAAeSwrIFrFYbK/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:04:11.000Z",
-      "url": "https://www.ebay.com/itm/960280769961?_skw=Felix+Hernandez+Baseball&hash=itemdf9531b5a9:g:2BgAAeSwrIFrFYbK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820444884618|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "⚾1986 Donruss The Rookies #7 Andres Galarraga Rookie Card RC⚾Near Mint or Better",
-      "image": "https://i.ebayimg.com/images/g/FWUAAeSwClRq-dmQ/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:12:21.000Z",
-      "url": "https://www.ebay.com/itm/820444884618?_skw=Andres+Galarraga+Baseball&hash=itembf06536e8a:g:FWUAAeSwClRq-dmQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|327495419574|0",
-      "athlete": "Franklin Gutierrez",
-      "sport": "Baseball",
-      "title": "2017 Topps Update Series - Franklin Gutierrez #US154 Gold /2017",
-      "image": "https://i.ebayimg.com/images/g/ESQAAeSwu7doZZIE/s-l225.jpg",
-      "currentBid": 3,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:14:07.000Z",
-      "url": "https://www.ebay.com/itm/327495419574?_skw=Franklin+Gutierrez+Baseball&hash=item4c403f86b6:g:ESQAAeSwu7doZZIE&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|900150811927|0",
-      "athlete": "Carlos Quintana",
-      "sport": "Baseball",
-      "title": "SCORE 1989 Score Carlos Quintana Boston Red Sox Rookie Base Set Card #623",
-      "image": "https://i.ebayimg.com/images/g/NrAAAeSw6khq8KFx/s-l225.jpg",
-      "currentBid": 0.49,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:22:19.000Z",
-      "url": "https://www.ebay.com/itm/900150811927?_skw=Carlos+Quintana+Baseball&hash=itemd1952b5d17:g:NrAAAeSw6khq8KFx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|840188975157|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "Eugenio Suarez Gold Parallel #’d To /2025 Arizona Diamondbacks 2025 Topps",
-      "image": "https://i.ebayimg.com/images/g/NjsAAeSwYXxpqt3j/s-l225.jpg",
-      "currentBid": 2.95,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:23:47.000Z",
-      "url": "https://www.ebay.com/itm/840188975157?_skw=Eugenio+Suarez+Baseball&hash=itemc39f2a5835:g:NjsAAeSwYXxpqt3j&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|198849253011|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1994 Kraft Singles Superstars Andres Galarraga Baseball Card #21 Oddball Pop Up",
-      "image": "https://i.ebayimg.com/images/g/UpgAAeSwzbZqjwkq/s-l225.jpg",
-      "currentBid": 1.09,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:33:50.000Z",
-      "url": "https://www.ebay.com/itm/198849253011?_skw=Andres+Galarraga+Baseball&hash=item2e4c56ce93:g:UpgAAeSwzbZqjwkq&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|206750807228|0",
-      "athlete": "Carlos Quintana",
-      "sport": "Baseball",
-      "title": "1994 Topps Pre-Production Sample - Carlos Quintana #294",
-      "image": "https://i.ebayimg.com/images/g/O04AAeSwPwFpkgF8/s-l225.jpg",
-      "currentBid": 2.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:36:14.000Z",
-      "url": "https://www.ebay.com/itm/206750807228?_skw=Carlos+Quintana+Baseball&hash=item30234ef4bc:g:O04AAeSwPwFpkgF8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307321393389|0",
-      "athlete": "Brusdar Graterol",
-      "sport": "Baseball",
-      "title": "2021 Bowman #BTP-88 Brusdar Graterol Chrome Bowman Scouts Top 100",
-      "image": "https://i.ebayimg.com/images/g/ZG4AAeSwJUJqusXl/s-l225.jpg",
-      "currentBid": 0.01,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:37:12.000Z",
-      "url": "https://www.ebay.com/itm/307321393389?_skw=Brusdar+Graterol+Baseball&hash=item478dc850ed:g:ZG4AAeSwJUJqusXl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|336931412140|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "1986 Fleer Andres Galarraga Rookie Card (RC) #647",
-      "image": "https://i.ebayimg.com/images/g/sw4AAOSw3nxltmPT/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:38:47.000Z",
-      "url": "https://www.ebay.com/itm/336931412140?_skw=Andres+Galarraga+Baseball&hash=item4e72ad58ac:g:sw4AAOSw3nxltmPT&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366863810670|0",
-      "athlete": "Anthony Molina",
-      "sport": "Baseball",
-      "title": "Leaf 2015 Perfect Game National Showcase Anthony Molina Auto PG-AM3 /50",
-      "image": "https://i.ebayimg.com/images/g/~BoAAeSwtWRrDFOh/s-l225.jpg",
-      "currentBid": 20,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:40:00.000Z",
-      "url": "https://www.ebay.com/itm/366863810670?_skw=Anthony+Molina+Baseball&hash=item556ac9806e:g:~BoAAeSwtWRrDFOh&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880184048983|0",
-      "athlete": "Asdrubal Cabrera",
-      "sport": "Baseball",
-      "title": "Panini 2013 Select Signatures Prizm Asdrubal Cabrera Cleveland Auto AC /10",
-      "image": "https://i.ebayimg.com/images/g/1m0AAeSwA9RrAxuO/s-l225.jpg",
-      "currentBid": 25.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:45:05.000Z",
-      "url": "https://www.ebay.com/itm/880184048983?_skw=Asdrubal+Cabrera+Baseball&hash=itemccef0ebd57:g:1m0AAeSwA9RrAxuO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880184050802|0",
-      "athlete": "Bo Diaz",
-      "sport": "Baseball",
-      "title": "SCORE 1990 Score Bo Diaz Cincinnati Reds #434 Base Set MLB Baseball Card",
-      "image": "https://i.ebayimg.com/images/g/1dwAAeSwqJFrDFcR/s-l225.jpg",
-      "currentBid": 0.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:47:42.000Z",
-      "url": "https://www.ebay.com/itm/880184050802?_skw=Bo+Diaz+Baseball&hash=itemccef0ec472:g:1dwAAeSwqJFrDFcR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|920225112640|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "Topps 1988 Dave Concepcion Base Set #422 Cincinnati Reds Baseball Card",
-      "image": "https://i.ebayimg.com/images/g/D9sAAeSwh7hrDFd7/s-l225.jpg",
-      "currentBid": 19.88,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:49:54.000Z",
-      "url": "https://www.ebay.com/itm/920225112640?_skw=Dave+Concepcion+Baseball&hash=itemd641b0e240:g:D9sAAeSwh7hrDFd7&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|198849118921|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "1978 Topps - Dave Concepcion #180 perfect corners on this beauty! Ex/NM",
-      "image": "https://i.ebayimg.com/images/g/xmoAAeSwUHprFXQy/s-l225.jpg",
-      "currentBid": 1.75,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T16:58:01.000Z",
-      "url": "https://www.ebay.com/itm/198849118921?_skw=Dave+Concepcion+Baseball&hash=item2e4c54c2c9:g:xmoAAeSwUHprFXQy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|128236894146|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "Panini 2025 Select Global Icons Insert Felix Hernandez Seattle Mariners #25",
-      "image": "https://i.ebayimg.com/images/g/qvcAAeSwv3ZrAx-6/s-l225.jpg",
-      "currentBid": 0.62,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:01:47.000Z",
-      "url": "https://www.ebay.com/itm/128236894146?_skw=Felix+Hernandez+Baseball&hash=item1ddb83b7c2:g:qvcAAeSwv3ZrAx-6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366868509506|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "Eugenio Suarez #4 Art Card Limited 5/50 Edward Vela Signed (Seattle Mariners)",
-      "image": "https://i.ebayimg.com/images/g/HpAAAeSwUpJrGDm9/s-l225.jpg",
-      "currentBid": 1.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:09:39.000Z",
-      "url": "https://www.ebay.com/itm/366868509506?_skw=Eugenio+Suarez+Baseball&hash=item556b113342:g:HpAAAeSwUpJrGDm9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|920225158360|0",
-      "athlete": "Andres Galarraga",
-      "sport": "Baseball",
-      "title": "Topps 1988 Topps Andres Galarraga #386 Montreal Expos MLB Baseball All-Star",
-      "image": "https://i.ebayimg.com/images/g/LM0AAeSwWQFq1O7o/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:10:19.000Z",
-      "url": "https://www.ebay.com/itm/920225158360?_skw=Andres+Galarraga+Baseball&hash=itemd641b194d8:g:LM0AAeSwWQFq1O7o&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366863873699|0",
-      "athlete": "Carlos Gonzalez",
-      "sport": "Baseball",
-      "title": "2011 Topps Opening Day - Opening Day Stars Carlos Gonzalez #ODS-2",
-      "image": "https://i.ebayimg.com/images/g/brYAAeSw8dVq4WUe/s-l225.jpg",
-      "currentBid": 0.5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:20:31.000Z",
-      "url": "https://www.ebay.com/itm/366863873699?_skw=Carlos+Gonzalez+Baseball&hash=item556aca76a3:g:brYAAeSw8dVq4WUe&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|137989974485|0",
-      "athlete": "Carlos Quintana",
-      "sport": "Baseball",
-      "title": "1994 Topps Baseball - Carlos Quintana Boston Red Sox #349",
-      "image": "https://i.ebayimg.com/images/g/SJoAAeSw7Vdq3izB/s-l225.jpg",
-      "currentBid": 0.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:26:18.000Z",
-      "url": "https://www.ebay.com/itm/137989974485?_skw=Carlos+Quintana+Baseball&hash=item2020d7e9d5:g:SJoAAeSw7Vdq3izB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|198849380160|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "Panini Donruss 2026 Felix Hernandez Seattle Mariners #41 Serial Numbered 60/75",
-      "image": "https://i.ebayimg.com/images/g/lDkAAeSwoy5rAyYP/s-l225.jpg",
-      "currentBid": 14.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:28:40.000Z",
-      "url": "https://www.ebay.com/itm/198849380160?_skw=Felix+Hernandez+Baseball&hash=item2e4c58bf40:g:lDkAAeSwoy5rAyYP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|900150961738|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "1983 Topps #400 Dave Concepcion PSA MINT 9! Reds",
-      "image": "https://i.ebayimg.com/images/g/OEsAAeSwEydq3i-K/s-l225.jpg",
-      "currentBid": 34.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:36:48.000Z",
-      "url": "https://www.ebay.com/itm/900150961738?_skw=Dave+Concepcion+Baseball&hash=itemd1952da64a:g:OEsAAeSwEydq3i-K&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407415309209|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "2026 Panini Prizm Felix Hernandez #9 Blue Prizm /199 Seattle Mariners",
-      "image": "https://i.ebayimg.com/images/g/UxsAAeSwhPhrDGPs/s-l225.jpg",
-      "currentBid": 4,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:43:43.000Z",
-      "url": "https://www.ebay.com/itm/407415309209?_skw=Felix+Hernandez+Baseball&hash=item5edbd84399:g:UxsAAeSwhPhrDGPs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|327495520409|0",
-      "athlete": "Carlos Carrasco",
-      "sport": "Baseball",
-      "title": "2024 Topps Update - Orange Crackle Foilboard #US118 Carlos Carrasco /299 - NM",
-      "image": "https://i.ebayimg.com/images/g/hZQAAeSw~5dnroZY/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:51:53.000Z",
-      "url": "https://www.ebay.com/itm/327495520409?_skw=Carlos+Carrasco+Baseball&hash=item4c40411099:g:hZQAAeSw~5dnroZY&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|168909427253|0",
-      "athlete": "Carlos Narvaez",
-      "sport": "Baseball",
-      "title": "2025 Topps Chrome Platinum Carlos Narvaez #256 Refractor RC Red Sox Rookie⁠",
-      "image": "https://i.ebayimg.com/images/g/uCQAAeSwW3hqZi-F/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T17:55:24.000Z",
-      "url": "https://www.ebay.com/itm/168909427253?_skw=Carlos+Narvaez+Baseball&hash=item2753c95235:g:uCQAAeSwW3hqZi-F&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|237231511423|0",
-      "athlete": "Alcides Escobar",
-      "sport": "Baseball",
-      "title": "2017 Topps Alcides Escobar #338 Vintage Stock /99 Royals 87/99 SP",
-      "image": "https://i.ebayimg.com/images/g/fMQAAeSw7LZrFaPO/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:06:36.000Z",
-      "url": "https://www.ebay.com/itm/237231511423?_skw=Alcides+Escobar+Baseball&hash=item373c19977f:g:fMQAAeSw7LZrFaPO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|940149241092|0",
-      "athlete": "Eddy Diaz",
-      "sport": "Baseball",
-      "title": "Eddy Diaz 2021 Bowman Chrome 1st Prospect Blue Sapphire Refractor",
-      "image": "https://i.ebayimg.com/images/g/9OQAAeSwjv5q1oox/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:25:00.000Z",
-      "url": "https://www.ebay.com/itm/940149241092?_skw=Eddy+Diaz+Baseball&hash=itemdae542f504:g:9OQAAeSwjv5q1oox&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|237231530555|0",
-      "athlete": "Brayan Rocchio",
-      "sport": "Baseball",
-      "title": "Topps 2023 Chrome Platinum Brayan Rocchio RC Logo Refractor /499 #52 Guardians",
-      "image": "https://i.ebayimg.com/images/g/lR4AAeSwj3ZrAzNw/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:25:44.000Z",
-      "url": "https://www.ebay.com/itm/237231530555?_skw=Brayan+Rocchio+Baseball&hash=item373c19e23b:g:lR4AAeSwj3ZrAzNw&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366863989228|0",
-      "athlete": "Brayan Rocchio",
-      "sport": "Baseball",
-      "title": "Topps 2024 Chrome Brayan Rocchio Parallel /199 well centered",
-      "image": "https://i.ebayimg.com/images/g/UpwAAeSwf~Fq-fnl/s-l225.jpg",
-      "currentBid": 2.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:32:23.000Z",
-      "url": "https://www.ebay.com/itm/366863989228?_skw=Brayan+Rocchio+Baseball&hash=item556acc39ec:g:UpwAAeSwf~Fq-fnl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|267865306776|0",
-      "athlete": "Alcides Escobar",
-      "sport": "Baseball",
-      "title": "Topps 2022 Series 1 Alcides Escobar #116 Washington Nationals Foilboard /875",
-      "image": "https://i.ebayimg.com/images/g/yUUAAeSwvY9rFawy/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:41:22.000Z",
-      "url": "https://www.ebay.com/itm/267865306776?_skw=Alcides+Escobar+Baseball&hash=item3e5e043698:g:yUUAAeSwvY9rFawy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|960281147728|0",
-      "athlete": "Andruw Monasterio",
-      "sport": "Baseball",
-      "title": "Andruw monasterio 2024 topps 240",
-      "image": "https://i.ebayimg.com/images/g/ezwAAeSw6dVq3kAB/s-l225.jpg",
-      "currentBid": 1.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:47:08.000Z",
-      "url": "https://www.ebay.com/itm/960281147728?_skw=Andruw+Monasterio+Baseball&hash=itemdf95377950:g:ezwAAeSw6dVq3kAB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|237225633101|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "2014 Topps Felix Hernandez Gold Parallel #/2014 Seattle Mariners #401",
-      "image": "https://i.ebayimg.com/images/g/pL8AAeSwfGRq8kq~/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:56:12.000Z",
-      "url": "https://www.ebay.com/itm/237225633101?_skw=Felix+Hernandez+Baseball&hash=item373bbfe54d:g:pL8AAeSwfGRq8kq~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147712647734|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "2018 Topps Baseball #567 - Felix Hernandez - Seattle Mariners (3952)",
-      "image": "https://i.ebayimg.com/images/g/FGIAAeSwv2hp62za/s-l225.jpg",
-      "currentBid": 0.6,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:56:34.000Z",
-      "url": "https://www.ebay.com/itm/147712647734?_skw=Felix+Hernandez+Baseball&hash=item22645c2236:g:FGIAAeSwv2hp62za&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147712647786|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2020 Topps Heritage Baseball  #272 - Eugenio Suarez - Cincinnati Reds (598)",
-      "image": "https://i.ebayimg.com/images/g/-ocAAOSwKYdhOqCI/s-l225.jpg",
-      "currentBid": 0.6,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T18:56:36.000Z",
-      "url": "https://www.ebay.com/itm/147712647786?_skw=Eugenio+Suarez+Baseball&hash=item22645c226a:g:-ocAAOSwKYdhOqCI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147717061166|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2026 Topps Holiday Glitter Eugenio Suarez #H138 Cincinnati Reds",
-      "image": "https://i.ebayimg.com/images/g/CfEAAeSws9drFbEY/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:02:14.000Z",
-      "url": "https://www.ebay.com/itm/147717061166?_skw=Eugenio+Suarez+Baseball&hash=item22649f7a2e:g:CfEAAeSws9drFbEY&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|900151109228|0",
-      "athlete": "Carlos Narvaez",
-      "sport": "Baseball",
-      "title": "Topps Heritage 2026 Carlos Narvaez Boston Red Sox Light Purple Border #248",
-      "image": "https://i.ebayimg.com/images/g/-dgAAeSwrj5qm1P6/s-l225.jpg",
-      "currentBid": 1.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:04:46.000Z",
-      "url": "https://www.ebay.com/itm/900151109228?_skw=Carlos+Narvaez+Baseball&hash=itemd1952fe66c:g:-dgAAeSwrj5qm1P6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|377700833104|0",
-      "athlete": "Avisail Garcia",
-      "sport": "Baseball",
-      "title": "#92 Avisail Garcia Milwaukee Brewers 2022 Topps Rainbow Foil Parallel Card",
-      "image": "https://i.ebayimg.com/images/g/Z88AAOSwtxhlzvVX/s-l225.jpg",
-      "currentBid": 1.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:11:23.000Z",
-      "url": "https://www.ebay.com/itm/377700833104?_skw=Avisail+Garcia+Baseball&hash=item57f0b95750:g:Z88AAOSwtxhlzvVX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|336931544449|0",
-      "athlete": "Elias Diaz",
-      "sport": "Baseball",
-      "title": "2022 TOPPS HERITAGE High Number-Blue Sparkle CHROME REFRACTOR ~ ELIAS DIAZ #686 ",
-      "image": "https://i.ebayimg.com/images/g/6m4AAeSwDphpcM5m/s-l225.jpg",
-      "currentBid": 0.5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:15:19.000Z",
-      "url": "https://www.ebay.com/itm/336931544449?_skw=Elias+Diaz+Baseball&hash=item4e72af5d81:g:6m4AAeSwDphpcM5m&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366864051112|0",
-      "athlete": "Carlos Silva",
-      "sport": "Baseball",
-      "title": "Topps 2007 Updates & Highlights Carlos Silva #UH29 Minnesota Twins Baseball",
-      "image": "https://i.ebayimg.com/images/g/D2UAAeSwpkprFbTQ/s-l225.jpg",
-      "currentBid": 0.5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:18:31.000Z",
-      "url": "https://www.ebay.com/itm/366864051112?_skw=Carlos+Silva+Baseball&hash=item556acd2ba8:g:D2UAAeSwpkprFbTQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|227649830227|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2026 Topps Heritage Eugenio Suarez Color of the Year /77 (6) chrome refractors",
-      "image": "https://i.ebayimg.com/images/g/uTEAAeSwPrJrBufn/s-l225.jpg",
-      "currentBid": 7.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:30:30.000Z",
-      "url": "https://www.ebay.com/itm/227649830227?_skw=Eugenio+Suarez+Baseball&hash=item3500fcbd53:g:uTEAAeSwPrJrBufn&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|920225463295|0",
-      "athlete": "Felix Hernandez",
-      "sport": "Baseball",
-      "title": "Upper Deck 2008 Spectrum Baseball Félix Hernández Base Set #34 Mariners",
-      "image": "https://i.ebayimg.com/images/g/qvUAAeSwLSZqyIWS/s-l225.jpg",
-      "currentBid": 1.95,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:31:26.000Z",
-      "url": "https://www.ebay.com/itm/920225463295?_skw=Felix+Hernandez+Baseball&hash=itemd641b63bff:g:qvUAAeSwLSZqyIWS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|820445431529|0",
-      "athlete": "Cesar Izturis",
-      "sport": "Baseball",
-      "title": "2003 Topps Chrome - Cesar Izturis #28 Uncirculated X-Fractor 21/50(Topps Sealed)",
-      "image": "https://i.ebayimg.com/images/g/W-EAAeSwtjZqwpDd/s-l225.jpg",
-      "currentBid": 165,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:36:31.000Z",
-      "url": "https://www.ebay.com/itm/820445431529?_skw=Cesar+Izturis+Baseball&hash=itembf065bc6e9:g:W-EAAeSwtjZqwpDd&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|366864086631|0",
-      "athlete": "Carlos Narvaez",
-      "sport": "Baseball",
-      "title": "2025 Topps Inception - Carlos Narvaez #77 (RC) Boston Red Sox",
-      "image": "https://i.ebayimg.com/images/g/RjQAAeSwroZqRxxz/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:45:40.000Z",
-      "url": "https://www.ebay.com/itm/366864086631?_skw=Carlos+Narvaez+Baseball&hash=item556acdb667:g:RjQAAeSwroZqRxxz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|227649845877|0",
-      "athlete": "Angel Bravo",
-      "sport": "Baseball",
-      "title": "1970  TOPPS # 283 ANGEL BRAVO   EX/EXMT   T 129",
-      "image": "https://i.ebayimg.com/images/g/qpkAAeSwtcpqy9ft/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:46:52.000Z",
-      "url": "https://www.ebay.com/itm/227649845877?_skw=Angel+Bravo+Baseball&hash=item3500fcfa75:g:qpkAAeSwtcpqy9ft&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|407415503879|0",
-      "athlete": "Anthony Santander",
-      "sport": "Baseball",
-      "title": "2023 Topps Series 1 Anthony Santander Toronto Blue Jays 75 Years #402 35/75",
-      "image": "https://i.ebayimg.com/images/g/pzMAAeSw69Zq1RO9/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:47:03.000Z",
-      "url": "https://www.ebay.com/itm/407415503879?_skw=Anthony+Santander+Baseball&hash=item5edbdb3c07:g:pzMAAeSw69Zq1RO9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|880184496667|0",
-      "athlete": "Antonio Senzatela",
-      "sport": "Baseball",
-      "title": "Topps Antonio Senzatela #US154 Gold /2025 Colorado Rockies MLB 2025 Update",
-      "image": "https://i.ebayimg.com/images/g/G0cAAeSwOPZrDIGD/s-l225.jpg",
-      "currentBid": 3.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:49:06.000Z",
-      "url": "https://www.ebay.com/itm/880184496667?_skw=Antonio+Senzatela+Baseball&hash=itemccef15921b:g:G0cAAeSwOPZrDIGD&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|257888127882|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2024 Topps Chrome Update #USC74 Eugenio Suarez Prism Refractor",
-      "image": "https://i.ebayimg.com/images/g/qrQAAOSwT5FnhCC5/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:50:30.000Z",
-      "url": "https://www.ebay.com/itm/257888127882?_skw=Eugenio+Suarez+Baseball&hash=item3c0b548b8a:g:qrQAAOSwT5FnhCC5&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|860210058332|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "2026 Topps Holiday Eugenio Suarez Reds 3B H138 Silver Sand Glitter Free Shipping",
-      "image": "https://i.ebayimg.com/images/g/ej0AAeSw~n1rA0hX/s-l225.jpg",
-      "currentBid": 0.65,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:55:05.000Z",
-      "url": "https://www.ebay.com/itm/860210058332?_skw=Eugenio+Suarez+Baseball&hash=itemc84883d45c:g:ej0AAeSw~n1rA0hX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|960281290170|0",
-      "athlete": "Brayan Rocchio",
-      "sport": "Baseball",
-      "title": "Brayan Rocchio Black Parallel #45/50 2022 Topps Heritage Minor League #4 Akron",
-      "image": "https://i.ebayimg.com/images/g/XTMAAeSw1p9q1RRM/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T19:55:09.000Z",
-      "url": "https://www.ebay.com/itm/960281290170?_skw=Brayan+Rocchio+Baseball&hash=itemdf9539a5ba:g:XTMAAeSw1p9q1RRM&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307321590904|0",
-      "athlete": "Eugenio Suarez",
-      "sport": "Baseball",
-      "title": "Topps 2026 Chrome Eugenio Suarez Reds #203 Purple Raywave Refractor /75",
-      "image": "https://i.ebayimg.com/images/g/010AAeSw98Jq-g~j/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:03:55.000Z",
-      "url": "https://www.ebay.com/itm/307321590904?_skw=Eugenio+Suarez+Baseball&hash=item478dcb5478:g:010AAeSw98Jq-g~j&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|336931590986|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "1971 Topps Dave Concepcion Rookie Card (RC) #14",
-      "image": "https://i.ebayimg.com/images/g/KE8AAOSws9tjuuxO/s-l225.jpg",
-      "currentBid": 5,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:09:45.000Z",
-      "url": "https://www.ebay.com/itm/336931590986?_skw=Dave+Concepcion+Baseball&hash=item4e72b0134a:g:KE8AAOSws9tjuuxO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|920225539756|0",
-      "athlete": "Carlos Tocci",
-      "sport": "Baseball",
-      "title": "2014 Bowman Inception Carlos Tocci #PA-CT RC Auto (PHILLIES)",
-      "image": "https://i.ebayimg.com/images/g/SnIAAeSwymZrEd1H/s-l225.jpg",
-      "currentBid": 0.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:10:53.000Z",
-      "url": "https://www.ebay.com/itm/920225539756?_skw=Carlos+Tocci+Baseball&hash=itemd641b766ac:g:SnIAAeSwymZrEd1H&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147717131800|0",
-      "athlete": "Angel Bravo",
-      "sport": "Baseball",
-      "title": "1970 TOPPS#283   ANGEL BRAVO   REDS      NM",
-      "image": "https://i.ebayimg.com/images/g/IfUAAeSwDVxrFcHk/s-l225.jpg",
-      "currentBid": 0.01,
-      "currency": "USD",
-      "bidCount": 1,
-      "endDate": "2026-12-13T20:14:04.000Z",
-      "url": "https://www.ebay.com/itm/147717131800?_skw=Angel+Bravo+Baseball&hash=item2264a08e18:g:IfUAAeSwDVxrFcHk&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|840197875530|0",
-      "athlete": "Angel Zerpa",
-      "sport": "Baseball",
-      "title": "2022 Topps Chrome Platinum Angel Zerpa Gold RayWave Refractor #d/250 Rookie RC",
-      "image": "https://i.ebayimg.com/images/g/NT8AAeSwCQJqfl7k/s-l225.jpg",
-      "currentBid": 4.25,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:14:26.000Z",
-      "url": "https://www.ebay.com/itm/840197875530?_skw=Angel+Zerpa+Baseball&hash=itemc39fb2274a:g:NT8AAeSwCQJqfl7k&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|377710039139|0",
-      "athlete": "Carlos Perez",
-      "sport": "Baseball",
-      "title": "2011 Bowman - Chrome Prospects Carlos Perez #BCP108 (RC)",
-      "image": "https://i.ebayimg.com/images/g/q7YAAeSwSMRq552Q/s-l225.jpg",
-      "currentBid": 0.64,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:16:14.000Z",
-      "url": "https://www.ebay.com/itm/377710039139?_skw=Carlos+Perez+Baseball&hash=item57f145d063:g:q7YAAeSwSMRq552Q&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|327495673684|0",
-      "athlete": "Andry Lara",
-      "sport": "Baseball",
-      "title": "Topps 2026 Series 2 1991 Topps Baseball Autographs Andry Lara Auto RC #91A-AND",
-      "image": "https://i.ebayimg.com/images/g/FoUAAeSwHA5rFcLO/s-l225.jpg",
-      "currentBid": 1.5,
-      "currency": "USD",
-      "bidCount": 1,
-      "endDate": "2026-12-13T20:17:41.000Z",
-      "url": "https://www.ebay.com/itm/327495673684?_skw=Andry+Lara+Baseball&hash=item4c40436754:g:FoUAAeSwHA5rFcLO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|840197914110|0",
-      "athlete": "Avisail Garcia",
-      "sport": "Baseball",
-      "title": "Avisail Garcia signed Topps Bowman Chrome Detroit Tigers ",
-      "image": "https://i.ebayimg.com/images/g/EIwAAeSwQW9qC43l/s-l225.jpg",
-      "currentBid": 2.49,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:35:50.000Z",
-      "url": "https://www.ebay.com/itm/840197914110?_skw=Avisail+Garcia+Baseball&hash=itemc39fb2bdfe:g:EIwAAeSwQW9qC43l&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|377710074015|0",
-      "athlete": "Asdrubal Cabrera",
-      "sport": "Baseball",
-      "title": "2012 Bowman Chrome - All-Stars Francisco Lindor, Asdrubal Cabrera #FAS-CL (RC)",
-      "image": "https://i.ebayimg.com/images/g/Z8wAAeSwpPRq56KP/s-l225.jpg",
-      "currentBid": 0.97,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:37:58.000Z",
-      "url": "https://www.ebay.com/itm/377710074015?_skw=Asdrubal+Cabrera+Baseball&hash=item57f146589f:g:Z8wAAeSwpPRq56KP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|128237147167|0",
-      "athlete": "Anthony Santander",
-      "sport": "Baseball",
-      "title": "2025 Topps Heritage - LIGHT BLUE SPARKLE Anthony Santander #703",
-      "image": "https://i.ebayimg.com/images/g/YZ4AAeSwVABqvVJ5/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:40:31.000Z",
-      "url": "https://www.ebay.com/itm/128237147167?_skw=Anthony+Santander+Baseball&hash=item1ddb87941f:g:YZ4AAeSwVABqvVJ5&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|147717154148|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "Score 1988 Dave Concepcion #210 Cincinnati Reds Base Set MLB Baseball Card",
-      "image": "https://i.ebayimg.com/images/g/e6cAAeSwHUNq-hki/s-l225.jpg",
-      "currentBid": 1,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T20:43:16.000Z",
-      "url": "https://www.ebay.com/itm/147717154148?_skw=Dave+Concepcion+Baseball&hash=item2264a0e564:g:e6cAAeSwHUNq-hki&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|117559767179|0",
-      "athlete": "Andry Lara",
-      "sport": "Baseball",
-      "title": "2026 Topps Chrome Andry Lara Nationals RC Auto Gold 02/50 RA-AL",
-      "image": "https://i.ebayimg.com/images/g/D0gAAeSwjJxqe6Jh/s-l225.jpg",
-      "currentBid": 15,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:06:46.000Z",
-      "url": "https://www.ebay.com/itm/117559767179?_skw=Andry+Lara+Baseball&hash=item1b5f1bb08b:g:D0gAAeSwjJxqe6Jh&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|237231752858|0",
-      "athlete": "Anderson Espinoza",
-      "sport": "Baseball",
-      "title": "Anderson Espinoza 2024 Topps 206 #101",
-      "image": "https://i.ebayimg.com/images/g/kxEAAeSwMg1pIQYo/s-l225.jpg",
-      "currentBid": 2.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:10:14.000Z",
-      "url": "https://www.ebay.com/itm/237231752858?_skw=Anderson+Espinoza+Baseball&hash=item373c1d469a:g:kxEAAeSwMg1pIQYo&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|307321551603|0",
-      "athlete": "Anthony Santander",
-      "sport": "Baseball",
-      "title": "2018 Topps High Tek Black Foil ANTHONY SANTANDER RC Rookie Card PSA 8 NM-MT",
-      "image": "https://i.ebayimg.com/images/g/f5IAAeSwlAFptaDZ/s-l225.jpg",
-      "currentBid": 7.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:13:00.000Z",
-      "url": "https://www.ebay.com/itm/307321551603?_skw=Anthony+Santander+Baseball&hash=item478dcabaf3:g:f5IAAeSwlAFptaDZ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|900151308218|0",
-      "athlete": "Dave Concepcion",
-      "sport": "Baseball",
-      "title": "1988 Fleer #229 Dave Concepcion PSA GEM MINT 10! Reds",
-      "image": "https://i.ebayimg.com/images/g/LtkAAeSw2OBqb5Qk/s-l225.jpg",
-      "currentBid": 38.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:15:22.000Z",
-      "url": "https://www.ebay.com/itm/900151308218?_skw=Dave+Concepcion+Baseball&hash=itemd19532efba:g:LtkAAeSw2OBqb5Qk&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|840197973444|0",
-      "athlete": "Andruw Monasterio",
-      "sport": "Baseball",
-      "title": "Topps 2024 Series Two Andruw Monasterio Short Print #653 Boston Red Sox",
-      "image": "https://i.ebayimg.com/images/g/E4AAAeSw~ahq3mMZ/s-l225.jpg",
-      "currentBid": 2.8,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:15:27.000Z",
-      "url": "https://www.ebay.com/itm/840197973444?_skw=Andruw+Monasterio+Baseball&hash=itemc39fb3a5c4:g:E4AAAeSw~ahq3mMZ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|227621003480|0",
-      "athlete": "Alvaro Espinoza",
-      "sport": "Baseball",
-      "title": "AUTOGRAPHED - Alvaro Espinoza Topps #28 New York Yankees 1991 MLB",
-      "image": "https://i.ebayimg.com/images/g/iukAAeSwrwNq~kR3/s-l225.jpg",
-      "currentBid": 1.04,
-      "currency": "USD",
-      "bidCount": 2,
-      "endDate": "2026-12-13T21:22:01.000Z",
-      "url": "https://www.ebay.com/itm/227621003480?_skw=Alvaro+Espinoza+Baseball&hash=item34ff44e0d8:g:iukAAeSwrwNq~kR3&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
-    },
-    {
-      "itemId": "v1|377710131970|0",
-      "athlete": "Andry Lara",
-      "sport": "Baseball",
-      "title": "2026 Topps Series 2 Andry Lara 1991 Auto Green /99 RC Nationals ",
-      "image": "https://i.ebayimg.com/images/g/ZZ0AAeSwckNrFdIG/s-l225.jpg",
-      "currentBid": 4.99,
-      "currency": "USD",
-      "bidCount": 0,
-      "endDate": "2026-12-13T21:23:12.000Z",
-      "url": "https://www.ebay.com/itm/377710131970?_skw=Andry+Lara+Baseball&hash=item57f1473b02:g:ZZ0AAeSwckNrFdIG&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+      "endDate": "2026-12-13T21:43:39.000Z",
+      "url": "https://www.ebay.com/itm/880184768074?_skw=Andres+Galarraga+Baseball&hash=itemccef19b64a:g:TfoAAeSw-bFrB0U6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|900151347213|0",
@@ -1325,6 +29,18 @@
       "bidCount": 0,
       "endDate": "2026-12-13T21:44:45.000Z",
       "url": "https://www.ebay.com/itm/900151347213?_skw=Carlos+Perez+Baseball&hash=itemd19533880d:g:JpgAAeSwpuZoPleO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|227649975821|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1994 UPPER DECK-MLB-Top Performers-Andres Galarraga #312 ROCKIES Bat Champion",
+      "image": "https://i.ebayimg.com/images/g/LyQAAOSwTx5l04dN/s-l225.jpg",
+      "currentBid": 4.19,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T21:45:07.000Z",
+      "url": "https://www.ebay.com/itm/227649975821?_skw=Andres+Galarraga+Baseball&hash=item3500fef60d:g:LyQAAOSwTx5l04dN&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|227649975829|0",
@@ -1363,6 +79,18 @@
       "url": "https://www.ebay.com/itm/287783865081?_skw=Anthony+Santander+Baseball&hash=item4301414af9:g:hHUAAeSw6dVq57NF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|801012114595|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "Topps 2025 Update Series Andrés Giménez #US75 Purple Rainbow Foil /250 Blue Jays",
+      "image": "https://i.ebayimg.com/images/g/6jcAAeSwSk1q8O4F/s-l225.jpg",
+      "currentBid": 0.71,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T21:48:45.000Z",
+      "url": "https://www.ebay.com/itm/801012114595?_skw=Andres+Gimenez+Baseball&hash=itemba800ae4a3:g:6jcAAeSwSk1q8O4F&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|147717262166|0",
       "athlete": "Carlos Narvaez",
       "sport": "Baseball",
@@ -1385,6 +113,18 @@
       "bidCount": 0,
       "endDate": "2026-12-13T21:59:40.000Z",
       "url": "https://www.ebay.com/itm/327495769508?_skw=Brayan+Rocchio+Baseball&hash=item4c4044dda4:g:UDsAAOSwZ~Flbhla&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|287783882717|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2019 Panini Donruss Optic Felix Hernandez #149 Pink Velocity Prizm /199",
+      "image": "https://i.ebayimg.com/images/g/oGEAAeSw~O9q19Am/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:00:46.000Z",
+      "url": "https://www.ebay.com/itm/287783882717?_skw=Felix+Hernandez+Baseball&hash=item4301418fdd:g:oGEAAeSw~O9q19Am&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|287783882886|0",
@@ -1411,6 +151,30 @@
       "url": "https://www.ebay.com/itm/820432443473?_skw=Andry+Lara+Baseball&hash=itembf05959851:g:IqoAAeSwoydqtZAK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|960281600638|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1986 Fleer Update #44 Andres Galarraga  EXPOS  Rookie",
+      "image": "https://i.ebayimg.com/images/g/apsAAOSw6YxmNYtz/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:07:00.000Z",
+      "url": "https://www.ebay.com/itm/960281600638?_skw=Andres+Galarraga+Baseball&hash=itemdf953e627e:g:apsAAOSw6YxmNYtz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|147717269883|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2023 Bowman Chrome - Wbc Flag Refractor Variations Eugenio Suarez #WBC-96...",
+      "image": "https://i.ebayimg.com/images/g/9kIAAeSwKJBq8PGj/s-l225.jpg",
+      "currentBid": 3.54,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:07:02.000Z",
+      "url": "https://www.ebay.com/itm/147717269883?_skw=Eugenio+Suarez+Baseball&hash=item2264a2a97b:g:9kIAAeSwKJBq8PGj&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|307321693952|0",
       "athlete": "Bob Abreu",
       "sport": "Baseball",
@@ -1423,6 +187,18 @@
       "url": "https://www.ebay.com/itm/307321693952?_skw=Bob+Abreu+Baseball&hash=item478dcce700:g:Z7wAAeSwIRZrA2d~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|840146311104|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "Donruss 1986 Rated Rookie Andres Galarraga #33 Montreal Expos Accent Mark",
+      "image": "https://i.ebayimg.com/images/g/WdIAAeSw-wtq~36~/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:10:01.000Z",
+      "url": "https://www.ebay.com/itm/840146311104?_skw=Andres+Galarraga+Baseball&hash=itemc39c9f57c0:g:WdIAAeSw-wtq~36~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|960281609033|0",
       "athlete": "Anthony Santander",
       "sport": "Baseball",
@@ -1433,6 +209,42 @@
       "bidCount": 0,
       "endDate": "2026-12-13T22:12:57.000Z",
       "url": "https://www.ebay.com/itm/960281609033?_skw=Anthony+Santander+Baseball&hash=itemdf953e8349:g:tBgAAeSwsB5pGk3S&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|880190642992|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2021 Panini Select Andres Gimenez RC Blue Parallel Prizm /149",
+      "image": "https://i.ebayimg.com/images/g/L1QAAeSwhdprDwHv/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:15:32.000Z",
+      "url": "https://www.ebay.com/itm/880190642992?_skw=Andres+Gimenez+Baseball&hash=itemccef735b30:g:L1QAAeSwhdprDwHv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|206744800908|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "Fleer 1986 Update Andres Galarraga #U-44 RC AGS 9.0 Mint Expos Rookie",
+      "image": "https://i.ebayimg.com/images/g/U64AAeSwHC5qG8HI/s-l225.jpg",
+      "currentBid": 14.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:15:46.000Z",
+      "url": "https://www.ebay.com/itm/206744800908?_skw=Andres+Galarraga+Baseball&hash=item3022f34e8c:g:U64AAeSwHC5qG8HI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|880184869581|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1994 Topps Black Gold #30 Andres Galarraga",
+      "image": "https://i.ebayimg.com/images/g/xccAAOSw6SVmLYII/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:21:28.000Z",
+      "url": "https://www.ebay.com/itm/880184869581?_skw=Andres+Galarraga+Baseball&hash=itemccef1b42cd:g:xccAAOSw6SVmLYII&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|900150162965|0",
@@ -1471,6 +283,18 @@
       "url": "https://www.ebay.com/itm/377710218888?_skw=Anthony+Santander+Baseball&hash=item57f1488e88:g:I2AAAeSwnmVqy~Zv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|366857720592|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1998 Ultra Gold Medallion Andrés Galarraga",
+      "image": "https://i.ebayimg.com/images/g/tG8AAOSwsWtmODYS/s-l225.jpg",
+      "currentBid": 1.5,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:35:59.000Z",
+      "url": "https://www.ebay.com/itm/366857720592?_skw=Andres+Galarraga+Baseball&hash=item556a6c9310:g:tG8AAOSwsWtmODYS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|801012254235|0",
       "athlete": "Carlos Martinez",
       "sport": "Baseball",
@@ -1493,6 +317,18 @@
       "bidCount": 0,
       "endDate": "2026-12-13T22:38:43.000Z",
       "url": "https://www.ebay.com/itm/820445916235?_skw=Avisail+Garcia+Baseball&hash=itembf06632c4b:g:yFEAAeSw4r5q1Ttg&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|137984310584|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1997 Upper Deck Collector's Choice - Premier Power Jumbo #PP6 Andres Galarraga",
+      "image": "https://i.ebayimg.com/images/g/q3gAAOSwDH9mBMA-/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:41:05.000Z",
+      "url": "https://www.ebay.com/itm/137984310584?_skw=Andres+Galarraga+Baseball&hash=item2020817d38:g:q3gAAOSwDH9mBMA-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|366857730639|0",
@@ -1519,6 +355,18 @@
       "url": "https://www.ebay.com/itm/128237276402?_skw=Carlos+Hernandez+Baseball&hash=item1ddb898cf2:g:uWAAAeSw89drFeUN&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|820445931240|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "Felix Hernandez SP Green Disco Career Best 2026 Donruss Elite Baseball...",
+      "image": "https://i.ebayimg.com/images/g/vPEAAeSwegtq-jW4/s-l225.jpg",
+      "currentBid": 1.35,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:45:34.000Z",
+      "url": "https://www.ebay.com/itm/820445931240?_skw=Felix+Hernandez+Baseball&hash=itembf066366e8:g:vPEAAeSwegtq-jW4&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|198843252226|0",
       "athlete": "Carlos Gonzalez",
       "sport": "Baseball",
@@ -1529,6 +377,18 @@
       "bidCount": 0,
       "endDate": "2026-12-13T22:47:11.000Z",
       "url": "https://www.ebay.com/itm/198843252226?_skw=Carlos+Gonzalez+Baseball&hash=item2e4bfb3e02:g:g4QAAeSwwYFqGL1G&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|407408990125|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "1986 Topps Traded - #40T Andres Galarraga (RC)",
+      "image": "https://i.ebayimg.com/images/g/y78AAOSw9HtnHEPr/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:47:15.000Z",
+      "url": "https://www.ebay.com/itm/407408990125?_skw=Andres+Galarraga+Baseball&hash=item5edb77d7ad:g:y78AAOSw9HtnHEPr&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|117555934376|0",
@@ -1579,6 +439,18 @@
       "url": "https://www.ebay.com/itm/117555934661?_skw=Brayan+Rocchio+Baseball&hash=item1b5ee135c5:g:CzsAAeSwK3lo5nxF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|206744859283|0",
+      "athlete": "Andres Galarraga",
+      "sport": "Baseball",
+      "title": "Fleer 1986 Update Andres Galarraga #U-44 AGS 9.0 Mint Montreal Expos Rookie",
+      "image": "https://i.ebayimg.com/images/g/I6IAAeSwY8FqG7oI/s-l225.jpg",
+      "currentBid": 15.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:49:05.000Z",
+      "url": "https://www.ebay.com/itm/206744859283?_skw=Andres+Galarraga+Baseball&hash=item3022f43293:g:I6IAAeSwY8FqG7oI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|287783949497|0",
       "athlete": "Anthony Santander",
       "sport": "Baseball",
@@ -1601,6 +473,30 @@
       "bidCount": 0,
       "endDate": "2026-12-13T22:51:39.000Z",
       "url": "https://www.ebay.com/itm/407415737475?_skw=Andres+Chaparro+Baseball&hash=item5edbdecc83:g:LRAAAeSwSbNrFebb&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860210339563|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "Topps Holiday 2026 #H138 Eugenio Suárez Baseball Green Plaid - Cincinnati Reds",
+      "image": "https://i.ebayimg.com/images/g/6qIAAeSwiVlq58Kj/s-l225.jpg",
+      "currentBid": 0.65,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T22:54:07.000Z",
+      "url": "https://www.ebay.com/itm/860210339563?_skw=Eugenio+Suarez+Baseball&hash=itemc848881eeb:g:6qIAAeSwiVlq58Kj&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|820445956655|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2026 Topps Holiday Eugenio Suarez Reds PURPLE Stocking Border SSP",
+      "image": "https://i.ebayimg.com/images/g/inoAAeSwPjFrFeep/s-l225.jpg",
+      "currentBid": 5,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-13T22:57:36.000Z",
+      "url": "https://www.ebay.com/itm/820445956655?_skw=Eugenio+Suarez+Baseball&hash=itembf0663ca2f:g:inoAAeSwPjFrFeep&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|257888328564|0",
@@ -1637,6 +533,18 @@
       "bidCount": 0,
       "endDate": "2026-12-13T23:04:28.000Z",
       "url": "https://www.ebay.com/itm/900151480956?_skw=Dave+Concepcion+Baseball&hash=itemd19535927c:g:UfIAAeSwIKBpwBXR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|128237306303|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2026 Panini Prizm Global Reach Felix Hernandez Seattle Mariners",
+      "image": "https://i.ebayimg.com/images/g/0FoAAeSw-5trA3YX/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:10:02.000Z",
+      "url": "https://www.ebay.com/itm/128237306303?_skw=Felix+Hernandez+Baseball&hash=item1ddb8a01bf:g:0FoAAeSw-5trA3YX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|366864397473|0",
@@ -1687,6 +595,78 @@
       "url": "https://www.ebay.com/itm/137990536729?_skw=Carlos+Zambrano+Baseball&hash=item2020e07e19:g:0eUAAeSwHq1q-iXa&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|336931757393|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2018 Bowman Andres Gimenez Rookie Purple Refractor Auto /250 PSA10",
+      "image": "https://i.ebayimg.com/images/g/4-YAAOSwsnFmGD~r/s-l225.jpg",
+      "currentBid": 129.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:23:27.000Z",
+      "url": "https://www.ebay.com/itm/336931757393?_skw=Andres+Gimenez+Baseball&hash=item4e72b29d51:g:4-YAAOSwsnFmGD~r&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|327495862693|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "Panini 2021 Donruss Signatures Andres Gimenez Auto /99 Mets Guardians Blue Jays",
+      "image": "https://i.ebayimg.com/images/g/roQAAeSwLjJrDJRI/s-l225.jpg",
+      "currentBid": 4.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:24:10.000Z",
+      "url": "https://www.ebay.com/itm/327495862693?_skw=Andres+Gimenez+Baseball&hash=item4c404649a5:g:roQAAeSwLjJrDJRI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|336931758410|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2021 Topps Chrome Andres Gimenez Rc Auto Orange Refractor 23/25 SGC 9.5",
+      "image": "https://i.ebayimg.com/images/g/HAUAAOSw0Fxj2Flx/s-l225.jpg",
+      "currentBid": 149.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:24:38.000Z",
+      "url": "https://www.ebay.com/itm/336931758410?_skw=Andres+Gimenez+Baseball&hash=item4e72b2a14a:g:HAUAAOSw0Fxj2Flx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860210423065|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2026 Topps Holiday #H138 Eugenio Suarez",
+      "image": "https://i.ebayimg.com/images/g/MHkAAeSwG5trFe8V/s-l225.jpg",
+      "currentBid": 0.01,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:26:02.000Z",
+      "url": "https://www.ebay.com/itm/860210423065?_skw=Eugenio+Suarez+Baseball&hash=itemc848896519:g:MHkAAeSwG5trFe8V&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860210427680|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2026 Topps Holiday #H115 Andres Gimenez",
+      "image": "https://i.ebayimg.com/images/g/ILcAAeSwTqhrFe8z/s-l225.jpg",
+      "currentBid": 0.01,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:26:39.000Z",
+      "url": "https://www.ebay.com/itm/860210427680?_skw=Andres+Gimenez+Baseball&hash=itemc848897720:g:ILcAAeSwTqhrFe8z&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|168909840618|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "ANDRES GIMENEZ - #1 PROSPECT #P-16 2020 TOPPS UPDATE",
+      "image": "https://i.ebayimg.com/images/g/VbMAAeSwejxq7RQ-/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:27:38.000Z",
+      "url": "https://www.ebay.com/itm/168909840618?_skw=Andres+Gimenez+Baseball&hash=item2753cfa0ea:g:VbMAAeSwejxq7RQ-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|377710322899|0",
       "athlete": "Avisail Garcia",
       "sport": "Baseball",
@@ -1735,6 +715,42 @@
       "url": "https://www.ebay.com/itm/900151537661?_skw=Dave+Concepcion+Baseball&hash=itemd195366ffd:g:GeIAAeSw3nppwA~m&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|880185057249|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "Panini Donruss 2026 Felix Hernandez Seattle Mariners Stars 116/250 #41",
+      "image": "https://i.ebayimg.com/images/g/2aIAAeSwu-NqzBCk/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:43:28.000Z",
+      "url": "https://www.ebay.com/itm/880185057249?_skw=Felix+Hernandez+Baseball&hash=itemccef1e1fe1:g:2aIAAeSwu-NqzBCk&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|307313895254|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "1984 Donruss 121 Dave Concepcion Cincinnati Reds NM-MT or Better",
+      "image": "https://i.ebayimg.com/images/g/hmwAAeSwrH1rD~SO/s-l225.jpg",
+      "currentBid": 0.79,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-13T23:50:01.000Z",
+      "url": "https://www.ebay.com/itm/307313895254?_skw=Dave+Concepcion+Baseball&hash=item478d55e756:g:hmwAAeSwrH1rD~SO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|366857845335|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2021 Bowman - #8 Andres Gimenez (RC)",
+      "image": "https://i.ebayimg.com/images/g/nvcAAOSwpPNnBPlA/s-l225.jpg",
+      "currentBid": 6,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-13T23:53:27.000Z",
+      "url": "https://www.ebay.com/itm/366857845335?_skw=Andres+Gimenez+Baseball&hash=item556a6e7a57:g:nvcAAOSwpPNnBPlA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|820446126124|0",
       "athlete": "Carlos Zambrano",
       "sport": "Baseball",
@@ -1745,6 +761,66 @@
       "bidCount": 0,
       "endDate": "2026-12-13T23:59:03.000Z",
       "url": "https://www.ebay.com/itm/820446126124?_skw=Carlos+Zambrano+Baseball&hash=itembf0666602c:g:s4gAAeSwy6ZrDLvg&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|920223882622|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2026 Topps Chrome Baseball Andres Gimenez Refractor #286 Toronto Blue Jays",
+      "image": "https://i.ebayimg.com/images/g/idMAAeSwK09q9oBs/s-l225.jpg",
+      "currentBid": 0.6,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:00:00.000Z",
+      "url": "https://www.ebay.com/itm/920223882622?_skw=Andres+Gimenez+Baseball&hash=itemd6419e1d7e:g:idMAAeSwK09q9oBs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|336931786286|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2017 Topps Holliday FELIX HERNANDEZ Metallic Snowflake #HMW65 MARINERS",
+      "image": "https://i.ebayimg.com/images/g/H7QAAOSwMjplbS7i/s-l225.jpg",
+      "currentBid": 1.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:00:14.000Z",
+      "url": "https://www.ebay.com/itm/336931786286?_skw=Felix+Hernandez+Baseball&hash=item4e72b30e2e:g:H7QAAOSwMjplbS7i&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|377710364937|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2019 Topps Chrome - Eugenio Suarez #80 Sepia Refractor",
+      "image": "https://i.ebayimg.com/images/g/r~YAAeSwAzZqatAA/s-l225.jpg",
+      "currentBid": 1.49,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:01:21.000Z",
+      "url": "https://www.ebay.com/itm/377710364937?_skw=Eugenio+Suarez+Baseball&hash=item57f14ac909:g:r~YAAeSwAzZqatAA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|920226019844|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "Donruss 1984 Diamond Kings - Dave Concepcion #2 Base Set Cincinnati Reds",
+      "image": "https://i.ebayimg.com/images/g/1D0AAeSwjk9qowTf/s-l225.jpg",
+      "currentBid": 1.4,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:02:14.000Z",
+      "url": "https://www.ebay.com/itm/920226019844?_skw=Dave+Concepcion+Baseball&hash=itemd641beba04:g:1D0AAeSwjk9qowTf&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|840197958021|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "1986 Topps #195 Dave Concepcion Cincinnati Reds TIFFANY MINT SET BREAK!",
+      "image": "https://i.ebayimg.com/images/g/cLgAAeSwWM9rFc1W/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:02:40.000Z",
+      "url": "https://www.ebay.com/itm/840197958021?_skw=Dave+Concepcion+Baseball&hash=itemc39fb36985:g:cLgAAeSwWM9rFc1W&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|147713019801|0",
@@ -1764,11 +840,35 @@
       "sport": "Baseball",
       "title": "2024 Bowman Carlos Silva Chrome Auto Autograph 1st Prospect #CPA-CSI Twins",
       "image": "https://i.ebayimg.com/images/g/XmIAAeSwerVrGGzC/s-l225.jpg",
+      "currentBid": 2.26,
+      "currency": "USD",
+      "bidCount": 3,
+      "endDate": "2026-12-14T00:04:33.000Z",
+      "url": "https://www.ebay.com/itm/128240801137?_skw=Carlos+Silva+Baseball&hash=item1ddbbf5571:g:XmIAAeSwerVrGGzC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|377714772871|0",
+      "athlete": "Andres Gimenez",
+      "sport": "Baseball",
+      "title": "2021 Topps Heritage Andres Gimenez Chrome Rookie RC #/999 Indians",
+      "image": "https://i.ebayimg.com/images/g/PS8AAeSwEJBrF-9O/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-14T00:05:09.000Z",
+      "url": "https://www.ebay.com/itm/377714772871?_skw=Andres+Gimenez+Baseball&hash=item57f18e0b87:g:PS8AAeSwEJBrF-9O&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|377715918639|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2024 Topps Chrome Update Eugenio Suarez Prism Refractor #USC74 Diamondbacks",
+      "image": "https://i.ebayimg.com/images/g/kRkAAeSw~jprGGaY/s-l225.jpg",
       "currentBid": 0.99,
       "currency": "USD",
       "bidCount": 0,
-      "endDate": "2026-12-14T00:04:33.000Z",
-      "url": "https://www.ebay.com/itm/128240801137?_skw=Carlos+Silva+Baseball&hash=item1ddbbf5571:g:XmIAAeSwerVrGGzC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+      "endDate": "2026-12-14T00:09:50.000Z",
+      "url": "https://www.ebay.com/itm/377715918639?_skw=Eugenio+Suarez+Baseball&hash=item57f19f872f:g:kRkAAeSw~jprGGaY&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|307321805348|0",
@@ -1783,6 +883,42 @@
       "url": "https://www.ebay.com/itm/307321805348?_skw=Andres+Chaparro+Baseball&hash=item478dce9a24:g:gCgAAeSwIoZqaNIn&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|307312001216|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "1985 Topps 515 Dave Concepcion Cincinnati Reds NM-MT or Better",
+      "image": "https://i.ebayimg.com/images/g/t4MAAeSwWOBqmdNx/s-l225.jpg",
+      "currentBid": 0.79,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:13:01.000Z",
+      "url": "https://www.ebay.com/itm/307312001216?_skw=Dave+Concepcion+Baseball&hash=item478d3900c0:g:t4MAAeSwWOBqmdNx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860210540203|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "Eugenio Suárez 2026 Topps Holiday Red Santa Bag Foil #H138  - Cincinnati Reds",
+      "image": "https://i.ebayimg.com/images/g/8qwAAeSw21Zq67fZ/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:14:44.000Z",
+      "url": "https://www.ebay.com/itm/860210540203?_skw=Eugenio+Suarez+Baseball&hash=itemc8488b2eab:g:8qwAAeSw21Zq67fZ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860210540379|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "Eugenio Suarez - 2026 Topps Holiday #H138 NM Green Mistletoe Cincinnati Reds",
+      "image": "https://i.ebayimg.com/images/g/IQAAAeSw5O9q84on/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:14:44.000Z",
+      "url": "https://www.ebay.com/itm/860210540379?_skw=Eugenio+Suarez+Baseball&hash=itemc8488b2f5b:g:IQAAAeSw5O9q84on&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|407415876559|0",
       "athlete": "Bradgley Rodriguez",
       "sport": "Baseball",
@@ -1793,6 +929,30 @@
       "bidCount": 0,
       "endDate": "2026-12-14T00:17:38.000Z",
       "url": "https://www.ebay.com/itm/407415876559?_skw=Bradgley+Rodriguez+Baseball&hash=item5edbe0ebcf:g:rnkAAeSw2rlp6XII&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|287784099930|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "Felix Hernandez /199 BLUE SP Parallel 2026 Donruss Elite Seattle Mariners",
+      "image": "https://i.ebayimg.com/images/g/h0AAAeSwvlRrC4iW/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:20:35.000Z",
+      "url": "https://www.ebay.com/itm/287784099930?_skw=Felix+Hernandez+Baseball&hash=item430144e05a:g:h0AAAeSwvlRrC4iW&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|900136787015|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "1986 Topps 195 Dave Concepcion Cincinnati Reds NM-MT or Better",
+      "image": "https://i.ebayimg.com/images/g/ybEAAeSw75Vq0oH2/s-l225.jpg",
+      "currentBid": 0.79,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:21:01.000Z",
+      "url": "https://www.ebay.com/itm/900136787015?_skw=Dave+Concepcion+Baseball&hash=itemd194555c47:g:ybEAAeSw75Vq0oH2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|336931808119|0",
@@ -1831,6 +991,18 @@
       "url": "https://www.ebay.com/itm/820446200118?_skw=Carlos+Narvaez+Baseball&hash=itembf06678136:g:4fsAAeSwfGZrDBq4&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|128240723150|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2011 Topps Chrome Felix Hernandez Blue Refractor #/99 Mariners",
+      "image": "https://i.ebayimg.com/images/g/9GIAAeSwdvFrGFr2/s-l225.jpg",
+      "currentBid": 13.5,
+      "currency": "USD",
+      "bidCount": 8,
+      "endDate": "2026-12-14T00:30:00.000Z",
+      "url": "https://www.ebay.com/itm/128240723150?_skw=Felix+Hernandez+Baseball&hash=item1ddbbe24ce:g:9GIAAeSwdvFrGFr2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|377715898582|0",
       "athlete": "Elias Diaz",
       "sport": "Baseball",
@@ -1841,6 +1013,42 @@
       "bidCount": 0,
       "endDate": "2026-12-14T00:30:00.000Z",
       "url": "https://www.ebay.com/itm/377715898582?_skw=Elias+Diaz+Baseball&hash=item57f19f38d6:g:JdEAAeSwBi9rGGMD&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|137984491372|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "2025 Topps Heritage Eugenio Suarez Light Purple Parallel Diamondbacks #223",
+      "image": "https://i.ebayimg.com/images/g/7loAAeSwnTNoIpHF/s-l225.jpg",
+      "currentBid": 0.75,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:31:26.000Z",
+      "url": "https://www.ebay.com/itm/137984491372?_skw=Eugenio+Suarez+Baseball&hash=item2020843f6c:g:7loAAeSwnTNoIpHF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|307321829770|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2022 Topps Chrome Platinum Felix Hernandez  GOLD #18/50 Seattle Mariners",
+      "image": "https://i.ebayimg.com/images/g/wWwAAeSwDvZrFdY4/s-l225.jpg",
+      "currentBid": 10,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:32:39.000Z",
+      "url": "https://www.ebay.com/itm/307321829770?_skw=Felix+Hernandez+Baseball&hash=item478dcef98a:g:wWwAAeSwDvZrFdY4&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|128240773589|0",
+      "athlete": "Dave Concepcion",
+      "sport": "Baseball",
+      "title": "1984 Donruss Dave Concepcion Radiant Rare Diamond Kings #2b Reds CGC 5.5",
+      "image": "https://i.ebayimg.com/images/g/Nj8AAeSw1BJrGGZD/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-14T00:34:17.000Z",
+      "url": "https://www.ebay.com/itm/128240773589?_skw=Dave+Concepcion+Baseball&hash=item1ddbbee9d5:g:Nj8AAeSw1BJrGGZD&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|960281925653|0",
@@ -1891,6 +1099,30 @@
       "url": "https://www.ebay.com/itm/920233863275?_skw=Carlos+Narvaez+Baseball&hash=itemd64236686b:g:fUMAAeSwqQFrFhxK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|168909939371|0",
+      "athlete": "Brayan Rocchio",
+      "sport": "Baseball",
+      "title": "Topps 2026 Topps Heritage - Brayan Rocchio RC Rookie Card #368 Guardians",
+      "image": "https://i.ebayimg.com/images/g/zQUAAeSwnNFqzB6z/s-l225.jpg",
+      "currentBid": 0.29,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:45:56.000Z",
+      "url": "https://www.ebay.com/itm/168909939371?_skw=Brayan+Rocchio+Baseball&hash=item2753d122ab:g:zQUAAeSwnNFqzB6z&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|820446258786|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "2011 Bowman Platinum Félix Hernández #30 Red Near Mint Seattle MLB Baseball Card",
+      "image": "https://i.ebayimg.com/images/g/1EkAAeSwENVqYA0i/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:49:10.000Z",
+      "url": "https://www.ebay.com/itm/820446258786?_skw=Felix+Hernandez+Baseball&hash=itembf06686662:g:1EkAAeSwENVqYA0i&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|128240143065|0",
       "athlete": "Carlos Carrasco",
       "sport": "Baseball",
@@ -1901,6 +1133,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T00:51:36.000Z",
       "url": "https://www.ebay.com/itm/128240143065?_skw=Carlos+Carrasco+Baseball&hash=item1ddbb54ad9:g:UF4AAeSw1DhrF-~D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|198849998035|0",
+      "athlete": "Brayan Rocchio",
+      "sport": "Baseball",
+      "title": "2023 Topps Heritage Brayan Rocchio Blue Sparkle RC #533 Guardians",
+      "image": "https://i.ebayimg.com/images/g/rbMAAeSwhDZrFgKl/s-l225.jpg",
+      "currentBid": 1.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:52:13.000Z",
+      "url": "https://www.ebay.com/itm/198849998035?_skw=Brayan+Rocchio+Baseball&hash=item2e4c622cd3:g:rbMAAeSwhDZrFgKl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|237232062681|0",
@@ -1925,6 +1169,30 @@
       "bidCount": 0,
       "endDate": "2026-12-14T00:55:16.000Z",
       "url": "https://www.ebay.com/itm/287784139404?_skw=Angel+Zerpa+Baseball&hash=item4301457a8c:g:UXEAAeSw38JrA457&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|801012664847|0",
+      "athlete": "Eugenio Suarez",
+      "sport": "Baseball",
+      "title": "Topps Archives Sig 2022 Eugenio Suarez Reds Autograph 71 /97 PSA 8 MM-MT",
+      "image": "https://i.ebayimg.com/images/g/gvgAAeSwqhJqeObA/s-l225.jpg",
+      "currentBid": 75,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:55:46.000Z",
+      "url": "https://www.ebay.com/itm/801012664847?_skw=Eugenio+Suarez+Baseball&hash=itemba80134a0f:g:gvgAAeSwqhJqeObA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|237195042054|0",
+      "athlete": "Felix Hernandez",
+      "sport": "Baseball",
+      "title": "Felix Hernandez 2014 Topps Stadium Club #179 Seattle Mariners",
+      "image": "https://i.ebayimg.com/images/g/pFMAAeSwXHtqoX2F/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T00:56:01.000Z",
+      "url": "https://www.ebay.com/itm/237195042054?_skw=Felix+Hernandez+Baseball&hash=item3739ed1d06:g:pFMAAeSwXHtqoX2F&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|237190509016|0",
@@ -2035,6 +1303,42 @@
       "url": "https://www.ebay.com/itm/407415955728?_skw=Andruw+Monasterio+Baseball&hash=item5edbe22110:g:8icAAeSwdXdrFgdz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|860210687720|0",
+      "athlete": "Brayan Rocchio",
+      "sport": "Baseball",
+      "title": "Brayan Rocchio 2023 Panini Revolution Rookie Cleveland Guardians RC #100 Astro",
+      "image": "https://i.ebayimg.com/images/g/Vj8AAeSwZqJqE0VL/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T01:21:37.000Z",
+      "url": "https://www.ebay.com/itm/860210687720?_skw=Brayan+Rocchio+Baseball&hash=itemc8488d6ee8:g:Vj8AAeSwZqJqE0VL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|900151737714|0",
+      "athlete": "Carlos Narvaez",
+      "sport": "Baseball",
+      "title": "2025 Topps Chrome Platinum Anniversary - Carlos Narvaez #256 (RC)",
+      "image": "https://i.ebayimg.com/images/g/EdYAAeSwTARq8RkF/s-l225.jpg",
+      "currentBid": 2.49,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T01:22:28.000Z",
+      "url": "https://www.ebay.com/itm/900151737714?_skw=Carlos+Narvaez+Baseball&hash=itemd195397d72:g:EdYAAeSwTARq8RkF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|960282014058|0",
+      "athlete": "Carlos Narvaez",
+      "sport": "Baseball",
+      "title": "2026 Topps Series 1 - Carlos Narvaez #344 Diamante Foil",
+      "image": "https://i.ebayimg.com/images/g/h-MAAeSwKRRqBMXD/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T01:23:50.000Z",
+      "url": "https://www.ebay.com/itm/960282014058?_skw=Carlos+Narvaez+Baseball&hash=itemdf9544b16a:g:h-MAAeSwKRRqBMXD&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|257885850988|0",
       "athlete": "Andres Chaparro",
       "sport": "Baseball",
@@ -2057,6 +1361,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T01:30:01.000Z",
       "url": "https://www.ebay.com/itm/128228292921?_skw=Anthony+Santander+Baseball&hash=item1ddb007939:g:1esAAeSwvm5rD4HV&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|237225975442|0",
+      "athlete": "Carlos Narvaez",
+      "sport": "Baseball",
+      "title": "2025 Topps Inception Hot Pink 16/35 Carlos Narvaez #77 Rookie RC",
+      "image": "https://i.ebayimg.com/images/g/J4EAAeSw7ntrEfUt/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-14T01:33:44.000Z",
+      "url": "https://www.ebay.com/itm/237225975442?_skw=Carlos+Narvaez+Baseball&hash=item373bc51e92:g:J4EAAeSw7ntrEfUt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|860210729847|0",
@@ -2083,14 +1399,26 @@
       "url": "https://www.ebay.com/itm/336931881600?_skw=Andruw+Monasterio+Baseball&hash=item4e72b48280:g:8JUAAeSwjF1qV5zB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|377716313808|0",
+      "athlete": "Brayan Rocchio",
+      "sport": "Baseball",
+      "title": "2026 Topps Chrome Update Brayan Rocchio Yellow Refractor #/275 Guardians",
+      "image": "https://i.ebayimg.com/images/g/d9MAAeSwpvZrGJwv/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T01:39:42.000Z",
+      "url": "https://www.ebay.com/itm/377716313808?_skw=Brayan+Rocchio+Baseball&hash=item57f1a58ed0:g:d9MAAeSwpvZrGJwv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|267864821803|0",
       "athlete": "Bradgley Rodriguez",
       "sport": "Baseball",
       "title": "Bradgley Rodriguez 2026 Topps Chrome Rookie Auto Pink Refractor 32/250 Padre SC2",
       "image": "https://i.ebayimg.com/images/g/rRsAAeSwF0JrFOhZ/s-l225.jpg",
-      "currentBid": 0.99,
+      "currentBid": 3.99,
       "currency": "USD",
-      "bidCount": 1,
+      "bidCount": 2,
       "endDate": "2026-12-14T01:41:00.000Z",
       "url": "https://www.ebay.com/itm/267864821803?_skw=Bradgley+Rodriguez+Baseball&hash=item3e5dfcd02b:g:rRsAAeSwF0JrFOhZ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
@@ -2155,6 +1483,18 @@
       "url": "https://www.ebay.com/itm/840198491714?_skw=Carlos+Garcia+Baseball&hash=itemc39fbb8e42:g:mlEAAOSw6~NlxNmO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|840198178626|0",
+      "athlete": "Carlos Narvaez",
+      "sport": "Baseball",
+      "title": "2025 Topps Chrome CARLOS NARVAEZ Auto Refractor /499 #RA-CAN RC",
+      "image": "https://i.ebayimg.com/images/g/NFYAAeSwielrFelC/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 2,
+      "endDate": "2026-12-14T01:55:00.000Z",
+      "url": "https://www.ebay.com/itm/840198178626?_skw=Carlos+Narvaez+Baseball&hash=itemc39fb6c742:g:NFYAAeSwielrFelC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|840190102569|0",
       "athlete": "Bob Abreu",
       "sport": "Baseball",
@@ -2189,6 +1529,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T01:58:41.000Z",
       "url": "https://www.ebay.com/itm/137990769562?_skw=Adbert+Alzolay+Baseball&hash=item2020e40b9a:g:RIsAAOSweYRnntDX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|840198236079|0",
+      "athlete": "Brayan Rocchio",
+      "sport": "Baseball",
+      "title": "2019 Bowman Chrome BRAYAN ROCCHIO Auto Refractor #CPA-BR",
+      "image": "https://i.ebayimg.com/images/g/UPIAAeSw3B9rFfJS/s-l225.jpg",
+      "currentBid": 4,
+      "currency": "USD",
+      "bidCount": 4,
+      "endDate": "2026-12-14T01:59:00.000Z",
+      "url": "https://www.ebay.com/itm/840198236079?_skw=Brayan+Rocchio+Baseball&hash=itemc39fb7a7af:g:UPIAAeSw3B9rFfJS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|137990772837|0",
@@ -2498,7 +1850,7 @@
       "image": "https://i.ebayimg.com/images/g/Vn0AAeSwlEJrEwXY/s-l225.jpg",
       "currentBid": 0.99,
       "currency": "USD",
-      "bidCount": 0,
+      "bidCount": 1,
       "endDate": "2026-12-14T02:30:05.000Z",
       "url": "https://www.ebay.com/itm/880178313097?_skw=Felix+Escalona+Baseball&hash=itemcceeb73789:g:Vn0AAeSwlEJrEwXY&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
@@ -2659,6 +2011,18 @@
       "url": "https://www.ebay.com/itm/840190227446?_skw=Carlos+Guillen+Baseball&hash=itemc39f3d73f6:g:GNUAAeSwIvVrEcCt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|960282226422|0",
+      "athlete": "Anthony Santander",
+      "sport": "Baseball",
+      "title": "2025 Topps Series 1 - League Leaders Aaron Judge, Juan Soto, Anthony Santander ",
+      "image": "https://i.ebayimg.com/images/g/xpgAAeSw6eZqFNul/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T02:57:08.000Z",
+      "url": "https://www.ebay.com/itm/960282226422?_skw=Anthony+Santander+Baseball&hash=itemdf9547eef6:g:xpgAAeSw6eZqFNul&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|920226477249|0",
       "athlete": "Brusdar Graterol",
       "sport": "Baseball",
@@ -2731,6 +2095,18 @@
       "url": "https://www.ebay.com/itm/237232282291?_skw=Antonio+Senzatela+Baseball&hash=item373c255ab3:g:c3AAAeSwn7NrFiN0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|287784354968|0",
+      "athlete": "Anthony Santander",
+      "sport": "Baseball",
+      "title": "2025 Topps #79 AL Leaders HR Aaron Judge/Anthony Santander/Juan Soto",
+      "image": "https://i.ebayimg.com/images/g/d2AAAeSwLrpq-mdD/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T03:14:42.000Z",
+      "url": "https://www.ebay.com/itm/287784354968?_skw=Anthony+Santander+Baseball&hash=item430148c498:g:d2AAAeSwLrpq-mdD&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|407407574897|0",
       "athlete": "Bradgley Rodriguez",
       "sport": "Baseball",
@@ -2755,6 +2131,18 @@
       "url": "https://www.ebay.com/itm/880185542579?_skw=Ali+Sanchez+Baseball&hash=itemccef2587b3:g:FCMAAeSwwG9rA2LS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|287784355461|0",
+      "athlete": "Anthony Santander",
+      "sport": "Baseball",
+      "title": "2025 Topps Pristine #258 Anthony Santander",
+      "image": "https://i.ebayimg.com/images/g/jUkAAeSwiAJq-mdH/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T03:15:34.000Z",
+      "url": "https://www.ebay.com/itm/287784355461?_skw=Anthony+Santander+Baseball&hash=item430148c685:g:jUkAAeSwiAJq-mdH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|168910130736|0",
       "athlete": "German Gonzalez",
       "sport": "Baseball",
@@ -2772,9 +2160,9 @@
       "sport": "Baseball",
       "title": "2020 Topps Heritage Lewis Thorpe Brusdar Graterol RS White #74 Twins",
       "image": "https://i.ebayimg.com/images/g/XRwAAeSww9drF~FL/s-l225.jpg",
-      "currentBid": 0.99,
+      "currentBid": 2.26,
       "currency": "USD",
-      "bidCount": 1,
+      "bidCount": 2,
       "endDate": "2026-12-14T03:25:35.000Z",
       "url": "https://www.ebay.com/itm/377714785706?_skw=Brusdar+Graterol+Baseball&hash=item57f18e3daa:g:XRwAAeSww9drF~FL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
@@ -3024,7 +2412,7 @@
       "sport": "Baseball",
       "title": "2023 Topps Chrome Carlos Perez Rookie Auto Purple Speckle 098/299 SGC 10",
       "image": "https://i.ebayimg.com/images/g/hmYAAeSwZbpq8V6V/s-l225.jpg",
-      "currentBid": 20,
+      "currentBid": 14.99,
       "currency": "USD",
       "bidCount": 0,
       "endDate": "2026-12-14T05:50:18.000Z",
@@ -3077,6 +2465,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T08:10:10.000Z",
       "url": "https://www.ebay.com/itm/267865810606?_skw=German+Gonzalez+Baseball&hash=item3e5e0be6ae:g:7wYAAeSwBhZrA~SQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|336932302147|0",
+      "athlete": "Brusdar Graterol",
+      "sport": "Baseball",
+      "title": "Panini 2020 Contenders Optic Brusdar Graterol Cracked Ice Auto /23",
+      "image": "https://i.ebayimg.com/images/g/02AAAeSwzrdrEobk/s-l225.jpg",
+      "currentBid": 7.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T09:25:35.000Z",
+      "url": "https://www.ebay.com/itm/336932302147?_skw=Brusdar+Graterol+Baseball&hash=item4e72baed43:g:02AAAeSwzrdrEobk&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|801001504498|0",
@@ -3209,6 +2609,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T15:03:32.000Z",
       "url": "https://www.ebay.com/itm/117560657700?_skw=Alcides+Escobar+Baseball&hash=item1b5f294724:g:tRIAAeSwt81qQbJ6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|377712402815|0",
+      "athlete": "Brusdar Graterol",
+      "sport": "Baseball",
+      "title": "2021 Topps Series 1 Black Brusdar Graterol #85",
+      "image": "https://i.ebayimg.com/images/g/5AAAAOSwLphmWYq7/s-l225.jpg",
+      "currentBid": 5,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T15:20:19.000Z",
+      "url": "https://www.ebay.com/itm/377712402815?_skw=Brusdar+Graterol+Baseball&hash=item57f169e17f:g:5AAAAOSwLphmWYq7&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|820435961298|0",
@@ -3403,6 +2815,18 @@
       "url": "https://www.ebay.com/itm/820449956518?_skw=Carlos+Gonzalez+Baseball&hash=itembf06a0d2a6:g:n10AAeSwF6dq1l-w&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|920229307069|0",
+      "athlete": "Brusdar Graterol",
+      "sport": "Baseball",
+      "title": "Topps 2019 Bowman Chrome Prospects Brusdar Graterol BCP-6 Twins Gold /50",
+      "image": "https://i.ebayimg.com/images/g/zsgAAeSw8l9q-1m0/s-l225.jpg",
+      "currentBid": 5,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T19:30:55.000Z",
+      "url": "https://www.ebay.com/itm/920229307069?_skw=Brusdar+Graterol+Baseball&hash=itemd641f0e2bd:g:zsgAAeSw8l9q-1m0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|840200790992|0",
       "athlete": "Andry Lara",
       "sport": "Baseball",
@@ -3413,6 +2837,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T19:48:03.000Z",
       "url": "https://www.ebay.com/itm/840200790992?_skw=Andry+Lara+Baseball&hash=itemc39fdea3d0:g:zXIAAeSwgblqY7Jt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|117560934741|0",
+      "athlete": "Elias Diaz",
+      "sport": "Baseball",
+      "title": "2025 Topps Series 2 Elias Diaz— Sand Glitter- San Diego Padres #501",
+      "image": "https://i.ebayimg.com/images/g/WjEAAeSwxn9qv3yA/s-l225.jpg",
+      "currentBid": 0.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T19:50:46.000Z",
+      "url": "https://www.ebay.com/itm/117560934741?_skw=Elias+Diaz+Baseball&hash=item1b5f2d8155:g:WjEAAeSwxn9qv3yA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|880187583283|0",
@@ -3437,6 +2873,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T20:08:21.000Z",
       "url": "https://www.ebay.com/itm/147718648957?_skw=Carlos+Carrasco+Baseball&hash=item2264b7b47d:g:0uUAAeSwnEBrDdeP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|920229401996|0",
+      "athlete": "Elias Diaz",
+      "sport": "Baseball",
+      "title": "Donruss 2018 Panini Donruss Elias Diaz Pittsburgh Pirates PPM-EL Memorabilia",
+      "image": "https://i.ebayimg.com/images/g/2IQAAeSwS8prDdgC/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T20:10:51.000Z",
+      "url": "https://www.ebay.com/itm/920229401996?_skw=Elias+Diaz+Baseball&hash=itemd641f2558c:g:2IQAAeSwS8prDdgC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|801016116871|0",
@@ -3473,6 +2921,18 @@
       "bidCount": 0,
       "endDate": "2026-12-14T20:33:23.000Z",
       "url": "https://www.ebay.com/itm/920229449965?_skw=Bradgley+Rodriguez+Baseball&hash=itemd641f310ed:g:rlQAAeSw7ytqzTS6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|307323385288|0",
+      "athlete": "Antonio Senzatela",
+      "sport": "Baseball",
+      "title": "Topps 2026 Update Series Antonio Senzatela Base Set Colorado Rockies #US119",
+      "image": "https://i.ebayimg.com/images/g/MmEAAeSw8KRrFx0s/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T20:55:41.000Z",
+      "url": "https://www.ebay.com/itm/307323385288?_skw=Antonio+Senzatela+Baseball&hash=item478de6b5c8:g:MmEAAeSw8KRrFx0s&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|366866572790|0",
@@ -3533,6 +2993,30 @@
       "bidCount": 0,
       "endDate": "2026-12-14T22:59:40.000Z",
       "url": "https://www.ebay.com/itm/287785936033?_skw=Carlos+Martinez+Baseball&hash=item430160e4a1:g:HM0AAeSwJ4hq380B&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|820459443194|0",
+      "athlete": "Bradgley Rodriguez",
+      "sport": "Baseball",
+      "title": "2026 Topps Chrome Update Baseball Bradgley Rodriguez RC San Diego Padres",
+      "image": "https://i.ebayimg.com/images/g/DQcAAeSwCjtrGddx/s-l225.jpg",
+      "currentBid": 0.01,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T23:00:00.000Z",
+      "url": "https://www.ebay.com/itm/820459443194?_skw=Bradgley+Rodriguez+Baseball&hash=itembf073193fa:g:DQcAAeSwCjtrGddx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|227651697535|0",
+      "athlete": "Elias Diaz",
+      "sport": "Baseball",
+      "title": "2022 Topps Series 1 Elias Díaz San Diego Padres card #28 Base Set",
+      "image": "https://i.ebayimg.com/images/g/A24AAeSwwj9rDgaR/s-l225.jpg",
+      "currentBid": 0.5,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-14T23:28:56.000Z",
+      "url": "https://www.ebay.com/itm/227651697535?_skw=Elias+Diaz+Baseball&hash=item3501193b7f:g:A24AAeSwwj9rDgaR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|227651701773|0",
@@ -3698,7 +3182,7 @@
       "image": "https://i.ebayimg.com/images/g/aH0AAeSwvh9rGTOn/s-l225.jpg",
       "currentBid": 0.99,
       "currency": "USD",
-      "bidCount": 0,
+      "bidCount": 1,
       "endDate": "2026-12-15T01:00:00.000Z",
       "url": "https://www.ebay.com/itm/128241861291?_skw=Carlos+Zambrano+Baseball&hash=item1ddbcf82ab:g:aH0AAeSwvh9rGTOn&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
@@ -3727,6 +3211,18 @@
       "url": "https://www.ebay.com/itm/960285572270?_skw=Carlos+Guzman+Baseball&hash=itemdf957afcae:g:wQUAAeSwPGtqZ2vR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|940152639067|0",
+      "athlete": "Avisail Garcia",
+      "sport": "Baseball",
+      "title": "AVISAIL GARCIA 2011 TOPPS HERITAGE MINOR LEAGUE REAL ONE AUTOGRAPHS /99 Q8928",
+      "image": "https://i.ebayimg.com/images/g/Vn0AAeSw7ntrFz8I/s-l225.jpg",
+      "currentBid": 1,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T01:15:00.000Z",
+      "url": "https://www.ebay.com/itm/940152639067?_skw=Avisail+Garcia+Baseball&hash=itemdae576ce5b:g:Vn0AAeSw7ntrFz8I&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|336933349403|0",
       "athlete": "David Peralta",
       "sport": "Baseball",
@@ -3751,6 +3247,18 @@
       "url": "https://www.ebay.com/itm/128242326434?_skw=Carlos+Gonzalez+Baseball&hash=item1ddbd69ba2:g:qsYAAeSwpNNrGXUG&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|327497539823|0",
+      "athlete": "Carlos Gonzalez",
+      "sport": "Baseball",
+      "title": "2012 Bowman Platinum - Autographed Relic Carlos Gonzalez #AR-CG (AU, MEM)",
+      "image": "https://i.ebayimg.com/images/g/I6cAAeSw21hq7RDt/s-l225.jpg",
+      "currentBid": 4,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T01:30:01.000Z",
+      "url": "https://www.ebay.com/itm/327497539823?_skw=Carlos+Gonzalez+Baseball&hash=item4c405fe0ef:g:I6cAAeSw21hq7RDt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|257889818347|0",
       "athlete": "Bob Abreu",
       "sport": "Baseball",
@@ -3761,6 +3269,18 @@
       "bidCount": 0,
       "endDate": "2026-12-15T01:32:36.000Z",
       "url": "https://www.ebay.com/itm/257889818347?_skw=Bob+Abreu+Baseball&hash=item3c0b6e56eb:g:BPEAAeSwAmdqzXt9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|960274761183|0",
+      "athlete": "Avisail Garcia",
+      "sport": "Baseball",
+      "title": "2013 Bowman Orange Avisail Garcia RC #84 Tigers /250",
+      "image": "https://i.ebayimg.com/images/g/yoMAAeSwfndqvZrO/s-l225.jpg",
+      "currentBid": 1.79,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T01:32:49.000Z",
+      "url": "https://www.ebay.com/itm/960274761183?_skw=Avisail+Garcia+Baseball&hash=itemdf94d605df:g:yoMAAeSwfndqvZrO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|960274762460|0",
@@ -3785,6 +3305,18 @@
       "bidCount": 0,
       "endDate": "2026-12-15T01:33:36.000Z",
       "url": "https://www.ebay.com/itm/267863883390?_skw=David+Peralta+Baseball&hash=item3e5dee7e7e:g:YwEAAeSwE5lq0XCL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|366867028590|0",
+      "athlete": "Avisail Garcia",
+      "sport": "Baseball",
+      "title": "Topps 2018 Big League Avisail Garcia Chicago White Sox #87 Parallel 74/100",
+      "image": "https://i.ebayimg.com/images/g/pIsAAeSwnbBrDiR~/s-l225.jpg",
+      "currentBid": 1.25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T01:38:31.000Z",
+      "url": "https://www.ebay.com/itm/366867028590?_skw=Avisail+Garcia+Baseball&hash=item556afa9a6e:g:pIsAAeSwnbBrDiR~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|257889827985|0",
@@ -3871,6 +3403,42 @@
       "url": "https://www.ebay.com/itm/227651930912?_skw=Andruw+Monasterio+Baseball&hash=item35011ccb20:g:5gcAAeSwsqtq8n91&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|377718658005|0",
+      "athlete": "Carlos Gonzalez",
+      "sport": "Baseball",
+      "title": "2017 Triple Threads Carlos Gonzalez Amber #/150 Rockies",
+      "image": "https://i.ebayimg.com/images/g/DiYAAeSwbthrGZsL/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T02:27:58.000Z",
+      "url": "https://www.ebay.com/itm/377718658005?_skw=Carlos+Gonzalez+Baseball&hash=item57f1c953d5:g:DiYAAeSwbthrGZsL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|137992823195|0",
+      "athlete": "Andruw Monasterio",
+      "sport": "Baseball",
+      "title": "Topps 2024 Series 1 Andruw Monasterio Purple Holofoil #240 /799",
+      "image": "https://i.ebayimg.com/images/g/ykMAAeSwfOVrDjE6/s-l225.jpg",
+      "currentBid": 1.5,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T02:35:32.000Z",
+      "url": "https://www.ebay.com/itm/137992823195?_skw=Andruw+Monasterio+Baseball&hash=item202103619b:g:ykMAAeSwfOVrDjE6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|168912382183|0",
+      "athlete": "Andruw Monasterio",
+      "sport": "Baseball",
+      "title": "2026 Topps Series 2 Andruw Monasterio Purple Foil Card # 653 SN 131/250",
+      "image": "https://i.ebayimg.com/images/g/kK4AAeSwdb9qqz0S/s-l225.jpg",
+      "currentBid": 10.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T02:40:39.000Z",
+      "url": "https://www.ebay.com/itm/168912382183?_skw=Andruw+Monasterio+Baseball&hash=item2753f668e7:g:kK4AAeSwdb9qqz0S&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|960284140690|0",
       "athlete": "Carlos Martinez",
       "sport": "Baseball",
@@ -3881,6 +3449,18 @@
       "bidCount": 1,
       "endDate": "2026-12-15T02:45:00.000Z",
       "url": "https://www.ebay.com/itm/960284140690?_skw=Carlos+Martinez+Baseball&hash=itemdf95652492:g:rzwAAeSwLaBrFsRI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|377718254612|0",
+      "athlete": "Antonio Senzatela",
+      "sport": "Baseball",
+      "title": "2017 Panini National Treasures Antonio Senzatela Patch Gold Auto RC #/49 Rockies",
+      "image": "https://i.ebayimg.com/images/g/sQMAAeSwUpJrGXWJ/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T02:45:05.000Z",
+      "url": "https://www.ebay.com/itm/377718254612?_skw=Antonio+Senzatela+Baseball&hash=item57f1c32c14:g:sQMAAeSwUpJrGXWJ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|117563720959|0",
@@ -3924,11 +3504,35 @@
       "sport": "Baseball",
       "title": "1971 Topps Set-Break #538 Angel Bravo NR-MINT *GMCARDS*",
       "image": "https://i.ebayimg.com/images/g/IDsAAeSwqb9rEyD8/s-l225.jpg",
-      "currentBid": 0.9,
+      "currentBid": 3.1,
       "currency": "USD",
-      "bidCount": 2,
+      "bidCount": 4,
       "endDate": "2026-12-15T03:05:30.000Z",
       "url": "https://www.ebay.com/itm/860204439687?_skw=Angel+Bravo+Baseball&hash=itemc8482e1887:g:IDsAAeSwqb9rEyD8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|920230467801|0",
+      "athlete": "Antonio Senzatela",
+      "sport": "Baseball",
+      "title": "Topps 2026 Antonio Senzatela Rockies Serial Numbered Parallel #US119 /250",
+      "image": "https://i.ebayimg.com/images/g/igEAAeSwYAhq1s1S/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T03:10:54.000Z",
+      "url": "https://www.ebay.com/itm/920230467801?_skw=Antonio+Senzatela+Baseball&hash=itemd6420298d9:g:igEAAeSwYAhq1s1S&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|128242514120|0",
+      "athlete": "Carlos Zambrano",
+      "sport": "Baseball",
+      "title": "2008 SPx Carlos Zambrano Jake Peavy Aaron Harang Winning Silver Patch #/25",
+      "image": "https://i.ebayimg.com/images/g/G8MAAeSw-6xrGZaT/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-15T03:12:00.000Z",
+      "url": "https://www.ebay.com/itm/128242514120?_skw=Carlos+Zambrano+Baseball&hash=item1ddbd978c8:g:G8MAAeSw-6xrGZaT&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|377717472505|0",
@@ -4075,6 +3679,18 @@
       "url": "https://www.ebay.com/itm/801025766424?_skw=Carlos+Hernandez+Baseball&hash=itemba80db3418:g:Tt0AAeSweA9q-UOS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|198853049039|0",
+      "athlete": "Carlos Perez",
+      "sport": "Baseball",
+      "title": "2023 Topps Chrome Platinum Anniversary - Rookie Autographs - Carlos Perez",
+      "image": "https://i.ebayimg.com/images/g/9BMAAeSwUM1q1u~B/s-l225.jpg",
+      "currentBid": 7,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T05:38:10.000Z",
+      "url": "https://www.ebay.com/itm/198853049039?_skw=Carlos+Perez+Baseball&hash=item2e4c90bacf:g:9BMAAeSwUM1q1u~B&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|287780910204|0",
       "athlete": "Carlos Carrasco",
       "sport": "Baseball",
@@ -4183,6 +3799,18 @@
       "url": "https://www.ebay.com/itm/960287998258?_skw=Andry+Lara+Baseball&hash=itemdf95a00132:g:hY4AAeSwx8xq14Yi&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|366873092876|0",
+      "athlete": "Carlos Carrasco",
+      "sport": "Baseball",
+      "title": "Carlos Carrasco #2 Art Card Limited 20/50 Edward Vela Signed (Cleveland Indians)",
+      "image": "https://i.ebayimg.com/images/g/woYAAeSwmRJrGuWI/s-l225.jpg",
+      "currentBid": 1.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T17:47:10.000Z",
+      "url": "https://www.ebay.com/itm/366873092876?_skw=Carlos+Carrasco+Baseball&hash=item556b57230c:g:woYAAeSwmRJrGuWI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|117562118032|0",
       "athlete": "Angel Zerpa",
       "sport": "Baseball",
@@ -4253,6 +3881,18 @@
       "bidCount": 0,
       "endDate": "2026-12-15T19:56:33.000Z",
       "url": "https://www.ebay.com/itm/336934445859?_skw=Carlos+Hernandez+Baseball&hash=item4e72dba323:g:GIQAAeSwB9drGGDz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|407420238020|0",
+      "athlete": "Andry Lara",
+      "sport": "Baseball",
+      "title": "Topps Series 2 Andry Lara 1991 Autographs RC Auto /99 #91A-AND",
+      "image": "https://i.ebayimg.com/images/g/fm4AAeSwy9drBe08/s-l225.jpg",
+      "currentBid": 0.77,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-15T20:03:22.000Z",
+      "url": "https://www.ebay.com/itm/407420238020?_skw=Andry+Lara+Baseball&hash=item5edc2378c4:g:fm4AAeSwy9drBe08&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|168913975333|0",
@@ -4423,6 +4063,18 @@
       "url": "https://www.ebay.com/itm/377721321873?_skw=Carlos+Valderrama+Baseball&hash=item57f1f1f991:g:--oAAeSwNz5rGs6w&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|407420652782|0",
+      "athlete": "Andry Lara",
+      "sport": "Baseball",
+      "title": "2026 Topps Chrome - Retail Rookie Autographs Andry Lara #RA-AL (AU, RC)",
+      "image": "https://i.ebayimg.com/images/g/evEAAeSwWrtq~Pan/s-l225.jpg",
+      "currentBid": 2,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T00:54:24.000Z",
+      "url": "https://www.ebay.com/itm/407420652782?_skw=Andry+Lara+Baseball&hash=item5edc29ccee:g:evEAAeSwWrtq~Pan&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|900156557630|0",
       "athlete": "David Peralta",
       "sport": "Baseball",
@@ -4469,6 +4121,18 @@
       "bidCount": 0,
       "endDate": "2026-12-16T01:47:00.000Z",
       "url": "https://www.ebay.com/itm/267867334517?_skw=Carlos+Guillen+Baseball&hash=item3e5e232775:g:cyYAAeSw1DhrGIpx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|147720534062|0",
+      "athlete": "Andry Lara",
+      "sport": "Baseball",
+      "title": "2026 Topps Chrome Blue Refractor #RAAL Andry Lara RC Rookie AUTO 125/150",
+      "image": "https://i.ebayimg.com/images/g/SxkAAeSwNpFrGLZP/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 1,
+      "endDate": "2026-12-16T02:00:44.000Z",
+      "url": "https://www.ebay.com/itm/147720534062?_skw=Andry+Lara+Baseball&hash=item2264d4782e:g:SxkAAeSwNpFrGLZP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|237236598838|0",
@@ -4795,6 +4459,18 @@
       "url": "https://www.ebay.com/itm/117558277115?_skw=Carlos+Hernandez+Baseball&hash=item1b5f04f3fb:g:x~IAAeSw2QxrFETL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|168915990714|0",
+      "athlete": "Anderson Espinoza",
+      "sport": "Baseball",
+      "title": "2017 Topps Pro Debut Anderson Espinoza Orange Rookie Autograph Card #165 SN01/25",
+      "image": "https://i.ebayimg.com/images/g/jzQAAeSwL6JpJIIv/s-l225.jpg",
+      "currentBid": 11.49,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T15:44:16.000Z",
+      "url": "https://www.ebay.com/itm/168915990714?_skw=Anderson+Espinoza+Baseball&hash=item27542d78ba:g:jzQAAeSwL6JpJIIv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|267865190128|0",
       "athlete": "Brayan Villarreal",
       "sport": "Baseball",
@@ -4807,6 +4483,18 @@
       "url": "https://www.ebay.com/itm/267865190128?_skw=Brayan+Villarreal+Baseball&hash=item3e5e026ef0:g:wDAAAOSwS4Fmou9n&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|960280838595|0",
+      "athlete": "Angel Zerpa",
+      "sport": "Baseball",
+      "title": "2022 Panini Select Angel Zerpa #204 Rookie Card (RC) - Kansas City Royals",
+      "image": "https://i.ebayimg.com/images/g/a1kAAOSwAGZmMWqm/s-l225.jpg",
+      "currentBid": 1.33,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T16:35:35.000Z",
+      "url": "https://www.ebay.com/itm/960280838595?_skw=Angel+Zerpa+Baseball&hash=itemdf9532c1c3:g:a1kAAOSwAGZmMWqm&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|227654460263|0",
       "athlete": "Carlos Asuaje",
       "sport": "Baseball",
@@ -4817,6 +4505,18 @@
       "bidCount": 0,
       "endDate": "2026-12-16T16:48:34.000Z",
       "url": "https://www.ebay.com/itm/227654460263?_skw=Carlos+Asuaje+Baseball&hash=item3501436367:g:IQkAAeSwz9RrEEux&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|117563243242|0",
+      "athlete": "Asdrubal Cabrera",
+      "sport": "Baseball",
+      "title": "2004 Just Minors Just Rookies Asdrubal Cabrera #16 & 2011 Topps Heritage # 215",
+      "image": "https://i.ebayimg.com/images/g/sCMAAOSwYCdjb7ou/s-l225.jpg",
+      "currentBid": 0.89,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T16:53:55.000Z",
+      "url": "https://www.ebay.com/itm/117563243242?_skw=Asdrubal+Cabrera+Baseball&hash=item1b5f50baea:g:sCMAAOSwYCdjb7ou&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|801007119789|0",
@@ -4879,6 +4579,30 @@
       "url": "https://www.ebay.com/itm/820458744743?_skw=Carlos+Garcia+Baseball&hash=itembf0726eba7:g:gcMAAeSwTCBrGaO2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|128242665628|0",
+      "athlete": "Angel Zerpa",
+      "sport": "Baseball",
+      "title": "Panini 2022 Select RJA-AZ Angel Zerpa Kansas City Royals Holo Prizm Auto /199 RC",
+      "image": "https://i.ebayimg.com/images/g/J4AAAeSwwTFrEHVQ/s-l225.jpg",
+      "currentBid": 25,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T19:46:38.000Z",
+      "url": "https://www.ebay.com/itm/128242665628?_skw=Angel+Zerpa+Baseball&hash=item1ddbdbc89c:g:J4AAAeSwwTFrEHVQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|117558276990|0",
+      "athlete": "Asdrubal Cabrera",
+      "sport": "Baseball",
+      "title": "Asdrubal Cabrera 2012 Bowman #167 Indians FREE SHIPPING StackedPacks",
+      "image": "https://i.ebayimg.com/images/g/MBYAAeSwh95rFETF/s-l225.jpg",
+      "currentBid": 0.49,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-16T21:03:05.000Z",
+      "url": "https://www.ebay.com/itm/117558276990?_skw=Asdrubal+Cabrera+Baseball&hash=item1b5f04f37e:g:MBYAAeSwh95rFETF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|407422959151|0",
       "athlete": "Alvaro Espinoza",
       "sport": "Baseball",
@@ -4927,6 +4651,18 @@
       "url": "https://www.ebay.com/itm/820446166993?_skw=Carlos+Silva+Baseball&hash=itembf0666ffd1:g:ErYAAOSwU2JoTxcd&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|407423109464|0",
+      "athlete": "Asdrubal Cabrera",
+      "sport": "Baseball",
+      "title": "2014 Topps Chrome Baseball Asdrubal Cabrera Blue Refractor /199 #200",
+      "image": "https://i.ebayimg.com/images/g/t-UAAeSw9rJrB38h/s-l225.jpg",
+      "currentBid": 1.29,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-17T00:39:07.000Z",
+      "url": "https://www.ebay.com/itm/407423109464?_skw=Asdrubal+Cabrera+Baseball&hash=item5edc4f4958:g:t-UAAeSw9rJrB38h&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|801007119788|0",
       "athlete": "Alex Escobar",
       "sport": "Baseball",
@@ -4937,6 +4673,18 @@
       "bidCount": 0,
       "endDate": "2026-12-17T01:16:19.000Z",
       "url": "https://www.ebay.com/itm/801007119788?_skw=Alex+Escobar+Baseball&hash=itemba7fbeadac:g:cxsAAeSwtthrFETK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|227655041620|0",
+      "athlete": "Angel Zerpa",
+      "sport": "Baseball",
+      "title": "2022 Topps Gypsy Queen Green Parallel Angel Zerpa RC #224 Kansas City Royals",
+      "image": "https://i.ebayimg.com/images/g/TFsAAOSweGtmajlt/s-l225.jpg",
+      "currentBid": 0.85,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-17T02:04:56.000Z",
+      "url": "https://www.ebay.com/itm/227655041620?_skw=Angel+Zerpa+Baseball&hash=item35014c4254:g:TFsAAOSweGtmajlt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|900159279117|0",
@@ -5021,6 +4769,18 @@
       "bidCount": 0,
       "endDate": "2026-12-17T03:16:38.000Z",
       "url": "https://www.ebay.com/itm/147722079541?_skw=Ali+Sanchez+Baseball&hash=item2264ec0d35:g:wH0AAeSwAIFrEN6r&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|168916977812|0",
+      "athlete": "Anderson Espinoza",
+      "sport": "Baseball",
+      "title": "RED SOX ANDERSON ESPINOZA Signed Autographed Bowman Chrome 1st Card",
+      "image": "https://i.ebayimg.com/images/g/11YAAeSwfvxq3KgQ/s-l225.jpg",
+      "currentBid": 5.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-17T03:27:09.000Z",
+      "url": "https://www.ebay.com/itm/168916977812?_skw=Anderson+Espinoza+Baseball&hash=item27543c8894:g:11YAAeSwfvxq3KgQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|801025122953|0",
@@ -5215,6 +4975,18 @@
       "url": "https://www.ebay.com/itm/198860244829?_skw=Angel+Bravo+Baseball&hash=item2e4cfe875d:g:hYIAAOSw8ARl62~4&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|407425363461|0",
+      "athlete": "Bo Diaz",
+      "sport": "Baseball",
+      "title": "Topps 1978 #708 Rookie Catchers Bo Diaz Dale Murphy Parrish Whitt RC",
+      "image": "https://i.ebayimg.com/images/g/Ip4AAeSw~Qtq0Ugb/s-l225.jpg",
+      "currentBid": 6.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-17T22:41:32.000Z",
+      "url": "https://www.ebay.com/itm/407425363461?_skw=Bo+Diaz+Baseball&hash=item5edc71ae05:g:Ip4AAeSw~Qtq0Ugb&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|860222568091|0",
       "athlete": "Carlos Quintana",
       "sport": "Baseball",
@@ -5225,6 +4997,18 @@
       "bidCount": 0,
       "endDate": "2026-12-17T22:53:25.000Z",
       "url": "https://www.ebay.com/itm/860222568091?_skw=Carlos+Quintana+Baseball&hash=itemc84942b69b:g:Ey0AAeSw5GlrGy1L&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|920241578813|0",
+      "athlete": "Carlos Quintana",
+      "sport": "Baseball",
+      "title": "Fleer 1990 Fleer Carlos Quintana #283 Boston Red Sox Base Set Baseball Card",
+      "image": "https://i.ebayimg.com/images/g/q5UAAeSwkeZrEfW6/s-l225.jpg",
+      "currentBid": 0.01,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-17T23:06:03.000Z",
+      "url": "https://www.ebay.com/itm/920241578813?_skw=Carlos+Quintana+Baseball&hash=itemd642ac233d:g:q5UAAeSwkeZrEfW6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|137999137526|0",
@@ -5287,6 +5071,30 @@
       "url": "https://www.ebay.com/itm/920241976563?_skw=Anibal+Sanchez+Baseball&hash=itemd642b234f3:g:TJ4AAeSwJ25onS5Z&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|168919146911|0",
+      "athlete": "Carlos Silva",
+      "sport": "Baseball",
+      "title": "2024 Bowman Carlos Silva Chrome Prospects Pearl Refractors Minnesota Twins RC",
+      "image": "https://i.ebayimg.com/images/g/B1sAAeSwryJrGx4J/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-18T01:56:33.000Z",
+      "url": "https://www.ebay.com/itm/168919146911?_skw=Carlos+Silva+Baseball&hash=item27545da19f:g:B1sAAeSwryJrGx4J&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|336933231099|0",
+      "athlete": "Carlos Quintana",
+      "sport": "Baseball",
+      "title": "1989 Score Carlos Quintana #623 Rookie RC",
+      "image": "https://i.ebayimg.com/images/g/EboAAeSwkUhrF0RP/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-18T01:58:43.000Z",
+      "url": "https://www.ebay.com/itm/336933231099?_skw=Carlos+Quintana+Baseball&hash=item4e72c919fb:g:EboAAeSwkUhrF0RP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|377722536377|0",
       "athlete": "Alvaro Espinoza",
       "sport": "Baseball",
@@ -5321,6 +5129,18 @@
       "bidCount": 0,
       "endDate": "2026-12-18T06:12:44.000Z",
       "url": "https://www.ebay.com/itm/377723048264?_skw=Andres+Blanco+Baseball&hash=item57f20c5148:g:q5oAAeSw3y1o5crX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|366868020193|0",
+      "athlete": "Carlos Quintana",
+      "sport": "Baseball",
+      "title": "(2) 1991 TOPPS CARLOS QUINTANA # 206 & MARTY BARRETT # 496 BASEBALL CARDS",
+      "image": "https://i.ebayimg.com/images/g/CFYAAOSwazVl1QLR/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-18T12:18:52.000Z",
+      "url": "https://www.ebay.com/itm/366868020193?_skw=Carlos+Quintana+Baseball&hash=item556b09bbe1:g:CFYAAOSwazVl1QLR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|840212332746|0",
@@ -5623,6 +5443,18 @@
       "url": "https://www.ebay.com/itm/138002144694?_skw=Carlos+Tocci+Baseball&hash=item2021919db6:g:yhsAAeSwW-trHM31&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|840213811146|0",
+      "athlete": "Cesar Izturis",
+      "sport": "Baseball",
+      "title": "Upper Deck Cesar Izturis Toronto Blue Jays 2002 Base Set #91 MLB Card RC",
+      "image": "https://i.ebayimg.com/images/g/thIAAeSwzYlrAR~H/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-19T04:38:06.000Z",
+      "url": "https://www.ebay.com/itm/840213811146?_skw=Cesar+Izturis+Baseball&hash=itemc3a0a54fca:g:thIAAeSwzYlrAR~H&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|198863869325|0",
       "athlete": "Angel Bravo",
       "sport": "Baseball",
@@ -5839,6 +5671,18 @@
       "url": "https://www.ebay.com/itm/801036143894?_skw=Alex+Delgado+Baseball&hash=itemba81798d16:g:YqwAAeSwAIlrHcWx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|900102904236|0",
+      "athlete": "Anibal Sanchez",
+      "sport": "Baseball",
+      "title": "2006 Bowman Chrome Rookie * ANIBAL SANCHEZ * RC Florida card #BDP44 SP 06 Topps",
+      "image": "https://i.ebayimg.com/images/g/t6wAAOSww3tk6lXl/s-l225.jpg",
+      "currentBid": 0.69,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T02:30:01.000Z",
+      "url": "https://www.ebay.com/itm/900102904236?_skw=Anibal+Sanchez+Baseball&hash=itemd1925059ac:g:t6wAAOSww3tk6lXl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|198864727372|0",
       "athlete": "Ali Sanchez",
       "sport": "Baseball",
@@ -5849,6 +5693,18 @@
       "bidCount": 0,
       "endDate": "2026-12-20T02:51:11.000Z",
       "url": "https://www.ebay.com/itm/198864727372?_skw=Ali+Sanchez+Baseball&hash=item2e4d42ed4c:g:ipMAAeSwielrFCFa&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|138004236387|0",
+      "athlete": "Carlos Garcia",
+      "sport": "Baseball",
+      "title": "Carlos Garcia 106 Pro Mass 1994 MAGNET Insert Pittsburgh Pirates",
+      "image": "https://i.ebayimg.com/images/g/498AAeSwzZRpBl01/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T02:53:16.000Z",
+      "url": "https://www.ebay.com/itm/138004236387?_skw=Carlos+Garcia+Baseball&hash=item2021b18863:g:498AAeSwzZRpBl01&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|801036799349|0",
@@ -5887,6 +5743,18 @@
       "url": "https://www.ebay.com/itm/327505889048?_skw=Alcides+Escobar+Baseball&hash=item4c40df4718:g:mg4AAeSwkEFqPtCw&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|860229590379|0",
+      "athlete": "Felix Doubront",
+      "sport": "Baseball",
+      "title": "2013 Topps Supreme Stylings /20 Felix Doubront #SS-FD",
+      "image": "https://i.ebayimg.com/images/g/GcQAAeSwPXdqmQLt/s-l225.jpg",
+      "currentBid": 9.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T08:00:46.000Z",
+      "url": "https://www.ebay.com/itm/860229590379?_skw=Felix+Doubront+Baseball&hash=itemc849addd6b:g:GcQAAeSwPXdqmQLt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|840208652742|0",
       "athlete": "Al Pedrique",
       "sport": "Baseball",
@@ -5899,6 +5767,102 @@
       "url": "https://www.ebay.com/itm/840208652742?_skw=Al+Pedrique+Baseball&hash=itemc3a05699c6:g:cAEAAOSwcd9nPz-y&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
+      "itemId": "v1|860229840279|0",
+      "athlete": "Franklin Gutierrez",
+      "sport": "Baseball",
+      "title": "2011 Topps - Franklin Gutierrez #477",
+      "image": "https://i.ebayimg.com/images/g/YKMAAeSwXQFq3c2f/s-l225.jpg",
+      "currentBid": 0.81,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T10:39:24.000Z",
+      "url": "https://www.ebay.com/itm/860229840279?_skw=Franklin+Gutierrez+Baseball&hash=itemc849b1ad97:g:YKMAAeSwXQFq3c2f&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|407430800957|0",
+      "athlete": "Carlos Valderrama",
+      "sport": "Baseball",
+      "title": "2001 Fleer Authority Figures Barry Bonds/Carlos Valderrama #10 AF 1203/1750",
+      "image": "https://i.ebayimg.com/images/g/cpwAAeSwKVhqkirf/s-l225.jpg",
+      "currentBid": 7,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T13:59:44.000Z",
+      "url": "https://www.ebay.com/itm/407430800957?_skw=Carlos+Valderrama+Baseball&hash=item5edcc4a63d:g:cpwAAeSwKVhqkirf&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|287796755331|0",
+      "athlete": "Angel Salazar",
+      "sport": "Baseball",
+      "title": "Donruss 1984 Angel Salazar Rated Rookie RC #33 PSA 9 Mint MLB Card",
+      "image": "https://i.ebayimg.com/images/g/P7UAAeSwl0BqovWP/s-l225.jpg",
+      "currentBid": 15,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T15:15:01.000Z",
+      "url": "https://www.ebay.com/itm/287796755331?_skw=Angel+Salazar+Baseball&hash=item430205fb83:g:P7UAAeSwl0BqovWP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|327506596252|0",
+      "athlete": "Franklin Gutierrez",
+      "sport": "Baseball",
+      "title": "2017 Topps Update Series - Franklin Gutierrez #US154 Gold /2017",
+      "image": "https://i.ebayimg.com/images/g/ESQAAeSwu7doZZIE/s-l225.jpg",
+      "currentBid": 3,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T16:14:15.000Z",
+      "url": "https://www.ebay.com/itm/327506596252?_skw=Franklin+Gutierrez+Baseball&hash=item4c40ea119c:g:ESQAAeSwu7doZZIE&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|366879406459|0",
+      "athlete": "Anthony Molina",
+      "sport": "Baseball",
+      "title": "Leaf 2015 Perfect Game National Showcase Anthony Molina Auto PG-AM3 /50",
+      "image": "https://i.ebayimg.com/images/g/~BoAAeSwtWRrDFOh/s-l225.jpg",
+      "currentBid": 20,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T16:40:17.000Z",
+      "url": "https://www.ebay.com/itm/366879406459?_skw=Anthony+Molina+Baseball&hash=item556bb7797b:g:~BoAAeSwtWRrDFOh&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|128249229844|0",
+      "athlete": "Ali Sanchez",
+      "sport": "Baseball",
+      "title": "2021 Topps Chrome #RA-ALS Ali Sanchez Refractor 72/499 Rookie Autographs",
+      "image": "https://i.ebayimg.com/images/g/RUYAAOSwF2hnqQMX/s-l225.jpg",
+      "currentBid": 2.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T17:07:52.000Z",
+      "url": "https://www.ebay.com/itm/128249229844?_skw=Ali+Sanchez+Baseball&hash=item1ddc3ff214:g:RUYAAOSwF2hnqQMX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|257893126778|0",
+      "athlete": "Alvaro Espinoza",
+      "sport": "Baseball",
+      "title": "1992 DONRUSS Baseball Card #474 Alvaro Espinoza YANKEES",
+      "image": "https://i.ebayimg.com/images/g/CikAAeSwSYlpgNgt/s-l225.jpg",
+      "currentBid": 1.6,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T17:23:19.000Z",
+      "url": "https://www.ebay.com/itm/257893126778?_skw=Alvaro+Espinoza+Baseball&hash=item3c0ba0d27a:g:CikAAeSwSYlpgNgt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|267871703151|0",
+      "athlete": "Alcides Escobar",
+      "sport": "Baseball",
+      "title": "Topps 2022 Series 1 Alcides Escobar #116 Washington Nationals Foilboard /875",
+      "image": "https://i.ebayimg.com/images/g/yUUAAeSwvY9rFawy/s-l225.jpg",
+      "currentBid": 0.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T18:41:35.000Z",
+      "url": "https://www.ebay.com/itm/267871703151?_skw=Alcides+Escobar+Baseball&hash=item3e5e65d06f:g:yUUAAeSwvY9rFawy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
       "itemId": "v1|206761403557|0",
       "athlete": "Alberto Gonzalez",
       "sport": "Baseball",
@@ -5909,6 +5873,18 @@
       "bidCount": 0,
       "endDate": "2026-12-20T18:49:41.000Z",
       "url": "https://www.ebay.com/itm/206761403557?_skw=Alberto+Gonzalez+Baseball&hash=item3023f0a4a5:g:stcAAeSwrQBqy8r2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860231144078|0",
+      "athlete": "Alejandro Machado",
+      "sport": "Baseball",
+      "title": "Upper Deck 2003 Sweet Spot Alejandro Machado #207 RC Patch /1430",
+      "image": "https://i.ebayimg.com/images/g/Sm4AAeSwXSZqmbCF/s-l225.jpg",
+      "currentBid": 1.99,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-20T21:08:18.000Z",
+      "url": "https://www.ebay.com/itm/860231144078?_skw=Alejandro+Machado+Baseball&hash=itemc849c5928e:g:Sm4AAeSwXSZqmbCF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|206761607972|0",
@@ -5969,6 +5945,18 @@
       "bidCount": 0,
       "endDate": "2026-12-21T02:48:43.000Z",
       "url": "https://www.ebay.com/itm/377722136992?_skw=Carlos+Maldonado+Baseball&hash=item57f1fe69a0:g:JmwAAeSw3dJrGy0~&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|860224146751|0",
+      "athlete": "Angel Bravo",
+      "sport": "Baseball",
+      "title": "1971 Topps Baseball card #538 Angel Bravo    (G to VG)",
+      "image": "https://i.ebayimg.com/images/g/xdkAAeSwTP1p0iwI/s-l225.jpg",
+      "currentBid": 4,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-21T11:15:13.000Z",
+      "url": "https://www.ebay.com/itm/860224146751?_skw=Angel+Bravo+Baseball&hash=itemc8495acd3f:g:xdkAAeSwTP1p0iwI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     },
     {
       "itemId": "v1|327503118957|0",
@@ -6041,6 +6029,30 @@
       "bidCount": 0,
       "endDate": "2026-12-23T02:02:14.000Z",
       "url": "https://www.ebay.com/itm/801036500327?_skw=Franklin+Gutierrez+Baseball&hash=itemba817efd67:g:4r0AAeSwzExrHeu0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|900168021124|0",
+      "athlete": "Albert Suarez",
+      "sport": "Baseball",
+      "title": "ALBERT SUAREZ 2016 TOPPS RC CARD # US224 UPDATE SERIES",
+      "image": "https://i.ebayimg.com/images/g/e94AAeSw9U9rEKiG/s-l225.jpg",
+      "currentBid": 0.69,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-23T17:23:46.000Z",
+      "url": "https://www.ebay.com/itm/900168021124?_skw=Albert+Suarez+Baseball&hash=itemd19631f484:g:e94AAeSw9U9rEKiG&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
+    },
+    {
+      "itemId": "v1|820476744671|0",
+      "athlete": "Alberto Callaspo",
+      "sport": "Baseball",
+      "title": "2004 Topps Pristine, Refractor 635/999 RC  Alberto Callaspo 2nd Base # 116",
+      "image": "https://i.ebayimg.com/images/g/b14AAeSwrddrHusy/s-l225.jpg",
+      "currentBid": 4.49,
+      "currency": "USD",
+      "bidCount": 0,
+      "endDate": "2026-12-23T19:01:38.000Z",
+      "url": "https://www.ebay.com/itm/820476744671?_skw=Alberto+Callaspo+Baseball&hash=itembf083993df:g:b14AAeSwrddrHusy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339142305&toolid=10001&customid=vzla-auctions"
     }
   ]
 }
