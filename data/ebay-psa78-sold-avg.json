@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-13T22:07:21.381Z",
+    "updatedAt": "2026-12-14T14:47:16.573Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 112,
-      "endIdx": 120,
+      "startIdx": 120,
+      "endIdx": 128,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-14T00:00:00.000Z"
+      "asOf": "2026-12-15T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -2306,31 +2306,31 @@
   },
   "Endy Chavez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T06:59:27.272Z"
+    "erroredAt": "2026-12-14T14:47:32.431Z"
   },
   "Enmanuel De Jesus": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T06:59:48.452Z"
+    "erroredAt": "2026-12-14T14:47:54.064Z"
   },
   "Enrique Gonzalez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:00:08.434Z"
+    "erroredAt": "2026-12-14T14:48:14.577Z"
   },
   "Enzo Hernandez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:00:29.501Z"
+    "erroredAt": "2026-12-14T14:48:37.630Z"
   },
   "Ethan Salas": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:00:52.179Z"
+    "erroredAt": "2026-12-14T14:48:58.590Z"
   },
   "Eugenio Suarez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:01:12.935Z"
+    "erroredAt": "2026-12-14T14:49:20.205Z"
   },
   "Everson Pereira": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:01:34.003Z"
+    "erroredAt": "2026-12-14T14:49:39.979Z"
   },
   "Ezequiel Carrera": {
     "psa7": {
@@ -2360,7 +2360,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-11T07:01:56.954Z"
+    "erroredAt": "2026-12-14T14:50:03.547Z"
   },
   "Ezequiel Tovar": {
     "error": "eBay fetch failed (403)",
