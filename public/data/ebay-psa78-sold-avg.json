@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-16T08:46:43.645Z",
+    "updatedAt": "2026-12-16T21:20:23.393Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 136,
-      "endIdx": 144,
+      "startIdx": 144,
+      "endIdx": 152,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2532,35 +2532,35 @@
   },
   "Fred Manrique": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:19:38.274Z"
+    "erroredAt": "2026-12-16T21:20:39.665Z"
   },
   "Freddy Fermin": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:20:00.460Z"
+    "erroredAt": "2026-12-16T21:21:02.067Z"
   },
   "Freddy Galvis": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:20:21.341Z"
+    "erroredAt": "2026-12-16T21:21:22.035Z"
   },
   "Freddy Garcia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:20:43.965Z"
+    "erroredAt": "2026-12-16T21:21:45.041Z"
   },
   "Gabriel Arias": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:21:04.134Z"
+    "erroredAt": "2026-12-16T21:22:08.353Z"
   },
   "Gabriel Moreno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:21:28.729Z"
+    "erroredAt": "2026-12-16T21:22:30.949Z"
   },
   "Gerardo Parra": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:21:52.057Z"
+    "erroredAt": "2026-12-16T21:22:53.531Z"
   },
   "German Gonzalez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-12T20:22:14.601Z"
+    "erroredAt": "2026-12-16T21:23:16.085Z"
   },
   "German Marquez": {
     "error": "eBay fetch failed (403)",
