@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated_at": "2026-12-02T12:11:32Z",
+    "updated_at": "2026-12-16T06:53:37Z",
     "dates": [
       "2026-09-05",
       "2026-09-07",
@@ -10,9 +10,10 @@
       "2026-11-01",
       "2026-11-15",
       "2026-11-30",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-16"
     ],
-    "snapshots": 9
+    "snapshots": 10
   },
   "history": {
     "2026-09-05": {
@@ -24730,6 +24731,2778 @@
       "Yusmeiro Petit": {
         "deal_score": 25.2,
         "prob": 0.2249,
+        "cluster": "momentum"
+      }
+    },
+    "2026-12-16": {
+      "Adbert Alzolay": {
+        "deal_score": 39.7,
+        "prob": 0.4858,
+        "cluster": "stable"
+      },
+      "Adrian Sanchez": {
+        "deal_score": 40.4,
+        "prob": 0.4029,
+        "cluster": "stable"
+      },
+      "Al Pedrique": {
+        "deal_score": 42.9,
+        "prob": 0.4593,
+        "cluster": "stable"
+      },
+      "Albert Suarez": {
+        "deal_score": 38.4,
+        "prob": 0.3773,
+        "cluster": "stable"
+      },
+      "Alberto Callaspo": {
+        "deal_score": 40.5,
+        "prob": 0.4243,
+        "cluster": "stable"
+      },
+      "Alberto Gonzalez": {
+        "deal_score": 43.8,
+        "prob": 0.4712,
+        "cluster": "stable"
+      },
+      "Alcides Escobar": {
+        "deal_score": 42.1,
+        "prob": 0.3995,
+        "cluster": "momentum"
+      },
+      "Alejandro Chacin": {
+        "deal_score": 27.3,
+        "prob": 0.3145,
+        "cluster": "stable"
+      },
+      "Alejandro Freire": {
+        "deal_score": 39.7,
+        "prob": 0.3929,
+        "cluster": "stable"
+      },
+      "Alejandro Fuenmayor": {
+        "deal_score": 33.7,
+        "prob": 0.3601,
+        "cluster": "stable"
+      },
+      "Alejandro Machado": {
+        "deal_score": 40.2,
+        "prob": 0.4123,
+        "cluster": "stable"
+      },
+      "Alejandro Marques": {
+        "deal_score": 40.1,
+        "prob": 0.2443,
+        "cluster": "momentum"
+      },
+      "Alejandro Moreno": {
+        "deal_score": 38.9,
+        "prob": 0.3994,
+        "cluster": "stable"
+      },
+      "Alex Cabrera": {
+        "deal_score": 29.1,
+        "prob": 0.137,
+        "cluster": "stable"
+      },
+      "Alex Carrasquel": {
+        "deal_score": 41.1,
+        "prob": 0.4434,
+        "cluster": "stable"
+      },
+      "Alex Delgado": {
+        "deal_score": 38.3,
+        "prob": 0.357,
+        "cluster": "stable"
+      },
+      "Alex Escobar": {
+        "deal_score": 35.7,
+        "prob": 0.3549,
+        "cluster": "stable"
+      },
+      "Alex Herrera": {
+        "deal_score": 39.3,
+        "prob": 0.4279,
+        "cluster": "stable"
+      },
+      "Alex Pacheco": {
+        "deal_score": 25.4,
+        "prob": 0.2199,
+        "cluster": "stable"
+      },
+      "Alex Prieto": {
+        "deal_score": 31.6,
+        "prob": 0.3195,
+        "cluster": "stable"
+      },
+      "Alex Romero": {
+        "deal_score": 40.8,
+        "prob": 0.3657,
+        "cluster": "stable"
+      },
+      "Alex Serrano": {
+        "deal_score": 30.0,
+        "prob": 0.292,
+        "cluster": "stable"
+      },
+      "Alex Torres": {
+        "deal_score": 39.1,
+        "prob": 0.4396,
+        "cluster": "stable"
+      },
+      "Alexi Amarista": {
+        "deal_score": 39.8,
+        "prob": 0.3675,
+        "cluster": "momentum"
+      },
+      "Alexis Infante": {
+        "deal_score": 39.2,
+        "prob": 0.4078,
+        "cluster": "stable"
+      },
+      "Alfredo Gonzalez": {
+        "deal_score": 36.5,
+        "prob": 0.3019,
+        "cluster": "stable"
+      },
+      "Ali Sanchez": {
+        "deal_score": 38.0,
+        "prob": 0.3291,
+        "cluster": "stable"
+      },
+      "Alvaro Espinoza": {
+        "deal_score": 37.4,
+        "prob": 0.3705,
+        "cluster": "stable"
+      },
+      "Alvin Colina": {
+        "deal_score": 39.6,
+        "prob": 0.4155,
+        "cluster": "stable"
+      },
+      "Amalio Carreno": {
+        "deal_score": 37.2,
+        "prob": 0.36,
+        "cluster": "stable"
+      },
+      "Amleto Monacelli": {
+        "deal_score": 22.4,
+        "prob": 0.2477,
+        "cluster": "stable"
+      },
+      "Anderson Espinoza": {
+        "deal_score": 41.1,
+        "prob": 0.3841,
+        "cluster": "stable"
+      },
+      "Anderson Machado": {
+        "deal_score": 35.4,
+        "prob": 0.3726,
+        "cluster": "momentum"
+      },
+      "Andres Blanco": {
+        "deal_score": 34.3,
+        "prob": 0.3514,
+        "cluster": "momentum"
+      },
+      "Andres Borregales": {
+        "deal_score": 37.0,
+        "prob": 0.3318,
+        "cluster": "stable"
+      },
+      "Andres Chaparro": {
+        "deal_score": 28.1,
+        "prob": 0.3135,
+        "cluster": "momentum"
+      },
+      "Andres Galarraga": {
+        "deal_score": 29.4,
+        "prob": 0.3135,
+        "cluster": "momentum"
+      },
+      "Andres Gimenez": {
+        "deal_score": 33.0,
+        "prob": 0.3822,
+        "cluster": "momentum"
+      },
+      "Andres Machado": {
+        "deal_score": 39.0,
+        "prob": 0.3927,
+        "cluster": "stable"
+      },
+      "Andruw Monasterio": {
+        "deal_score": 28.5,
+        "prob": 0.2597,
+        "cluster": "momentum"
+      },
+      "Andry Lara": {
+        "deal_score": 39.1,
+        "prob": 0.5205,
+        "cluster": "momentum"
+      },
+      "Angel Bravo": {
+        "deal_score": 37.8,
+        "prob": 0.3376,
+        "cluster": "stable"
+      },
+      "Angel Escobar": {
+        "deal_score": 40.5,
+        "prob": 0.3727,
+        "cluster": "stable"
+      },
+      "Angel Guzman": {
+        "deal_score": 32.9,
+        "prob": 0.3154,
+        "cluster": "momentum"
+      },
+      "Angel Nesbitt": {
+        "deal_score": 39.7,
+        "prob": 0.3967,
+        "cluster": "stable"
+      },
+      "Angel Salazar": {
+        "deal_score": 38.2,
+        "prob": 0.3826,
+        "cluster": "stable"
+      },
+      "Angel Zerpa": {
+        "deal_score": 39.5,
+        "prob": 0.412,
+        "cluster": "stable"
+      },
+      "Anibal Sanchez": {
+        "deal_score": 37.4,
+        "prob": 0.3201,
+        "cluster": "momentum"
+      },
+      "Anthony Castro": {
+        "deal_score": 38.6,
+        "prob": 0.3743,
+        "cluster": "stable"
+      },
+      "Anthony Molina": {
+        "deal_score": 35.6,
+        "prob": 0.4547,
+        "cluster": "momentum"
+      },
+      "Anthony Ortega": {
+        "deal_score": 37.4,
+        "prob": 0.3694,
+        "cluster": "stable"
+      },
+      "Anthony Santander": {
+        "deal_score": 34.2,
+        "prob": 0.2913,
+        "cluster": "momentum"
+      },
+      "Antonio Senzatela": {
+        "deal_score": 43.1,
+        "prob": 0.5687,
+        "cluster": "stable"
+      },
+      "Arcenio Leon": {
+        "deal_score": 31.5,
+        "prob": 0.4194,
+        "cluster": "stable"
+      },
+      "Argenis Diaz": {
+        "deal_score": 41.6,
+        "prob": 0.301,
+        "cluster": "stable"
+      },
+      "Armando Galarraga": {
+        "deal_score": 38.2,
+        "prob": 0.2669,
+        "cluster": "stable"
+      },
+      "Asdrubal Cabrera": {
+        "deal_score": 39.7,
+        "prob": 0.3573,
+        "cluster": "momentum"
+      },
+      "Avisail Garcia": {
+        "deal_score": 35.9,
+        "prob": 0.3384,
+        "cluster": "stable"
+      },
+      "Beiker Graterol": {
+        "deal_score": 22.8,
+        "prob": 0.2776,
+        "cluster": "momentum"
+      },
+      "Bernardo Anor": {
+        "deal_score": 23.8,
+        "prob": 0.2607,
+        "cluster": "stable"
+      },
+      "Bo Diaz": {
+        "deal_score": 33.0,
+        "prob": 0.2343,
+        "cluster": "momentum"
+      },
+      "Bob Abreu": {
+        "deal_score": 36.2,
+        "prob": 0.3752,
+        "cluster": "stable"
+      },
+      "Bradgley Rodriguez": {
+        "deal_score": 33.8,
+        "prob": 0.1527,
+        "cluster": "momentum"
+      },
+      "Brayan Martinez": {
+        "deal_score": 19.7,
+        "prob": 0.2342,
+        "cluster": "stable"
+      },
+      "Brayan Rocchio": {
+        "deal_score": 29.8,
+        "prob": 0.2355,
+        "cluster": "momentum"
+      },
+      "Brayan Villarreal": {
+        "deal_score": 36.8,
+        "prob": 0.337,
+        "cluster": "stable"
+      },
+      "Breyvic Valera": {
+        "deal_score": 40.6,
+        "prob": 0.3526,
+        "cluster": "stable"
+      },
+      "Bruce Rondon": {
+        "deal_score": 40.7,
+        "prob": 0.3362,
+        "cluster": "stable"
+      },
+      "Brusdar Graterol": {
+        "deal_score": 34.8,
+        "prob": 0.3527,
+        "cluster": "stable"
+      },
+      "Carl Herrera": {
+        "deal_score": 39.3,
+        "prob": 0.4068,
+        "cluster": "stable"
+      },
+      "Carlos Asuaje": {
+        "deal_score": 40.0,
+        "prob": 0.4335,
+        "cluster": "stable"
+      },
+      "Carlos Carrasco": {
+        "deal_score": 41.1,
+        "prob": 0.4134,
+        "cluster": "stable"
+      },
+      "Carlos Garcia": {
+        "deal_score": 37.1,
+        "prob": 0.3078,
+        "cluster": "stable"
+      },
+      "Carlos Gonzalez": {
+        "deal_score": 40.3,
+        "prob": 0.4092,
+        "cluster": "momentum"
+      },
+      "Carlos Guillen": {
+        "deal_score": 34.8,
+        "prob": 0.2769,
+        "cluster": "momentum"
+      },
+      "Carlos Guzman": {
+        "deal_score": 40.4,
+        "prob": 0.4152,
+        "cluster": "stable"
+      },
+      "Carlos Hernandez": {
+        "deal_score": 27.6,
+        "prob": 0.2059,
+        "cluster": "momentum"
+      },
+      "Carlos Maldonado": {
+        "deal_score": 39.1,
+        "prob": 0.386,
+        "cluster": "stable"
+      },
+      "Carlos Martinez": {
+        "deal_score": 38.6,
+        "prob": 0.3354,
+        "cluster": "stable"
+      },
+      "Carlos Mendez": {
+        "deal_score": 41.4,
+        "prob": 0.4403,
+        "cluster": "stable"
+      },
+      "Carlos Mendoza": {
+        "deal_score": 40.2,
+        "prob": 0.3207,
+        "cluster": "momentum"
+      },
+      "Carlos Monasterios": {
+        "deal_score": 37.1,
+        "prob": 0.4043,
+        "cluster": "stable"
+      },
+      "Carlos Narvaez": {
+        "deal_score": 33.9,
+        "prob": 0.4904,
+        "cluster": "momentum"
+      },
+      "Carlos Perez": {
+        "deal_score": 41.7,
+        "prob": 0.3361,
+        "cluster": "stable"
+      },
+      "Carlos Pulido": {
+        "deal_score": 38.3,
+        "prob": 0.4048,
+        "cluster": "stable"
+      },
+      "Carlos Quintana": {
+        "deal_score": 36.1,
+        "prob": 0.3293,
+        "cluster": "stable"
+      },
+      "Carlos Rivero": {
+        "deal_score": 41.0,
+        "prob": 0.4361,
+        "cluster": "stable"
+      },
+      "Carlos Sanabria": {
+        "deal_score": 21.0,
+        "prob": 0.257,
+        "cluster": "stable"
+      },
+      "Carlos Silva": {
+        "deal_score": 39.0,
+        "prob": 0.3963,
+        "cluster": "stable"
+      },
+      "Carlos Tocci": {
+        "deal_score": 45.1,
+        "prob": 0.4746,
+        "cluster": "stable"
+      },
+      "Carlos Valderrama": {
+        "deal_score": 38.2,
+        "prob": 0.3905,
+        "cluster": "stable"
+      },
+      "Carlos Varela": {
+        "deal_score": 18.4,
+        "prob": 0.2608,
+        "cluster": "momentum"
+      },
+      "Carlos Zambrano": {
+        "deal_score": 40.2,
+        "prob": 0.2216,
+        "cluster": "momentum"
+      },
+      "Cesar Gutierrez": {
+        "deal_score": 31.7,
+        "prob": 0.3998,
+        "cluster": "momentum"
+      },
+      "Cesar Hernandez": {
+        "deal_score": 39.3,
+        "prob": 0.3966,
+        "cluster": "stable"
+      },
+      "Cesar Izturis": {
+        "deal_score": 33.9,
+        "prob": 0.3837,
+        "cluster": "momentum"
+      },
+      "Cesar Jimenez": {
+        "deal_score": 39.4,
+        "prob": 0.4733,
+        "cluster": "stable"
+      },
+      "Cesar Perdomo": {
+        "deal_score": 21.7,
+        "prob": 0.2492,
+        "cluster": "stable"
+      },
+      "Cesar Tovar": {
+        "deal_score": 41.7,
+        "prob": 0.5283,
+        "cluster": "stable"
+      },
+      "Chico Carrasquel": {
+        "deal_score": 38.0,
+        "prob": 0.3469,
+        "cluster": "stable"
+      },
+      "Christian Makoun": {
+        "deal_score": 22.1,
+        "prob": 0.3058,
+        "cluster": "momentum"
+      },
+      "Christian Santos": {
+        "deal_score": 38.4,
+        "prob": 0.367,
+        "cluster": "stable"
+      },
+      "Clemente Alvarez": {
+        "deal_score": 38.6,
+        "prob": 0.3989,
+        "cluster": "stable"
+      },
+      "Cris Colon": {
+        "deal_score": 38.2,
+        "prob": 0.3374,
+        "cluster": "stable"
+      },
+      "Cristian Casseres Jr.": {
+        "deal_score": 33.1,
+        "prob": 0.321,
+        "cluster": "momentum"
+      },
+      "Damaso Blanco": {
+        "deal_score": 34.1,
+        "prob": 0.4692,
+        "cluster": "stable"
+      },
+      "Dani Pereira": {
+        "deal_score": 37.5,
+        "prob": 0.3686,
+        "cluster": "stable"
+      },
+      "Daniel Palencia": {
+        "deal_score": 34.9,
+        "prob": 0.4894,
+        "cluster": "momentum"
+      },
+      "Danny Leon": {
+        "deal_score": 38.8,
+        "prob": 0.37,
+        "cluster": "stable"
+      },
+      "Danny Sandoval": {
+        "deal_score": 33.1,
+        "prob": 0.2906,
+        "cluster": "momentum"
+      },
+      "Darwin Cubillan": {
+        "deal_score": 39.8,
+        "prob": 0.4125,
+        "cluster": "stable"
+      },
+      "Darwinzon Hernandez": {
+        "deal_score": 35.3,
+        "prob": 0.4115,
+        "cluster": "momentum"
+      },
+      "Dave Concepcion": {
+        "deal_score": 37.5,
+        "prob": 0.6089,
+        "cluster": "stable"
+      },
+      "David Martinez": {
+        "deal_score": 38.7,
+        "prob": 0.3323,
+        "cluster": "stable"
+      },
+      "David Peralta": {
+        "deal_score": 32.6,
+        "prob": 0.2595,
+        "cluster": "momentum"
+      },
+      "Deolis Guerra": {
+        "deal_score": 40.3,
+        "prob": 0.3853,
+        "cluster": "stable"
+      },
+      "Deyna Castellanos": {
+        "deal_score": 33.1,
+        "prob": 0.3649,
+        "cluster": "momentum"
+      },
+      "Diego Castillo": {
+        "deal_score": 37.3,
+        "prob": 0.3522,
+        "cluster": "stable"
+      },
+      "Diego Moreno": {
+        "deal_score": 37.0,
+        "prob": 0.3471,
+        "cluster": "stable"
+      },
+      "Dilson Torres": {
+        "deal_score": 39.5,
+        "prob": 0.4178,
+        "cluster": "stable"
+      },
+      "Dioner Navarro": {
+        "deal_score": 40.6,
+        "prob": 0.3423,
+        "cluster": "momentum"
+      },
+      "Dixon Machado": {
+        "deal_score": 41.2,
+        "prob": 0.3359,
+        "cluster": "stable"
+      },
+      "Donaldo Mendez": {
+        "deal_score": 41.1,
+        "prob": 0.3511,
+        "cluster": "stable"
+      },
+      "Eddie Perez": {
+        "deal_score": 38.9,
+        "prob": 0.3674,
+        "cluster": "stable"
+      },
+      "Eddie Zambrano": {
+        "deal_score": 37.7,
+        "prob": 0.418,
+        "cluster": "stable"
+      },
+      "Eddy Diaz": {
+        "deal_score": 41.7,
+        "prob": 0.4289,
+        "cluster": "stable"
+      },
+      "Edgar Caceres": {
+        "deal_score": 24.5,
+        "prob": 0.2399,
+        "cluster": "stable"
+      },
+      "Edgar Ibarra": {
+        "deal_score": 31.4,
+        "prob": 0.4238,
+        "cluster": "stable"
+      },
+      "Edgar Navarro": {
+        "deal_score": 38.9,
+        "prob": 0.3772,
+        "cluster": "stable"
+      },
+      "Edgar Ramos": {
+        "deal_score": 31.3,
+        "prob": 0.3133,
+        "cluster": "stable"
+      },
+      "Edgardo Alfonzo": {
+        "deal_score": 28.8,
+        "prob": 0.2935,
+        "cluster": "momentum"
+      },
+      "Edgardo Henriquez": {
+        "deal_score": 39.0,
+        "prob": 0.3907,
+        "cluster": "stable"
+      },
+      "Eduard Bazardo": {
+        "deal_score": 27.0,
+        "prob": 0.3703,
+        "cluster": "stable"
+      },
+      "Eduardo Escobar": {
+        "deal_score": 41.9,
+        "prob": 0.4986,
+        "cluster": "stable"
+      },
+      "Eduardo Jimenez": {
+        "deal_score": 37.9,
+        "prob": 0.3864,
+        "cluster": "stable"
+      },
+      "Eduardo Paredes": {
+        "deal_score": 25.3,
+        "prob": 0.2723,
+        "cluster": "stable"
+      },
+      "Eduardo Rodriguez": {
+        "deal_score": 31.3,
+        "prob": 0.2702,
+        "cluster": "momentum"
+      },
+      "Eduardo Salazar": {
+        "deal_score": 36.9,
+        "prob": 0.3653,
+        "cluster": "stable"
+      },
+      "Eduardo Sanchez": {
+        "deal_score": 36.8,
+        "prob": 0.3733,
+        "cluster": "stable"
+      },
+      "Eduardo Sosa": {
+        "deal_score": 29.5,
+        "prob": 0.3951,
+        "cluster": "stable"
+      },
+      "Eduardo Villacis": {
+        "deal_score": 39.6,
+        "prob": 0.4241,
+        "cluster": "stable"
+      },
+      "Edubray Ramos": {
+        "deal_score": 26.5,
+        "prob": 0.3949,
+        "cluster": "stable"
+      },
+      "Edwar Colina": {
+        "deal_score": 39.5,
+        "prob": 0.3782,
+        "cluster": "stable"
+      },
+      "Edward Mujica": {
+        "deal_score": 39.9,
+        "prob": 0.3809,
+        "cluster": "stable"
+      },
+      "Edward Olivares": {
+        "deal_score": 33.3,
+        "prob": 0.4079,
+        "cluster": "momentum"
+      },
+      "Edwin Bellorin": {
+        "deal_score": 39.4,
+        "prob": 0.4048,
+        "cluster": "stable"
+      },
+      "Edwin Escobar": {
+        "deal_score": 33.6,
+        "prob": 0.3744,
+        "cluster": "momentum"
+      },
+      "Edwin Hurtado": {
+        "deal_score": 39.7,
+        "prob": 0.3885,
+        "cluster": "stable"
+      },
+      "Edwin Moreno": {
+        "deal_score": 39.9,
+        "prob": 0.3828,
+        "cluster": "stable"
+      },
+      "Ehire Adrianza": {
+        "deal_score": 41.2,
+        "prob": 0.3254,
+        "cluster": "stable"
+      },
+      "Eiberson Castellano": {
+        "deal_score": 26.7,
+        "prob": 0.2401,
+        "cluster": "stable"
+      },
+      "Eider Torres": {
+        "deal_score": 37.6,
+        "prob": 0.3316,
+        "cluster": "stable"
+      },
+      "Elias Diaz": {
+        "deal_score": 44.7,
+        "prob": 0.6513,
+        "cluster": "stable"
+      },
+      "Elieser Hernandez": {
+        "deal_score": 39.3,
+        "prob": 0.3699,
+        "cluster": "stable"
+      },
+      "Eliezer Alfonzo": {
+        "deal_score": 20.5,
+        "prob": 0.3073,
+        "cluster": "stable"
+      },
+      "Elio Chacon": {
+        "deal_score": 40.7,
+        "prob": 0.5204,
+        "cluster": "stable"
+      },
+      "Elvis Andrus": {
+        "deal_score": 34.7,
+        "prob": 0.2794,
+        "cluster": "stable"
+      },
+      "Elvis Araujo": {
+        "deal_score": 38.5,
+        "prob": 0.4117,
+        "cluster": "stable"
+      },
+      "Emilio Renteria": {
+        "deal_score": 27.3,
+        "prob": 0.2934,
+        "cluster": "stable"
+      },
+      "Ender Echenique": {
+        "deal_score": 36.4,
+        "prob": 0.3614,
+        "cluster": "stable"
+      },
+      "Ender Inciarte": {
+        "deal_score": 38.3,
+        "prob": 0.283,
+        "cluster": "stable"
+      },
+      "Enderson Franco": {
+        "deal_score": 39.0,
+        "prob": 0.3971,
+        "cluster": "stable"
+      },
+      "Endy Chavez": {
+        "deal_score": 44.6,
+        "prob": 0.4026,
+        "cluster": "momentum"
+      },
+      "Enmanuel De Jesus": {
+        "deal_score": 36.9,
+        "prob": 0.3723,
+        "cluster": "stable"
+      },
+      "Enrique Gonzalez": {
+        "deal_score": 39.1,
+        "prob": 0.332,
+        "cluster": "stable"
+      },
+      "Enzo Hernandez": {
+        "deal_score": 37.1,
+        "prob": 0.3247,
+        "cluster": "stable"
+      },
+      "Erick Castillo": {
+        "deal_score": 31.2,
+        "prob": 0.3274,
+        "cluster": "stable"
+      },
+      "Ethan Salas": {
+        "deal_score": 30.8,
+        "prob": 0.4319,
+        "cluster": "momentum"
+      },
+      "Eugenio Suarez": {
+        "deal_score": 35.5,
+        "prob": 0.4875,
+        "cluster": "momentum"
+      },
+      "Everson Pereira": {
+        "deal_score": 31.9,
+        "prob": 0.2645,
+        "cluster": "stable"
+      },
+      "Ezequiel Carrera": {
+        "deal_score": 41.2,
+        "prob": 0.3917,
+        "cluster": "stable"
+      },
+      "Ezequiel Tovar": {
+        "deal_score": 35.1,
+        "prob": 0.4867,
+        "cluster": "momentum"
+      },
+      "Felipe Lira": {
+        "deal_score": 39.8,
+        "prob": 0.4417,
+        "cluster": "stable"
+      },
+      "Felipe Vazquez": {
+        "deal_score": 42.5,
+        "prob": 0.4416,
+        "cluster": "stable"
+      },
+      "Felix Doubront": {
+        "deal_score": 36.2,
+        "prob": 0.3942,
+        "cluster": "momentum"
+      },
+      "Felix Escalona": {
+        "deal_score": 38.4,
+        "prob": 0.4166,
+        "cluster": "stable"
+      },
+      "Felix Hernandez": {
+        "deal_score": 37.7,
+        "prob": 0.2437,
+        "cluster": "volatile"
+      },
+      "Fernando Amorebieta": {
+        "deal_score": 28.3,
+        "prob": 0.3584,
+        "cluster": "stable"
+      },
+      "Fernando Aristeguieta": {
+        "deal_score": 27.2,
+        "prob": 0.2831,
+        "cluster": "stable"
+      },
+      "Fernando Lunar": {
+        "deal_score": 38.5,
+        "prob": 0.4095,
+        "cluster": "stable"
+      },
+      "Fernando Nieve": {
+        "deal_score": 38.4,
+        "prob": 0.3734,
+        "cluster": "stable"
+      },
+      "Francisco Alvarez": {
+        "deal_score": 25.0,
+        "prob": 0.2351,
+        "cluster": "momentum"
+      },
+      "Francisco Arcia": {
+        "deal_score": 39.4,
+        "prob": 0.3567,
+        "cluster": "stable"
+      },
+      "Francisco Cervelli": {
+        "deal_score": 40.2,
+        "prob": 0.42,
+        "cluster": "stable"
+      },
+      "Francisco Morales": {
+        "deal_score": 35.6,
+        "prob": 0.2788,
+        "cluster": "stable"
+      },
+      "Francisco Rodriguez": {
+        "deal_score": 41.0,
+        "prob": 0.56,
+        "cluster": "momentum"
+      },
+      "Frank Mata": {
+        "deal_score": 38.5,
+        "prob": 0.3981,
+        "cluster": "stable"
+      },
+      "Franklin Barreto": {
+        "deal_score": 43.4,
+        "prob": 0.4029,
+        "cluster": "stable"
+      },
+      "Franklin Gutierrez": {
+        "deal_score": 35.3,
+        "prob": 0.385,
+        "cluster": "momentum"
+      },
+      "Franklin Morales": {
+        "deal_score": 42.9,
+        "prob": 0.4702,
+        "cluster": "stable"
+      },
+      "Fred Manrique": {
+        "deal_score": 41.3,
+        "prob": 0.41,
+        "cluster": "stable"
+      },
+      "Freddy Fermin": {
+        "deal_score": 36.0,
+        "prob": 0.428,
+        "cluster": "momentum"
+      },
+      "Freddy Galvis": {
+        "deal_score": 42.7,
+        "prob": 0.4572,
+        "cluster": "stable"
+      },
+      "Freddy Garcia": {
+        "deal_score": 40.0,
+        "prob": 0.4298,
+        "cluster": "stable"
+      },
+      "Gabriel Arias": {
+        "deal_score": 34.7,
+        "prob": 0.4954,
+        "cluster": "momentum"
+      },
+      "Gabriel Cichero": {
+        "deal_score": 24.2,
+        "prob": 0.1493,
+        "cluster": "stable"
+      },
+      "Gabriel Gonzalez": {
+        "deal_score": 34.4,
+        "prob": 0.333,
+        "cluster": "stable"
+      },
+      "Gabriel Moreno": {
+        "deal_score": 24.8,
+        "prob": 0.2474,
+        "cluster": "momentum"
+      },
+      "Garbine Muguruza": {
+        "deal_score": 40.5,
+        "prob": 0.5443,
+        "cluster": "stable"
+      },
+      "Gerardo Parra": {
+        "deal_score": 34.2,
+        "prob": 0.428,
+        "cluster": "momentum"
+      },
+      "Geremi Gonzalez": {
+        "deal_score": 36.7,
+        "prob": 0.3822,
+        "cluster": "stable"
+      },
+      "German Gonzalez": {
+        "deal_score": 35.1,
+        "prob": 0.3212,
+        "cluster": "stable"
+      },
+      "German Marquez": {
+        "deal_score": 43.3,
+        "prob": 0.565,
+        "cluster": "stable"
+      },
+      "Giomar Guevara": {
+        "deal_score": 38.7,
+        "prob": 0.4113,
+        "cluster": "stable"
+      },
+      "Giovanni Carrara": {
+        "deal_score": 35.3,
+        "prob": 0.4294,
+        "cluster": "momentum"
+      },
+      "Gleyber Torres": {
+        "deal_score": 35.4,
+        "prob": 0.3097,
+        "cluster": "stable"
+      },
+      "Gonzalo Marquez": {
+        "deal_score": 39.6,
+        "prob": 0.3994,
+        "cluster": "stable"
+      },
+      "Gorkys Hernandez": {
+        "deal_score": 41.4,
+        "prob": 0.4117,
+        "cluster": "stable"
+      },
+      "Gregor Blanco": {
+        "deal_score": 40.0,
+        "prob": 0.365,
+        "cluster": "momentum"
+      },
+      "Gregorio Petit": {
+        "deal_score": 39.6,
+        "prob": 0.4034,
+        "cluster": "stable"
+      },
+      "Gregory Infante": {
+        "deal_score": 39.8,
+        "prob": 0.377,
+        "cluster": "stable"
+      },
+      "Greivis Vasquez": {
+        "deal_score": 32.3,
+        "prob": 0.3333,
+        "cluster": "momentum"
+      },
+      "Guilder Rodriguez": {
+        "deal_score": 37.6,
+        "prob": 0.36,
+        "cluster": "stable"
+      },
+      "Guillermo Moscoso": {
+        "deal_score": 38.4,
+        "prob": 0.3844,
+        "cluster": "stable"
+      },
+      "Guillermo Quiroz": {
+        "deal_score": 41.3,
+        "prob": 0.417,
+        "cluster": "stable"
+      },
+      "Guillermo Rodriguez": {
+        "deal_score": 41.4,
+        "prob": 0.4455,
+        "cluster": "stable"
+      },
+      "Gus Gil": {
+        "deal_score": 39.4,
+        "prob": 0.412,
+        "cluster": "stable"
+      },
+      "Gus Polidor": {
+        "deal_score": 40.2,
+        "prob": 0.4327,
+        "cluster": "stable"
+      },
+      "Gustavo Caraballo": {
+        "deal_score": 38.7,
+        "prob": 0.4023,
+        "cluster": "stable"
+      },
+      "Gustavo Chacin": {
+        "deal_score": 37.6,
+        "prob": 0.344,
+        "cluster": "momentum"
+      },
+      "Gustavo Molina": {
+        "deal_score": 37.6,
+        "prob": 0.3822,
+        "cluster": "stable"
+      },
+      "Harold Castro": {
+        "deal_score": 36.5,
+        "prob": 0.382,
+        "cluster": "momentum"
+      },
+      "Harvey Garcia": {
+        "deal_score": 38.2,
+        "prob": 0.3671,
+        "cluster": "stable"
+      },
+      "Hector Gimenez": {
+        "deal_score": 43.3,
+        "prob": 0.4706,
+        "cluster": "stable"
+      },
+      "Hector Rondon": {
+        "deal_score": 42.7,
+        "prob": 0.4897,
+        "cluster": "stable"
+      },
+      "Hector Sanchez": {
+        "deal_score": 33.6,
+        "prob": 0.3564,
+        "cluster": "momentum"
+      },
+      "Henderson Alvarez III": {
+        "deal_score": 38.8,
+        "prob": 0.3897,
+        "cluster": "stable"
+      },
+      "Henry Blanco": {
+        "deal_score": 34.9,
+        "prob": 0.2715,
+        "cluster": "momentum"
+      },
+      "Henry Rodriguez": {
+        "deal_score": 45.0,
+        "prob": 0.5991,
+        "cluster": "stable"
+      },
+      "Hernan Iribarren": {
+        "deal_score": 40.9,
+        "prob": 0.479,
+        "cluster": "stable"
+      },
+      "Hernan Perez": {
+        "deal_score": 40.2,
+        "prob": 0.3898,
+        "cluster": "stable"
+      },
+      "Horacio Estrada": {
+        "deal_score": 39.6,
+        "prob": 0.4078,
+        "cluster": "stable"
+      },
+      "Humberto Arteaga": {
+        "deal_score": 26.4,
+        "prob": 0.3737,
+        "cluster": "momentum"
+      },
+      "Humberto Quintero": {
+        "deal_score": 40.5,
+        "prob": 0.3981,
+        "cluster": "stable"
+      },
+      "Ildemaro Vargas": {
+        "deal_score": 43.1,
+        "prob": 0.6375,
+        "cluster": "momentum"
+      },
+      "Israel Pineda": {
+        "deal_score": 41.7,
+        "prob": 0.4479,
+        "cluster": "stable"
+      },
+      "Ivan Ochoa": {
+        "deal_score": 39.2,
+        "prob": 0.3647,
+        "cluster": "stable"
+      },
+      "J.C. Boscan": {
+        "deal_score": 29.2,
+        "prob": 0.3606,
+        "cluster": "stable"
+      },
+      "J.J. D'Orazio": {
+        "deal_score": 26.6,
+        "prob": 0.2261,
+        "cluster": "stable"
+      },
+      "Jackson Chourio": {
+        "deal_score": 47.5,
+        "prob": 0.7039,
+        "cluster": "stable"
+      },
+      "Jairo Diaz": {
+        "deal_score": 39.8,
+        "prob": 0.388,
+        "cluster": "stable"
+      },
+      "Jairo Iriarte": {
+        "deal_score": 38.8,
+        "prob": 0.4517,
+        "cluster": "momentum"
+      },
+      "Javier Sanoja": {
+        "deal_score": 37.4,
+        "prob": 0.2149,
+        "cluster": "momentum"
+      },
+      "Jean Machi": {
+        "deal_score": 39.7,
+        "prob": 0.4049,
+        "cluster": "stable"
+      },
+      "Jeanmar Gomez": {
+        "deal_score": 43.5,
+        "prob": 0.3019,
+        "cluster": "momentum"
+      },
+      "Jedixson Paez": {
+        "deal_score": 31.9,
+        "prob": 0.3693,
+        "cluster": "momentum"
+      },
+      "Jeferson Quero": {
+        "deal_score": 39.7,
+        "prob": 0.3275,
+        "cluster": "momentum"
+      },
+      "Jefferson Savarino": {
+        "deal_score": 41.8,
+        "prob": 0.4895,
+        "cluster": "stable"
+      },
+      "Jeffren Suarez": {
+        "deal_score": 20.8,
+        "prob": 0.2461,
+        "cluster": "stable"
+      },
+      "Jermaine Palacios": {
+        "deal_score": 39.6,
+        "prob": 0.426,
+        "cluster": "stable"
+      },
+      "Jesus Aguilar": {
+        "deal_score": 35.3,
+        "prob": 0.2864,
+        "cluster": "stable"
+      },
+      "Jesus Bueno": {
+        "deal_score": 22.9,
+        "prob": 0.2866,
+        "cluster": "stable"
+      },
+      "Jesus Castellano": {
+        "deal_score": 18.9,
+        "prob": 0.3025,
+        "cluster": "momentum"
+      },
+      "Jesus Delgado": {
+        "deal_score": 37.9,
+        "prob": 0.3842,
+        "cluster": "stable"
+      },
+      "Jesus Flores": {
+        "deal_score": 40.3,
+        "prob": 0.3928,
+        "cluster": "stable"
+      },
+      "Jesus Guzman": {
+        "deal_score": 41.1,
+        "prob": 0.3789,
+        "cluster": "stable"
+      },
+      "Jesus Luzardo": {
+        "deal_score": 35.2,
+        "prob": 0.323,
+        "cluster": "momentum"
+      },
+      "Jesus Montero": {
+        "deal_score": 32.1,
+        "prob": 0.3832,
+        "cluster": "momentum"
+      },
+      "Jesus Rodriguez": {
+        "deal_score": 35.8,
+        "prob": 0.4255,
+        "cluster": "stable"
+      },
+      "Jesus Sucre": {
+        "deal_score": 43.5,
+        "prob": 0.489,
+        "cluster": "stable"
+      },
+      "Jesus Tinoco": {
+        "deal_score": 39.7,
+        "prob": 0.4174,
+        "cluster": "stable"
+      },
+      "Jhonathan Diaz": {
+        "deal_score": 39.7,
+        "prob": 0.4116,
+        "cluster": "stable"
+      },
+      "Jhonny Pereda": {
+        "deal_score": 31.9,
+        "prob": 0.3508,
+        "cluster": "momentum"
+      },
+      "Jhostynxon Garcia": {
+        "deal_score": 31.8,
+        "prob": 0.4361,
+        "cluster": "momentum"
+      },
+      "Jhoulys Chacin": {
+        "deal_score": 40.8,
+        "prob": 0.4313,
+        "cluster": "stable"
+      },
+      "Joe Ortiz": {
+        "deal_score": 38.8,
+        "prob": 0.419,
+        "cluster": "stable"
+      },
+      "Johan Santana": {
+        "deal_score": 38.3,
+        "prob": 0.2907,
+        "cluster": "momentum"
+      },
+      "Johnny Paredes": {
+        "deal_score": 39.3,
+        "prob": 0.3769,
+        "cluster": "stable"
+      },
+      "Jon Aramburu": {
+        "deal_score": 24.4,
+        "prob": 0.1504,
+        "cluster": "momentum"
+      },
+      "Jonathan Herrera": {
+        "deal_score": 39.0,
+        "prob": 0.4356,
+        "cluster": "stable"
+      },
+      "Jorbit Vivas": {
+        "deal_score": 33.9,
+        "prob": 0.3679,
+        "cluster": "momentum"
+      },
+      "Jorge Barrosa": {
+        "deal_score": 30.6,
+        "prob": 0.2224,
+        "cluster": "momentum"
+      },
+      "Jorge Gomez": {
+        "deal_score": 24.5,
+        "prob": 0.2879,
+        "cluster": "stable"
+      },
+      "Jorge Julio": {
+        "deal_score": 36.8,
+        "prob": 0.2649,
+        "cluster": "momentum"
+      },
+      "Jorge Rondon": {
+        "deal_score": 25.8,
+        "prob": 0.3307,
+        "cluster": "stable"
+      },
+      "Jorge Velandia": {
+        "deal_score": 37.8,
+        "prob": 0.351,
+        "cluster": "stable"
+      },
+      "Jose Altuve": {
+        "deal_score": 37.9,
+        "prob": 0.4548,
+        "cluster": "stable"
+      },
+      "Jose Alvarado": {
+        "deal_score": 39.4,
+        "prob": 0.3511,
+        "cluster": "stable"
+      },
+      "Jose Alvarez": {
+        "deal_score": 21.9,
+        "prob": 0.2561,
+        "cluster": "stable"
+      },
+      "Jose Andres Martinez": {
+        "deal_score": 34.9,
+        "prob": 0.5486,
+        "cluster": "stable"
+      },
+      "Jose Azocar": {
+        "deal_score": 39.0,
+        "prob": 0.4182,
+        "cluster": "stable"
+      },
+      "Jose Briceno": {
+        "deal_score": 38.9,
+        "prob": 0.3506,
+        "cluster": "momentum"
+      },
+      "Jose Butto": {
+        "deal_score": 32.5,
+        "prob": 0.4365,
+        "cluster": "momentum"
+      },
+      "Jose Campos": {
+        "deal_score": 38.2,
+        "prob": 0.3379,
+        "cluster": "stable"
+      },
+      "Jose Castillo": {
+        "deal_score": 36.1,
+        "prob": 0.3564,
+        "cluster": "momentum"
+      },
+      "Jose Escobar": {
+        "deal_score": 37.8,
+        "prob": 0.3435,
+        "cluster": "stable"
+      },
+      "Jose Fernandez": {
+        "deal_score": 33.7,
+        "prob": 0.4003,
+        "cluster": "momentum"
+      },
+      "Jose Franco": {
+        "deal_score": 35.4,
+        "prob": 0.4859,
+        "cluster": "momentum"
+      },
+      "Jose Godoy": {
+        "deal_score": 37.8,
+        "prob": 0.3937,
+        "cluster": "stable"
+      },
+      "Jose Herrera": {
+        "deal_score": 31.2,
+        "prob": 0.2552,
+        "cluster": "momentum"
+      },
+      "Jose Lobaton": {
+        "deal_score": 39.5,
+        "prob": 0.3568,
+        "cluster": "stable"
+      },
+      "Jose Lopez": {
+        "deal_score": 41.3,
+        "prob": 0.226,
+        "cluster": "momentum"
+      },
+      "Jose Malave": {
+        "deal_score": 35.9,
+        "prob": 0.3438,
+        "cluster": "stable"
+      },
+      "Jose Martinez": {
+        "deal_score": 44.0,
+        "prob": 0.4454,
+        "cluster": "stable"
+      },
+      "Jose Mijares": {
+        "deal_score": 38.0,
+        "prob": 0.3695,
+        "cluster": "stable"
+      },
+      "Jose Mujica": {
+        "deal_score": 34.8,
+        "prob": 0.3185,
+        "cluster": "stable"
+      },
+      "Jose Nieves": {
+        "deal_score": 39.7,
+        "prob": 0.3743,
+        "cluster": "stable"
+      },
+      "Jose Ortega": {
+        "deal_score": 31.8,
+        "prob": 0.3173,
+        "cluster": "stable"
+      },
+      "Jose Osuna": {
+        "deal_score": 40.6,
+        "prob": 0.4385,
+        "cluster": "stable"
+      },
+      "Jose Peraza": {
+        "deal_score": 39.3,
+        "prob": 0.3558,
+        "cluster": "stable"
+      },
+      "Jose Pirela": {
+        "deal_score": 34.7,
+        "prob": 0.1769,
+        "cluster": "momentum"
+      },
+      "Jose Rodriguez": {
+        "deal_score": 39.5,
+        "prob": 0.4355,
+        "cluster": "stable"
+      },
+      "Jose Rondon": {
+        "deal_score": 44.2,
+        "prob": 0.5063,
+        "cluster": "stable"
+      },
+      "Jose Ruiz": {
+        "deal_score": 38.6,
+        "prob": 0.382,
+        "cluster": "stable"
+      },
+      "Jose Suarez": {
+        "deal_score": 36.7,
+        "prob": 0.3499,
+        "cluster": "momentum"
+      },
+      "Jose Tabata": {
+        "deal_score": 31.3,
+        "prob": 0.344,
+        "cluster": "momentum"
+      },
+      "Jose Torres": {
+        "deal_score": 40.7,
+        "prob": 0.4208,
+        "cluster": "stable"
+      },
+      "Josef Martinez": {
+        "deal_score": 38.0,
+        "prob": 0.4126,
+        "cluster": "stable"
+      },
+      "Josh Barfield": {
+        "deal_score": 36.1,
+        "prob": 0.2906,
+        "cluster": "stable"
+      },
+      "Josmil Pinto": {
+        "deal_score": 41.0,
+        "prob": 0.2926,
+        "cluster": "stable"
+      },
+      "Juan Arango": {
+        "deal_score": 37.8,
+        "prob": 0.4463,
+        "cluster": "stable"
+      },
+      "Juan Castillo": {
+        "deal_score": 36.1,
+        "prob": 0.3073,
+        "cluster": "stable"
+      },
+      "Juan Graterol": {
+        "deal_score": 41.4,
+        "prob": 0.4472,
+        "cluster": "stable"
+      },
+      "Juan Moreno": {
+        "deal_score": 40.8,
+        "prob": 0.4157,
+        "cluster": "stable"
+      },
+      "Juan Morillo": {
+        "deal_score": 34.2,
+        "prob": 0.3963,
+        "cluster": "momentum"
+      },
+      "Juan Rincon": {
+        "deal_score": 29.0,
+        "prob": 0.28,
+        "cluster": "momentum"
+      },
+      "Juan Rivera": {
+        "deal_score": 33.7,
+        "prob": 0.2287,
+        "cluster": "momentum"
+      },
+      "Juan Yepez": {
+        "deal_score": 36.2,
+        "prob": 0.359,
+        "cluster": "stable"
+      },
+      "Julio Machado": {
+        "deal_score": 36.8,
+        "prob": 0.3608,
+        "cluster": "stable"
+      },
+      "Juniel Querecuto": {
+        "deal_score": 38.1,
+        "prob": 0.3733,
+        "cluster": "stable"
+      },
+      "Junior Guerra": {
+        "deal_score": 40.7,
+        "prob": 0.4435,
+        "cluster": "stable"
+      },
+      "Junior Moreno": {
+        "deal_score": 37.6,
+        "prob": 0.3976,
+        "cluster": "stable"
+      },
+      "Keibert Ruiz": {
+        "deal_score": 39.9,
+        "prob": 0.3967,
+        "cluster": "stable"
+      },
+      "Keider Montero": {
+        "deal_score": 33.4,
+        "prob": 0.3887,
+        "cluster": "momentum"
+      },
+      "Kelvim Escobar": {
+        "deal_score": 39.8,
+        "prob": 0.3841,
+        "cluster": "stable"
+      },
+      "Kenedy Corona": {
+        "deal_score": 40.7,
+        "prob": 0.2316,
+        "cluster": "momentum"
+      },
+      "Kennedy Corona": {
+        "deal_score": 37.1,
+        "prob": 0.5321,
+        "cluster": "momentum"
+      },
+      "Kervin Castro": {
+        "deal_score": 36.0,
+        "prob": 0.4595,
+        "cluster": "momentum"
+      },
+      "Kevin Kelsy": {
+        "deal_score": 35.7,
+        "prob": 0.3472,
+        "cluster": "momentum"
+      },
+      "Lenyn Sosa": {
+        "deal_score": 27.9,
+        "prob": 0.2215,
+        "cluster": "momentum"
+      },
+      "Leo Hernandez": {
+        "deal_score": 38.2,
+        "prob": 0.3935,
+        "cluster": "stable"
+      },
+      "Leo Rivas": {
+        "deal_score": 34.1,
+        "prob": 0.3762,
+        "cluster": "momentum"
+      },
+      "Leonel Campos": {
+        "deal_score": 39.5,
+        "prob": 0.4105,
+        "cluster": "stable"
+      },
+      "Les Straker": {
+        "deal_score": 38.9,
+        "prob": 0.2957,
+        "cluster": "stable"
+      },
+      "Lester Oliveros": {
+        "deal_score": 33.0,
+        "prob": 0.4569,
+        "cluster": "stable"
+      },
+      "Lino Urdaneta": {
+        "deal_score": 24.8,
+        "prob": 0.2837,
+        "cluster": "stable"
+      },
+      "Liu Rodriguez": {
+        "deal_score": 31.4,
+        "prob": 0.2948,
+        "cluster": "momentum"
+      },
+      "Livan Soto": {
+        "deal_score": 39.3,
+        "prob": 0.4356,
+        "cluster": "stable"
+      },
+      "Luarbert Arias": {
+        "deal_score": 32.9,
+        "prob": 0.3496,
+        "cluster": "momentum"
+      },
+      "Luinder Avila": {
+        "deal_score": 32.8,
+        "prob": 0.2495,
+        "cluster": "momentum"
+      },
+      "Luis Alexander Basabe": {
+        "deal_score": 39.3,
+        "prob": 0.3948,
+        "cluster": "stable"
+      },
+      "Luis Aparicio": {
+        "deal_score": 37.1,
+        "prob": 0.2971,
+        "cluster": "momentum"
+      },
+      "Luis Aponte": {
+        "deal_score": 38.5,
+        "prob": 0.4697,
+        "cluster": "stable"
+      },
+      "Luis Arraez": {
+        "deal_score": 31.2,
+        "prob": 0.3375,
+        "cluster": "momentum"
+      },
+      "Luis Avilan": {
+        "deal_score": 35.1,
+        "prob": 0.4378,
+        "cluster": "momentum"
+      },
+      "Luis Balbo": {
+        "deal_score": 20.2,
+        "prob": 0.2243,
+        "cluster": "stable"
+      },
+      "Luis Contreras": {
+        "deal_score": 31.9,
+        "prob": 0.3589,
+        "cluster": "momentum"
+      },
+      "Luis Curvelo": {
+        "deal_score": 32.0,
+        "prob": 0.3656,
+        "cluster": "momentum"
+      },
+      "Luis Garcia": {
+        "deal_score": 41.2,
+        "prob": 0.1859,
+        "cluster": "momentum"
+      },
+      "Luis Guillorme": {
+        "deal_score": 34.8,
+        "prob": 0.3702,
+        "cluster": "momentum"
+      },
+      "Luis Hernandez": {
+        "deal_score": 35.3,
+        "prob": 0.3692,
+        "cluster": "stable"
+      },
+      "Luis Jimenez": {
+        "deal_score": 30.8,
+        "prob": 0.2777,
+        "cluster": "momentum"
+      },
+      "Luis Lara": {
+        "deal_score": 35.8,
+        "prob": 0.4414,
+        "cluster": "momentum"
+      },
+      "Luis Leal": {
+        "deal_score": 41.0,
+        "prob": 0.4253,
+        "cluster": "stable"
+      },
+      "Luis Matos": {
+        "deal_score": 38.2,
+        "prob": 0.3118,
+        "cluster": "momentum"
+      },
+      "Luis Maza": {
+        "deal_score": 40.9,
+        "prob": 0.4475,
+        "cluster": "stable"
+      },
+      "Luis Ordaz": {
+        "deal_score": 41.2,
+        "prob": 0.4377,
+        "cluster": "stable"
+      },
+      "Luis Oviedo": {
+        "deal_score": 38.3,
+        "prob": 0.3646,
+        "cluster": "stable"
+      },
+      "Luis Perales": {
+        "deal_score": 40.1,
+        "prob": 0.4605,
+        "cluster": "stable"
+      },
+      "Luis Rengifo": {
+        "deal_score": 35.2,
+        "prob": 0.4856,
+        "cluster": "momentum"
+      },
+      "Luis Rivas": {
+        "deal_score": 38.9,
+        "prob": 0.2004,
+        "cluster": "momentum"
+      },
+      "Luis Rodriguez": {
+        "deal_score": 31.3,
+        "prob": 0.3806,
+        "cluster": "momentum"
+      },
+      "Luis Salazar": {
+        "deal_score": 33.5,
+        "prob": 0.1413,
+        "cluster": "momentum"
+      },
+      "Luis Sanchez": {
+        "deal_score": 38.5,
+        "prob": 0.3837,
+        "cluster": "stable"
+      },
+      "Luis Sardinas": {
+        "deal_score": 42.2,
+        "prob": 0.3789,
+        "cluster": "stable"
+      },
+      "Luis Sojo": {
+        "deal_score": 37.7,
+        "prob": 0.3428,
+        "cluster": "stable"
+      },
+      "Luis Torrens": {
+        "deal_score": 35.7,
+        "prob": 0.391,
+        "cluster": "stable"
+      },
+      "Luis Ugueto": {
+        "deal_score": 37.6,
+        "prob": 0.3385,
+        "cluster": "stable"
+      },
+      "Luis Valbuena": {
+        "deal_score": 45.1,
+        "prob": 0.3785,
+        "cluster": "stable"
+      },
+      "Luisangel Acuna": {
+        "deal_score": 42.1,
+        "prob": 0.4018,
+        "cluster": "momentum"
+      },
+      "Magglio Ordonez": {
+        "deal_score": 30.6,
+        "prob": 0.2417,
+        "cluster": "momentum"
+      },
+      "Maicer Izturis": {
+        "deal_score": 40.1,
+        "prob": 0.4348,
+        "cluster": "stable"
+      },
+      "Maikel Garcia": {
+        "deal_score": 35.6,
+        "prob": 0.5013,
+        "cluster": "momentum"
+      },
+      "Manny Pina": {
+        "deal_score": 38.9,
+        "prob": 0.3511,
+        "cluster": "momentum"
+      },
+      "Manny Sarmiento": {
+        "deal_score": 37.2,
+        "prob": 0.2959,
+        "cluster": "stable"
+      },
+      "Manny Trillo": {
+        "deal_score": 41.2,
+        "prob": 0.1251,
+        "cluster": "stable"
+      },
+      "Manuel Arteaga": {
+        "deal_score": 30.0,
+        "prob": 0.2845,
+        "cluster": "stable"
+      },
+      "Marco Scutaro": {
+        "deal_score": 31.6,
+        "prob": 0.2912,
+        "cluster": "momentum"
+      },
+      "Marcos Armas": {
+        "deal_score": 40.9,
+        "prob": 0.3787,
+        "cluster": "stable"
+      },
+      "Marcos Carvajal": {
+        "deal_score": 37.9,
+        "prob": 0.3762,
+        "cluster": "stable"
+      },
+      "Martin Perez": {
+        "deal_score": 36.4,
+        "prob": 0.3822,
+        "cluster": "momentum"
+      },
+      "Martin Prado": {
+        "deal_score": 39.0,
+        "prob": 0.1562,
+        "cluster": "momentum"
+      },
+      "Marwin Gonzalez": {
+        "deal_score": 33.6,
+        "prob": 0.3707,
+        "cluster": "momentum"
+      },
+      "Mauricio Llovera": {
+        "deal_score": 38.4,
+        "prob": 0.3838,
+        "cluster": "stable"
+      },
+      "Mauricio Robles": {
+        "deal_score": 37.1,
+        "prob": 0.3402,
+        "cluster": "stable"
+      },
+      "Mauro Zarate": {
+        "deal_score": 26.6,
+        "prob": 0.3071,
+        "cluster": "stable"
+      },
+      "Max Castillo": {
+        "deal_score": 38.0,
+        "prob": 0.3745,
+        "cluster": "stable"
+      },
+      "Max Ramirez": {
+        "deal_score": 37.9,
+        "prob": 0.3478,
+        "cluster": "stable"
+      },
+      "Maximo Acosta": {
+        "deal_score": 30.9,
+        "prob": 0.2973,
+        "cluster": "momentum"
+      },
+      "Mayckol Guaipe": {
+        "deal_score": 18.9,
+        "prob": 0.2719,
+        "cluster": "stable"
+      },
+      "Melvin Dorta": {
+        "deal_score": 34.7,
+        "prob": 0.2946,
+        "cluster": "stable"
+      },
+      "Melvin Mora": {
+        "deal_score": 35.6,
+        "prob": 0.3476,
+        "cluster": "momentum"
+      },
+      "Miguel Cabrera": {
+        "deal_score": 30.2,
+        "prob": 0.2465,
+        "cluster": "momentum"
+      },
+      "Miguel Cairo": {
+        "deal_score": 29.7,
+        "prob": 0.2769,
+        "cluster": "momentum"
+      },
+      "Miguel Garcia": {
+        "deal_score": 38.6,
+        "prob": 0.3919,
+        "cluster": "stable"
+      },
+      "Miguel Gonzalez": {
+        "deal_score": 38.1,
+        "prob": 0.4587,
+        "cluster": "momentum"
+      },
+      "Miguel Montero": {
+        "deal_score": 39.8,
+        "prob": 0.4029,
+        "cluster": "stable"
+      },
+      "Miguel Navarro": {
+        "deal_score": 25.5,
+        "prob": 0.3215,
+        "cluster": "momentum"
+      },
+      "Miguel Perez": {
+        "deal_score": 38.3,
+        "prob": 0.3896,
+        "cluster": "stable"
+      },
+      "Miguel Rojas": {
+        "deal_score": 30.7,
+        "prob": 0.3852,
+        "cluster": "momentum"
+      },
+      "Miguel Silva": {
+        "deal_score": 33.0,
+        "prob": 0.4823,
+        "cluster": "stable"
+      },
+      "Miguel Socolovich": {
+        "deal_score": 29.7,
+        "prob": 0.3991,
+        "cluster": "stable"
+      },
+      "Miguel Yajure": {
+        "deal_score": 34.8,
+        "prob": 0.3708,
+        "cluster": "momentum"
+      },
+      "Miku Fedor": {
+        "deal_score": 20.9,
+        "prob": 0.1687,
+        "cluster": "momentum"
+      },
+      "Moises Ballesteros": {
+        "deal_score": 36.9,
+        "prob": 0.4372,
+        "cluster": "stable"
+      },
+      "Nahuel Ferraresi": {
+        "deal_score": 31.9,
+        "prob": 0.3719,
+        "cluster": "stable"
+      },
+      "Niuman Romero": {
+        "deal_score": 33.6,
+        "prob": 0.4561,
+        "cluster": "stable"
+      },
+      "Nivaldo Rodriguez": {
+        "deal_score": 41.0,
+        "prob": 0.4139,
+        "cluster": "stable"
+      },
+      "Odubel Herrera": {
+        "deal_score": 42.4,
+        "prob": 0.4199,
+        "cluster": "stable"
+      },
+      "Omar Daal": {
+        "deal_score": 38.5,
+        "prob": 0.3728,
+        "cluster": "stable"
+      },
+      "Omar Infante": {
+        "deal_score": 39.6,
+        "prob": 0.5089,
+        "cluster": "momentum"
+      },
+      "Omar Martinez": {
+        "deal_score": 39.5,
+        "prob": 0.4125,
+        "cluster": "stable"
+      },
+      "Omar Narvaez": {
+        "deal_score": 41.7,
+        "prob": 0.4549,
+        "cluster": "stable"
+      },
+      "Omar Vizquel": {
+        "deal_score": 33.3,
+        "prob": 0.3199,
+        "cluster": "momentum"
+      },
+      "Orber Moreno": {
+        "deal_score": 38.5,
+        "prob": 0.3949,
+        "cluster": "stable"
+      },
+      "Orlando Arcia": {
+        "deal_score": 38.0,
+        "prob": 0.1803,
+        "cluster": "momentum"
+      },
+      "Oscar Azocar": {
+        "deal_score": 39.7,
+        "prob": 0.4082,
+        "cluster": "stable"
+      },
+      "Oscar Henriquez": {
+        "deal_score": 40.7,
+        "prob": 0.4226,
+        "cluster": "stable"
+      },
+      "Oscar Hernandez": {
+        "deal_score": 28.9,
+        "prob": 0.3324,
+        "cluster": "stable"
+      },
+      "Oscar Salazar": {
+        "deal_score": 41.8,
+        "prob": 0.3548,
+        "cluster": "stable"
+      },
+      "Oscar Torres": {
+        "deal_score": 22.0,
+        "prob": 0.3611,
+        "cluster": "stable"
+      },
+      "Osleivis Basabe": {
+        "deal_score": 33.0,
+        "prob": 0.3157,
+        "cluster": "momentum"
+      },
+      "Osmer Morales": {
+        "deal_score": 28.6,
+        "prob": 0.3841,
+        "cluster": "stable"
+      },
+      "Ossie Blanco": {
+        "deal_score": 21.7,
+        "prob": 0.2525,
+        "cluster": "momentum"
+      },
+      "Oswald Peraza": {
+        "deal_score": 32.2,
+        "prob": 0.3037,
+        "cluster": "momentum"
+      },
+      "Oswaldo Arcia": {
+        "deal_score": 38.2,
+        "prob": 0.2897,
+        "cluster": "stable"
+      },
+      "Oswaldo Cabrera": {
+        "deal_score": 27.5,
+        "prob": 0.2669,
+        "cluster": "momentum"
+      },
+      "Oswaldo Navarro": {
+        "deal_score": 34.2,
+        "prob": 0.3092,
+        "cluster": "momentum"
+      },
+      "Oswaldo Peraza": {
+        "deal_score": 37.7,
+        "prob": 0.3143,
+        "cluster": "momentum"
+      },
+      "Oswaldo Vizcarrondo": {
+        "deal_score": 23.4,
+        "prob": 0.1723,
+        "cluster": "stable"
+      },
+      "Ozzie Guillen": {
+        "deal_score": 35.9,
+        "prob": 0.3731,
+        "cluster": "momentum"
+      },
+      "Pablo Lopez": {
+        "deal_score": 38.2,
+        "prob": 0.5632,
+        "cluster": "momentum"
+      },
+      "Pablo Sandoval": {
+        "deal_score": 39.2,
+        "prob": 0.3759,
+        "cluster": "stable"
+      },
+      "Pablo Torrealba": {
+        "deal_score": 39.1,
+        "prob": 0.359,
+        "cluster": "stable"
+      },
+      "Pedro Avila": {
+        "deal_score": 41.1,
+        "prob": 0.3965,
+        "cluster": "momentum"
+      },
+      "Pedro Castellano": {
+        "deal_score": 37.8,
+        "prob": 0.3863,
+        "cluster": "stable"
+      },
+      "Pedro Hernandez": {
+        "deal_score": 39.6,
+        "prob": 0.4237,
+        "cluster": "stable"
+      },
+      "Pedro Pages": {
+        "deal_score": 32.3,
+        "prob": 0.2062,
+        "cluster": "stable"
+      },
+      "Pompeyo Davalillo": {
+        "deal_score": 25.1,
+        "prob": 0.3155,
+        "cluster": "stable"
+      },
+      "Rafael Betancourt": {
+        "deal_score": 38.1,
+        "prob": 0.3521,
+        "cluster": "stable"
+      },
+      "Rafael Marchan": {
+        "deal_score": 29.2,
+        "prob": 0.2755,
+        "cluster": "momentum"
+      },
+      "Rafael Ortega": {
+        "deal_score": 39.3,
+        "prob": 0.4488,
+        "cluster": "stable"
+      },
+      "Rafael Romo": {
+        "deal_score": 38.5,
+        "prob": 0.3832,
+        "cluster": "stable"
+      },
+      "Ramon Cabrera": {
+        "deal_score": 40.7,
+        "prob": 0.4135,
+        "cluster": "stable"
+      },
+      "Ramon Castro": {
+        "deal_score": 41.7,
+        "prob": 0.3717,
+        "cluster": "momentum"
+      },
+      "Ramon Flores": {
+        "deal_score": 38.5,
+        "prob": 0.3916,
+        "cluster": "stable"
+      },
+      "Ramon Garcia": {
+        "deal_score": 42.1,
+        "prob": 0.4443,
+        "cluster": "stable"
+      },
+      "Ramon Hernandez": {
+        "deal_score": 35.8,
+        "prob": 0.395,
+        "cluster": "momentum"
+      },
+      "Ramon Ramirez": {
+        "deal_score": 34.2,
+        "prob": 0.4536,
+        "cluster": "momentum"
+      },
+      "Ranger Suarez": {
+        "deal_score": 32.2,
+        "prob": 0.2537,
+        "cluster": "momentum"
+      },
+      "Raul Chavez": {
+        "deal_score": 42.2,
+        "prob": 0.4055,
+        "cluster": "stable"
+      },
+      "Ray Monzant": {
+        "deal_score": 37.5,
+        "prob": 0.3653,
+        "cluster": "stable"
+      },
+      "Ray Olmedo": {
+        "deal_score": 35.3,
+        "prob": 0.3656,
+        "cluster": "stable"
+      },
+      "Remy Hermoso": {
+        "deal_score": 27.5,
+        "prob": 0.268,
+        "cluster": "stable"
+      },
+      "Renato Nunez": {
+        "deal_score": 45.5,
+        "prob": 0.5468,
+        "cluster": "stable"
+      },
+      "Rene Pinto": {
+        "deal_score": 39.0,
+        "prob": 0.4034,
+        "cluster": "stable"
+      },
+      "Rene Reyes": {
+        "deal_score": 41.1,
+        "prob": 0.3993,
+        "cluster": "stable"
+      },
+      "Renyel Pinto": {
+        "deal_score": 38.0,
+        "prob": 0.3887,
+        "cluster": "stable"
+      },
+      "Ricardo Pinto": {
+        "deal_score": 38.5,
+        "prob": 0.3806,
+        "cluster": "stable"
+      },
+      "Ricardo Rodriguez": {
+        "deal_score": 39.5,
+        "prob": 0.3784,
+        "cluster": "stable"
+      },
+      "Ricardo Sanchez": {
+        "deal_score": 37.4,
+        "prob": 0.3788,
+        "cluster": "stable"
+      },
+      "Rich Garces": {
+        "deal_score": 39.1,
+        "prob": 0.3653,
+        "cluster": "stable"
+      },
+      "Richard Hidalgo": {
+        "deal_score": 37.8,
+        "prob": 0.417,
+        "cluster": "stable"
+      },
+      "Robert Machado": {
+        "deal_score": 39.0,
+        "prob": 0.4003,
+        "cluster": "stable"
+      },
+      "Robert Perez Jr.": {
+        "deal_score": 32.5,
+        "prob": 0.3917,
+        "cluster": "momentum"
+      },
+      "Robert Suarez": {
+        "deal_score": 33.7,
+        "prob": 0.3323,
+        "cluster": "stable"
+      },
+      "Roberto Petagine": {
+        "deal_score": 37.3,
+        "prob": 0.2329,
+        "cluster": "stable"
+      },
+      "Roberto Rodriguez": {
+        "deal_score": 39.6,
+        "prob": 0.4042,
+        "cluster": "stable"
+      },
+      "Roberto Rosales": {
+        "deal_score": 30.6,
+        "prob": 0.3271,
+        "cluster": "stable"
+      },
+      "Robinson Chirinos": {
+        "deal_score": 41.6,
+        "prob": 0.4332,
+        "cluster": "stable"
+      },
+      "Roger Cedeno": {
+        "deal_score": 31.4,
+        "prob": 0.3147,
+        "cluster": "momentum"
+      },
+      "Rolf Feltscher": {
+        "deal_score": 25.7,
+        "prob": 0.329,
+        "cluster": "stable"
+      },
+      "Romulo Sanchez": {
+        "deal_score": 16.9,
+        "prob": 0.1274,
+        "cluster": "stable"
+      },
+      "Ronald Acuna Jr.": {
+        "deal_score": 29.9,
+        "prob": 0.0815,
+        "cluster": "volatile"
+      },
+      "Ronald Belisario": {
+        "deal_score": 40.7,
+        "prob": 0.3927,
+        "cluster": "stable"
+      },
+      "Ronald Hernandez": {
+        "deal_score": 27.2,
+        "prob": 0.2699,
+        "cluster": "stable"
+      },
+      "Ronald Herrera": {
+        "deal_score": 40.3,
+        "prob": 0.4488,
+        "cluster": "stable"
+      },
+      "Ronald Torreyes": {
+        "deal_score": 41.0,
+        "prob": 0.4246,
+        "cluster": "stable"
+      },
+      "Ronaldo Pena": {
+        "deal_score": 34.2,
+        "prob": 0.3638,
+        "cluster": "stable"
+      },
+      "Ronny Cedeno": {
+        "deal_score": 40.1,
+        "prob": 0.3877,
+        "cluster": "stable"
+      },
+      "Rosman Garcia": {
+        "deal_score": 38.6,
+        "prob": 0.3811,
+        "cluster": "stable"
+      },
+      "Rougned Odor": {
+        "deal_score": 35.9,
+        "prob": 0.316,
+        "cluster": "stable"
+      },
+      "Ruben Quevedo": {
+        "deal_score": 39.4,
+        "prob": 0.3661,
+        "cluster": "stable"
+      },
+      "Salvador Perez": {
+        "deal_score": 37.7,
+        "prob": 0.4359,
+        "cluster": "stable"
+      },
+      "Sandy Leon": {
+        "deal_score": 40.3,
+        "prob": 0.4218,
+        "cluster": "stable"
+      },
+      "Sebastian Rivero": {
+        "deal_score": 34.6,
+        "prob": 0.4133,
+        "cluster": "momentum"
+      },
+      "Sergio Cordova": {
+        "deal_score": 17.7,
+        "prob": 0.2831,
+        "cluster": "momentum"
+      },
+      "Sergio Escalona": {
+        "deal_score": 34.6,
+        "prob": 0.3057,
+        "cluster": "stable"
+      },
+      "Silvino Bracho": {
+        "deal_score": 41.7,
+        "prob": 0.5023,
+        "cluster": "stable"
+      },
+      "Simon Muzziotti": {
+        "deal_score": 36.7,
+        "prob": 0.319,
+        "cluster": "stable"
+      },
+      "Steve Torrealba": {
+        "deal_score": 34.8,
+        "prob": 0.3681,
+        "cluster": "stable"
+      },
+      "Telasco Segovia": {
+        "deal_score": 39.3,
+        "prob": 0.4037,
+        "cluster": "stable"
+      },
+      "Thairo Estrada": {
+        "deal_score": 40.6,
+        "prob": 0.2578,
+        "cluster": "momentum"
+      },
+      "Toby Hernandez": {
+        "deal_score": 27.7,
+        "prob": 0.025,
+        "cluster": "momentum"
+      },
+      "Tomas Perez": {
+        "deal_score": 41.0,
+        "prob": 0.443,
+        "cluster": "stable"
+      },
+      "Tomas Rincon": {
+        "deal_score": 39.1,
+        "prob": 0.4232,
+        "cluster": "stable"
+      },
+      "Tomas Telis": {
+        "deal_score": 40.3,
+        "prob": 0.3938,
+        "cluster": "stable"
+      },
+      "Tony Alvarez": {
+        "deal_score": 38.2,
+        "prob": 0.3424,
+        "cluster": "stable"
+      },
+      "Tony Armas": {
+        "deal_score": 34.4,
+        "prob": 0.4382,
+        "cluster": "momentum"
+      },
+      "Tony Castillo": {
+        "deal_score": 39.2,
+        "prob": 0.3993,
+        "cluster": "stable"
+      },
+      "Tucupita Marcano": {
+        "deal_score": 42.4,
+        "prob": 0.3585,
+        "cluster": "stable"
+      },
+      "Ubaldo Heredia": {
+        "deal_score": 16.1,
+        "prob": 0.1711,
+        "cluster": "stable"
+      },
+      "Ugueth Urbina": {
+        "deal_score": 37.5,
+        "prob": 0.349,
+        "cluster": "stable"
+      },
+      "Urbano Lugo": {
+        "deal_score": 32.9,
+        "prob": 0.2755,
+        "cluster": "momentum"
+      },
+      "Vic Davalillo": {
+        "deal_score": 36.4,
+        "prob": 0.5285,
+        "cluster": "momentum"
+      },
+      "Victor Bericoto": {
+        "deal_score": 35.8,
+        "prob": 0.3367,
+        "cluster": "stable"
+      },
+      "Victor Garate": {
+        "deal_score": 30.9,
+        "prob": 0.4153,
+        "cluster": "stable"
+      },
+      "Victor Garcia": {
+        "deal_score": 25.0,
+        "prob": 0.2563,
+        "cluster": "stable"
+      },
+      "Victor Martinez": {
+        "deal_score": 36.0,
+        "prob": 0.3272,
+        "cluster": "momentum"
+      },
+      "Victor Reyes": {
+        "deal_score": 35.8,
+        "prob": 0.1453,
+        "cluster": "momentum"
+      },
+      "Victor Zambrano": {
+        "deal_score": 38.0,
+        "prob": 0.3729,
+        "cluster": "stable"
+      },
+      "Wikelman Carmona": {
+        "deal_score": 39.8,
+        "prob": 0.408,
+        "cluster": "stable"
+      },
+      "Wiki Gonzalez": {
+        "deal_score": 39.9,
+        "prob": 0.4174,
+        "cluster": "stable"
+      },
+      "Wil Ledezma": {
+        "deal_score": 40.9,
+        "prob": 0.4326,
+        "cluster": "stable"
+      },
+      "Wilfredo Boscan": {
+        "deal_score": 27.1,
+        "prob": 0.314,
+        "cluster": "stable"
+      },
+      "Wilfredo Rodriguez": {
+        "deal_score": 39.4,
+        "prob": 0.4186,
+        "cluster": "stable"
+      },
+      "Wilfredo Tovar": {
+        "deal_score": 39.9,
+        "prob": 0.3456,
+        "cluster": "stable"
+      },
+      "Wilkelman Gonzalez": {
+        "deal_score": 17.7,
+        "prob": 0.2198,
+        "cluster": "momentum"
+      },
+      "Wilking Rodriguez": {
+        "deal_score": 21.3,
+        "prob": 0.2524,
+        "cluster": "stable"
+      },
+      "William Bergolla": {
+        "deal_score": 41.9,
+        "prob": 0.4615,
+        "cluster": "stable"
+      },
+      "William Contreras": {
+        "deal_score": 36.4,
+        "prob": 0.2678,
+        "cluster": "momentum"
+      },
+      "William Cuevas": {
+        "deal_score": 39.0,
+        "prob": 0.3593,
+        "cluster": "stable"
+      },
+      "Williams Perez": {
+        "deal_score": 41.8,
+        "prob": 0.4652,
+        "cluster": "stable"
+      },
+      "Willians Astudillo": {
+        "deal_score": 30.1,
+        "prob": 0.2329,
+        "cluster": "momentum"
+      },
+      "Willie Canate": {
+        "deal_score": 41.7,
+        "prob": 0.4263,
+        "cluster": "stable"
+      },
+      "Willie Martinez": {
+        "deal_score": 39.6,
+        "prob": 0.3794,
+        "cluster": "stable"
+      },
+      "Willson Contreras": {
+        "deal_score": 38.8,
+        "prob": 0.3021,
+        "cluster": "momentum"
+      },
+      "Wilmer Flores": {
+        "deal_score": 34.4,
+        "prob": 0.2594,
+        "cluster": "momentum"
+      },
+      "Wilmer Font": {
+        "deal_score": 39.9,
+        "prob": 0.4009,
+        "cluster": "stable"
+      },
+      "Wilson Alvarez": {
+        "deal_score": 42.6,
+        "prob": 0.4338,
+        "cluster": "stable"
+      },
+      "Wilson Ramos": {
+        "deal_score": 38.6,
+        "prob": 0.3429,
+        "cluster": "stable"
+      },
+      "Wilyer Abreu": {
+        "deal_score": 35.4,
+        "prob": 0.4091,
+        "cluster": "momentum"
+      },
+      "Wuilker Farinez": {
+        "deal_score": 38.3,
+        "prob": 0.359,
+        "cluster": "stable"
+      },
+      "Yangel Herrera": {
+        "deal_score": 38.9,
+        "prob": 0.3779,
+        "cluster": "stable"
+      },
+      "Yangervis Solarte": {
+        "deal_score": 35.0,
+        "prob": 0.2505,
+        "cluster": "momentum"
+      },
+      "Yeferson Soteldo": {
+        "deal_score": 37.2,
+        "prob": 0.3496,
+        "cluster": "stable"
+      },
+      "Yilber Diaz": {
+        "deal_score": 33.7,
+        "prob": 0.3316,
+        "cluster": "momentum"
+      },
+      "Yoel Hernandez": {
+        "deal_score": 34.9,
+        "prob": 0.3086,
+        "cluster": "stable"
+      },
+      "Yoendrys Gomez": {
+        "deal_score": 34.2,
+        "prob": 0.4767,
+        "cluster": "momentum"
+      },
+      "Yoervis Medina": {
+        "deal_score": 37.7,
+        "prob": 0.3799,
+        "cluster": "stable"
+      },
+      "Yohan Pino": {
+        "deal_score": 39.4,
+        "prob": 0.4208,
+        "cluster": "stable"
+      },
+      "Yohander Mendez": {
+        "deal_score": 43.2,
+        "prob": 0.3916,
+        "cluster": "stable"
+      },
+      "Yohandry Orozco": {
+        "deal_score": 21.9,
+        "prob": 0.2709,
+        "cluster": "stable"
+      },
+      "Yohel Pozo": {
+        "deal_score": 33.4,
+        "prob": 0.3334,
+        "cluster": "momentum"
+      },
+      "Yohendrick Pinango": {
+        "deal_score": 38.5,
+        "prob": 0.425,
+        "cluster": "stable"
+      },
+      "Yolmer Sanchez": {
+        "deal_score": 45.8,
+        "prob": 0.5132,
+        "cluster": "stable"
+      },
+      "Yonathan Daza": {
+        "deal_score": 34.5,
+        "prob": 0.4584,
+        "cluster": "momentum"
+      },
+      "Yonny Chirinos": {
+        "deal_score": 39.1,
+        "prob": 0.432,
+        "cluster": "stable"
+      },
+      "Yonny Hernandez": {
+        "deal_score": 37.8,
+        "prob": 0.2789,
+        "cluster": "stable"
+      },
+      "Yordan Osorio": {
+        "deal_score": 39.6,
+        "prob": 0.3244,
+        "cluster": "stable"
+      },
+      "Yorman Bazardo": {
+        "deal_score": 40.5,
+        "prob": 0.3917,
+        "cluster": "stable"
+      },
+      "Yorman Rodriguez": {
+        "deal_score": 38.2,
+        "prob": 0.394,
+        "cluster": "momentum"
+      },
+      "Yorvit Torrealba": {
+        "deal_score": 30.7,
+        "prob": 0.1816,
+        "cluster": "momentum"
+      },
+      "Yusmeiro Petit": {
+        "deal_score": 36.9,
+        "prob": 0.4608,
         "cluster": "momentum"
       }
     }
