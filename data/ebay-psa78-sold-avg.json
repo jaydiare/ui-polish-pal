@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-17T06:26:54.601Z",
+    "updatedAt": "2026-12-17T13:41:16.206Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 152,
-      "endIdx": 160,
+      "startIdx": 160,
+      "endIdx": 168,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2596,35 +2596,35 @@
   },
   "Gregory Infante": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T19:58:35.579Z"
+    "erroredAt": "2026-12-17T13:41:32.812Z"
   },
   "Guilder Rodriguez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T19:58:58.739Z"
+    "erroredAt": "2026-12-17T13:41:55.549Z"
   },
   "Guillermo Moscoso": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T19:59:19.718Z"
+    "erroredAt": "2026-12-17T13:42:18.835Z"
   },
   "Guillermo Quiroz": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T19:59:42.407Z"
+    "erroredAt": "2026-12-17T13:42:41.275Z"
   },
   "Guillermo Rodriguez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T20:00:04.448Z"
+    "erroredAt": "2026-12-17T13:43:00.626Z"
   },
   "Gus Gil": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T20:00:24.408Z"
+    "erroredAt": "2026-12-17T13:43:20.436Z"
   },
   "Gus Polidor": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T20:00:46.630Z"
+    "erroredAt": "2026-12-17T13:43:42.369Z"
   },
   "Gustavo Chacin": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-13T20:01:07.098Z"
+    "erroredAt": "2026-12-17T13:44:06.153Z"
   },
   "Gustavo Molina": {
     "error": "eBay fetch failed (403)",
