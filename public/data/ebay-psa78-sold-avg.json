@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-18T05:48:35.444Z",
+    "updatedAt": "2026-12-18T13:14:04.847Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 176,
-      "endIdx": 184,
+      "startIdx": 184,
+      "endIdx": 192,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2692,31 +2692,31 @@
   },
   "Jackson Chourio": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:41:57.898Z"
+    "erroredAt": "2026-12-18T13:14:19.926Z"
   },
   "Jairo Diaz": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:42:21.912Z"
+    "erroredAt": "2026-12-18T13:14:40.845Z"
   },
   "Jairo Iriarte": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:42:43.154Z"
+    "erroredAt": "2026-12-18T13:15:03.455Z"
   },
   "Javier Sanoja": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:43:03.995Z"
+    "erroredAt": "2026-12-18T13:15:23.244Z"
   },
   "Jean Machi": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:43:27.002Z"
+    "erroredAt": "2026-12-18T13:15:44.091Z"
   },
   "Jeanmar Gomez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:43:49.399Z"
+    "erroredAt": "2026-12-18T13:16:07.369Z"
   },
   "Jeferson Quero": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:44:33.911Z"
+    "erroredAt": "2026-12-18T13:16:51.248Z"
   },
   "Jermaine Palacios": {
     "error": "eBay fetch failed (403)",
@@ -3872,7 +3872,7 @@
   },
   "Jedixson Paez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T22:44:12.166Z"
+    "erroredAt": "2026-12-18T13:16:28.461Z"
   },
   "Eiberson Castellano": {
     "error": "eBay fetch failed (403)",
