@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-17T22:24:03.716Z",
+    "updatedAt": "2026-12-18T05:48:35.444Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 168,
-      "endIdx": 176,
+      "startIdx": 176,
+      "endIdx": 184,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-18T00:00:00.000Z"
+      "asOf": "2026-12-19T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -2660,35 +2660,35 @@
   },
   "Hernan Iribarren": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:26:35.851Z"
+    "erroredAt": "2026-12-18T05:48:51.982Z"
   },
   "Hernan Perez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:26:57.522Z"
+    "erroredAt": "2026-12-18T05:49:12.000Z"
   },
   "Horacio Estrada": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:27:18.275Z"
+    "erroredAt": "2026-12-18T05:49:33.057Z"
   },
   "Humberto Quintero": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:27:39.110Z"
+    "erroredAt": "2026-12-18T05:49:53.188Z"
   },
   "Ildemaro Vargas": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:27:58.697Z"
+    "erroredAt": "2026-12-18T05:50:12.639Z"
   },
   "Isaias Chavez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:28:21.437Z"
+    "erroredAt": "2026-12-18T05:50:33.396Z"
   },
   "Israel Pineda": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:28:44.255Z"
+    "erroredAt": "2026-12-18T05:50:53.967Z"
   },
   "Ivan Ochoa": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-14T18:29:05.921Z"
+    "erroredAt": "2026-12-18T05:51:17.714Z"
   },
   "Jackson Chourio": {
     "error": "eBay fetch failed (403)",
