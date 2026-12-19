@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-19T12:40:53.946Z",
+    "updatedAt": "2026-12-19T21:37:38.639Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 208,
-      "endIdx": 216,
+      "startIdx": 216,
+      "endIdx": 224,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2812,35 +2812,35 @@
   },
   "Jose Briceno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:27:59.786Z"
+    "erroredAt": "2026-12-19T21:37:54.628Z"
   },
   "Jose Butto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:28:21.068Z"
+    "erroredAt": "2026-12-19T21:38:17.588Z"
   },
   "Jose Campos": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:28:41.057Z"
+    "erroredAt": "2026-12-19T21:38:38.790Z"
   },
   "Jose Castillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:29:03.472Z"
+    "erroredAt": "2026-12-19T21:39:00.841Z"
   },
   "Jose Fernandez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:29:24.038Z"
+    "erroredAt": "2026-12-19T21:39:22.617Z"
   },
   "Jose Herrera": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:29:45.519Z"
+    "erroredAt": "2026-12-19T21:39:44.778Z"
   },
   "Jose Lobaton": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:30:08.245Z"
+    "erroredAt": "2026-12-19T21:40:05.113Z"
   },
   "Jose Lopez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-16T22:30:28.260Z"
+    "erroredAt": "2026-12-19T21:40:28.760Z"
   },
   "Jose Malave": {
     "error": "eBay fetch failed (403)",
