@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-19T21:37:38.639Z",
+    "updatedAt": "2026-12-20T05:31:43.457Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 216,
-      "endIdx": 224,
+      "startIdx": 224,
+      "endIdx": 232,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-20T00:00:00.000Z"
+      "asOf": "2026-12-21T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -2844,35 +2844,35 @@
   },
   "Jose Malave": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:22:36.017Z"
+    "erroredAt": "2026-12-20T05:31:59.918Z"
   },
   "Jose Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:22:59.200Z"
+    "erroredAt": "2026-12-20T05:32:21.029Z"
   },
   "Jose Mijares": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:23:21.915Z"
+    "erroredAt": "2026-12-20T05:32:44.052Z"
   },
   "Jose Mujica": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:23:42.410Z"
+    "erroredAt": "2026-12-20T05:33:06.725Z"
   },
   "Jose Nieves": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:24:02.895Z"
+    "erroredAt": "2026-12-20T05:33:28.006Z"
   },
   "Jose Ortega": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:24:23.200Z"
+    "erroredAt": "2026-12-20T05:33:50.206Z"
   },
   "Jose Osuna": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:24:44.659Z"
+    "erroredAt": "2026-12-20T05:34:10.334Z"
   },
   "Jose Peraza": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-17T08:25:06.702Z"
+    "erroredAt": "2026-12-20T05:34:30.349Z"
   },
   "Jose Pirela": {
     "error": "eBay fetch failed (403)",
