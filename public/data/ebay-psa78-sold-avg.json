@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-20T12:46:35.457Z",
+    "updatedAt": "2026-12-20T21:52:26.687Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 232,
-      "endIdx": 240,
+      "startIdx": 240,
+      "endIdx": 248,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2908,35 +2908,35 @@
   },
   "Juan Castillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:52:16.185Z"
+    "erroredAt": "2026-12-20T21:52:42.405Z"
   },
   "Juan Moreno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:52:36.939Z"
+    "erroredAt": "2026-12-20T21:53:07.014Z"
   },
   "Juan Morillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:52:56.146Z"
+    "erroredAt": "2026-12-20T21:53:26.748Z"
   },
   "Juan Rincon": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:53:17.582Z"
+    "erroredAt": "2026-12-20T21:53:48.038Z"
   },
   "Juan Rivera": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:53:39.655Z"
+    "erroredAt": "2026-12-20T21:54:07.444Z"
   },
   "Juan Yepez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:53:59.728Z"
+    "erroredAt": "2026-12-20T21:54:29.974Z"
   },
   "Julio Machado": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:54:20.509Z"
+    "erroredAt": "2026-12-20T21:54:51.812Z"
   },
   "Junior Guerra": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-18T07:54:42.649Z"
+    "erroredAt": "2026-12-20T21:55:11.676Z"
   },
   "Keibert Ruiz": {
     "error": "eBay fetch failed (403)",
