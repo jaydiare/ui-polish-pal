@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-21T06:07:47.160Z",
+    "updatedAt": "2026-12-21T16:00:40.664Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 248,
-      "endIdx": 256,
+      "startIdx": 256,
+      "endIdx": 264,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -2972,35 +2972,35 @@
   },
   "Les Straker": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:48:40.843Z"
+    "erroredAt": "2026-12-21T16:00:57.130Z"
   },
   "Lino Urdaneta": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:49:01.750Z"
+    "erroredAt": "2026-12-21T16:01:20.229Z"
   },
   "Liu Rodriguez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:49:24.859Z"
+    "erroredAt": "2026-12-21T16:01:41.056Z"
   },
   "Livan Soto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:49:48.575Z"
+    "erroredAt": "2026-12-21T16:02:03.823Z"
   },
   "Luarbert Arias": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:50:08.878Z"
+    "erroredAt": "2026-12-21T16:02:26.306Z"
   },
   "Luinder Avila": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:50:31.394Z"
+    "erroredAt": "2026-12-21T16:02:47.308Z"
   },
   "Luis Alexander Basabe": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:50:52.834Z"
+    "erroredAt": "2026-12-21T16:03:10.400Z"
   },
   "Luis Aparicio": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-19T07:51:14.237Z"
+    "erroredAt": "2026-12-21T16:03:32.015Z"
   },
   "Luis Aponte": {
     "error": "eBay fetch failed (403)",
