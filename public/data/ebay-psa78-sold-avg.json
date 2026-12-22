@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-22T00:57:54.558Z",
+    "updatedAt": "2026-12-22T14:30:11.585Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 264,
-      "endIdx": 272,
+      "startIdx": 272,
+      "endIdx": 280,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-22T00:00:00.000Z"
+      "asOf": "2026-12-23T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3036,35 +3036,35 @@
   },
   "Luis Jimenez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:40:46.008Z"
+    "erroredAt": "2026-12-22T14:30:27.692Z"
   },
   "Luis Leal": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:41:08.186Z"
+    "erroredAt": "2026-12-22T14:30:47.274Z"
   },
   "Luis Matos": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:41:32.021Z"
+    "erroredAt": "2026-12-22T14:31:08.922Z"
   },
   "Luis Maza": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:41:53.634Z"
+    "erroredAt": "2026-12-22T14:31:31.253Z"
   },
   "Luis Ordaz": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:42:14.750Z"
+    "erroredAt": "2026-12-22T14:31:54.759Z"
   },
   "Luis Oviedo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:42:36.413Z"
+    "erroredAt": "2026-12-22T14:32:18.045Z"
   },
   "Luis Perales": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:42:59.649Z"
+    "erroredAt": "2026-12-22T14:32:41.306Z"
   },
   "Luis Rengifo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-20T07:43:21.782Z"
+    "erroredAt": "2026-12-22T14:33:01.233Z"
   },
   "Luis Rivas": {
     "error": "eBay fetch failed (403)",
