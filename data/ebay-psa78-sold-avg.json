@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-22T23:28:50.683Z",
+    "updatedAt": "2026-12-23T06:26:24.371Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 280,
-      "endIdx": 288,
+      "startIdx": 288,
+      "endIdx": 296,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-23T00:00:00.000Z"
+      "asOf": "2026-12-24T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3100,35 +3100,35 @@
   },
   "Luis Valbuena": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:38:12.613Z"
+    "erroredAt": "2026-12-23T06:26:40.164Z"
   },
   "Luisangel Acuna": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:38:34.174Z"
+    "erroredAt": "2026-12-23T06:27:02.647Z"
   },
   "Magglio Ordonez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:38:55.331Z"
+    "erroredAt": "2026-12-23T06:27:26.365Z"
   },
   "Maicer Izturis": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:39:17.386Z"
+    "erroredAt": "2026-12-23T06:27:47.331Z"
   },
   "Maikel Garcia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:39:37.859Z"
+    "erroredAt": "2026-12-23T06:28:08.910Z"
   },
   "Manny Pina": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:40:00.875Z"
+    "erroredAt": "2026-12-23T06:28:31.430Z"
   },
   "Manny Sarmiento": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:40:21.601Z"
+    "erroredAt": "2026-12-23T06:28:52.440Z"
   },
   "Manny Trillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T07:40:45.018Z"
+    "erroredAt": "2026-12-23T06:29:15.642Z"
   },
   "Marco Scutaro": {
     "error": "eBay fetch failed (403)",
