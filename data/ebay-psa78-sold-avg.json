@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-23T06:26:24.371Z",
+    "updatedAt": "2026-12-23T14:14:09.639Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 288,
-      "endIdx": 296,
+      "startIdx": 296,
+      "endIdx": 304,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3132,35 +3132,35 @@
   },
   "Marco Scutaro": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:41:39.934Z"
+    "erroredAt": "2026-12-23T14:14:25.167Z"
   },
   "Marcos Armas": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:41:59.016Z"
+    "erroredAt": "2026-12-23T14:14:47.992Z"
   },
   "Martin Perez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:42:20.480Z"
+    "erroredAt": "2026-12-23T14:15:10.514Z"
   },
   "Martin Prado": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:42:43.389Z"
+    "erroredAt": "2026-12-23T14:15:30.416Z"
   },
   "Marwin Gonzalez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:43:06.606Z"
+    "erroredAt": "2026-12-23T14:15:54.443Z"
   },
   "Mauricio Llovera": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:43:29.185Z"
+    "erroredAt": "2026-12-23T14:16:18.255Z"
   },
   "Mauricio Robles": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:43:50.150Z"
+    "erroredAt": "2026-12-23T14:16:39.224Z"
   },
   "Max Castillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-21T19:44:11.451Z"
+    "erroredAt": "2026-12-23T14:17:00.766Z"
   },
   "Max Ramirez": {
     "error": "eBay fetch failed (403)",
