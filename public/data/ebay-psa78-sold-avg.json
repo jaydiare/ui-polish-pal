@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-24T19:08:54.050Z",
+    "updatedAt": "2026-12-25T06:50:56.881Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 320,
-      "endIdx": 328,
+      "startIdx": 328,
+      "endIdx": 336,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-25T00:00:00.000Z"
+      "asOf": "2026-12-26T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3260,35 +3260,35 @@
   },
   "Oscar Salazar": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:15:58.548Z"
+    "erroredAt": "2026-12-25T06:51:13.049Z"
   },
   "Osleivis Basabe": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:16:21.936Z"
+    "erroredAt": "2026-12-25T06:51:35.262Z"
   },
   "Oswald Peraza": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:16:41.693Z"
+    "erroredAt": "2026-12-25T06:51:58.810Z"
   },
   "Oswaldo Arcia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:17:05.655Z"
+    "erroredAt": "2026-12-25T06:52:19.211Z"
   },
   "Oswaldo Cabrera": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:17:26.818Z"
+    "erroredAt": "2026-12-25T06:52:41.091Z"
   },
   "Oswaldo Navarro": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:17:47.792Z"
+    "erroredAt": "2026-12-25T06:53:04.716Z"
   },
   "Oswaldo Peraza": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:18:12.080Z"
+    "erroredAt": "2026-12-25T06:53:25.996Z"
   },
   "Ozzie Guillen": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T00:18:33.418Z"
+    "erroredAt": "2026-12-25T06:53:45.353Z"
   },
   "Pablo Lopez": {
     "error": "eBay fetch failed (403)",
