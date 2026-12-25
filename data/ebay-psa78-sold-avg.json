@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-25T06:50:56.881Z",
+    "updatedAt": "2026-12-25T18:56:16.200Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 328,
-      "endIdx": 336,
+      "startIdx": 336,
+      "endIdx": 344,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3292,35 +3292,35 @@
   },
   "Pablo Lopez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:19:50.888Z"
+    "erroredAt": "2026-12-25T18:56:32.403Z"
   },
   "Pablo Sandoval": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:20:11.811Z"
+    "erroredAt": "2026-12-25T18:56:53.688Z"
   },
   "Pablo Torrealba": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:20:34.706Z"
+    "erroredAt": "2026-12-25T18:57:12.732Z"
   },
   "Pedro Avila": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:20:57.545Z"
+    "erroredAt": "2026-12-25T18:57:36.158Z"
   },
   "Pedro Castellano": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:21:17.657Z"
+    "erroredAt": "2026-12-25T18:57:55.819Z"
   },
   "Pedro Hernandez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:21:37.912Z"
+    "erroredAt": "2026-12-25T18:58:17.230Z"
   },
   "Pedro Pages": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:21:59.587Z"
+    "erroredAt": "2026-12-25T18:58:39.782Z"
   },
   "Pompeyo Davalillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-24T10:22:22.625Z"
+    "erroredAt": "2026-12-25T18:59:03.437Z"
   },
   "Rafael Betancourt": {
     "error": "eBay fetch failed (403)",
