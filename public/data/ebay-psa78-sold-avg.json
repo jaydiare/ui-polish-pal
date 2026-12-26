@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-26T06:30:59.710Z",
+    "updatedAt": "2026-12-26T17:48:48.941Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 344,
-      "endIdx": 352,
+      "startIdx": 352,
+      "endIdx": 360,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3356,35 +3356,35 @@
   },
   "Ramon Ramirez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:00:58.178Z"
+    "erroredAt": "2026-12-26T17:49:03.706Z"
   },
   "Ranger Suarez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:01:18.249Z"
+    "erroredAt": "2026-12-26T17:49:24.139Z"
   },
   "Raul Chavez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:01:41.369Z"
+    "erroredAt": "2026-12-26T17:49:45.800Z"
   },
   "Ray Monzant": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:02:02.915Z"
+    "erroredAt": "2026-12-26T17:50:06.755Z"
   },
   "Ray Olmedo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:02:24.226Z"
+    "erroredAt": "2026-12-26T17:50:28.714Z"
   },
   "Renato Nunez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:02:46.992Z"
+    "erroredAt": "2026-12-26T17:50:50.578Z"
   },
   "Rene Pinto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:03:08.634Z"
+    "erroredAt": "2026-12-26T17:51:13.354Z"
   },
   "Rene Reyes": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T09:03:31.602Z"
+    "erroredAt": "2026-12-26T17:51:36.518Z"
   },
   "Renyel Pinto": {
     "error": "eBay fetch failed (403)",
