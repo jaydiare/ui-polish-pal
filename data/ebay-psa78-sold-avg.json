@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-26T17:48:48.941Z",
+    "updatedAt": "2026-12-26T22:18:41.576Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 352,
-      "endIdx": 360,
+      "startIdx": 360,
+      "endIdx": 368,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3388,31 +3388,31 @@
   },
   "Renyel Pinto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:56:49.835Z"
+    "erroredAt": "2026-12-26T22:18:58.241Z"
   },
   "Ricardo Pinto": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:57:10.774Z"
+    "erroredAt": "2026-12-26T22:19:21.476Z"
   },
   "Ricardo Rodriguez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:57:32.584Z"
+    "erroredAt": "2026-12-26T22:19:44.347Z"
   },
   "Ricardo Sanchez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:57:53.972Z"
+    "erroredAt": "2026-12-26T22:20:05.097Z"
   },
   "Rich Garces": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:58:17.231Z"
+    "erroredAt": "2026-12-26T22:20:27.208Z"
   },
   "Richard Hidalgo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:58:38.306Z"
+    "erroredAt": "2026-12-26T22:20:48.338Z"
   },
   "Robert Machado": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:59:01.989Z"
+    "erroredAt": "2026-12-26T22:21:10.042Z"
   },
   "Robert Suarez": {
     "psa7": {
@@ -3442,7 +3442,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-25T21:59:24.318Z"
+    "erroredAt": "2026-12-26T22:21:31.266Z"
   },
   "Roberto Petagine": {
     "error": "eBay fetch failed (403)",
