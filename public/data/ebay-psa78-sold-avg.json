@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-27T06:22:07.282Z",
+    "updatedAt": "2026-12-27T13:51:39.640Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 368,
-      "endIdx": 376,
+      "startIdx": 376,
+      "endIdx": 384,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3478,23 +3478,23 @@
   },
   "Ronny Cedeno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:50:48.793Z"
+    "erroredAt": "2026-12-27T13:51:55.057Z"
   },
   "Rosman Garcia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:51:10.770Z"
+    "erroredAt": "2026-12-27T13:52:16.294Z"
   },
   "Rougned Odor": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:51:32.903Z"
+    "erroredAt": "2026-12-27T13:52:38.103Z"
   },
   "Ruben Quevedo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:51:54.871Z"
+    "erroredAt": "2026-12-27T13:52:59.737Z"
   },
   "Salvador Perez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:52:15.799Z"
+    "erroredAt": "2026-12-27T13:53:20.801Z"
   },
   "Sandy Leon": {
     "psa7": {
@@ -3524,15 +3524,15 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:52:36.172Z"
+    "erroredAt": "2026-12-27T13:53:41.675Z"
   },
   "Sebastian Rivero": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:52:58.308Z"
+    "erroredAt": "2026-12-27T13:54:03.772Z"
   },
   "Sergio Escalona": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-26T21:53:19.174Z"
+    "erroredAt": "2026-12-27T13:54:25.324Z"
   },
   "Simon Muzziotti": {
     "error": "eBay fetch failed (403)",
