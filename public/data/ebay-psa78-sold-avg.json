@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-27T13:51:39.640Z",
+    "updatedAt": "2026-12-27T22:36:13.235Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 376,
-      "endIdx": 384,
+      "startIdx": 384,
+      "endIdx": 392,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3536,35 +3536,35 @@
   },
   "Simon Muzziotti": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T08:58:59.452Z"
+    "erroredAt": "2026-12-27T22:36:27.840Z"
   },
   "Steve Torrealba": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T08:59:21.450Z"
+    "erroredAt": "2026-12-27T22:36:48.952Z"
   },
   "Thairo Estrada": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T08:59:45.038Z"
+    "erroredAt": "2026-12-27T22:37:09.571Z"
   },
   "Tomas Perez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T09:00:07.096Z"
+    "erroredAt": "2026-12-27T22:37:33.983Z"
   },
   "Tony Alvarez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T09:00:29.149Z"
+    "erroredAt": "2026-12-27T22:37:54.441Z"
   },
   "Tony Armas": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T09:00:49.528Z"
+    "erroredAt": "2026-12-27T22:38:14.311Z"
   },
   "Tony Castillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T09:01:10.430Z"
+    "erroredAt": "2026-12-27T22:38:35.675Z"
   },
   "Tucupita Marcano": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T09:01:33.226Z"
+    "erroredAt": "2026-12-27T22:38:59.517Z"
   },
   "Ubaldo Heredia": {
     "error": "eBay fetch failed (403)",
