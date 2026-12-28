@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-27T22:36:13.235Z",
+    "updatedAt": "2026-12-28T07:16:18.326Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 384,
-      "endIdx": 392,
+      "startIdx": 392,
+      "endIdx": 400,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-28T00:00:00.000Z"
+      "asOf": "2026-12-29T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3568,35 +3568,35 @@
   },
   "Ubaldo Heredia": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:34:54.162Z"
+    "erroredAt": "2026-12-28T07:16:34.305Z"
   },
   "Ugueth Urbina": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:35:17.018Z"
+    "erroredAt": "2026-12-28T07:16:55.246Z"
   },
   "Urbano Lugo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:35:41.006Z"
+    "erroredAt": "2026-12-28T07:17:15.078Z"
   },
   "Vic Davalillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:36:01.599Z"
+    "erroredAt": "2026-12-28T07:17:38.258Z"
   },
   "Victor Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:36:25.056Z"
+    "erroredAt": "2026-12-28T07:18:01.761Z"
   },
   "Victor Reyes": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:36:45.945Z"
+    "erroredAt": "2026-12-28T07:18:21.583Z"
   },
   "Victor Zambrano": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:37:08.366Z"
+    "erroredAt": "2026-12-28T07:18:44.341Z"
   },
   "Wiki Gonzalez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-27T21:37:29.349Z"
+    "erroredAt": "2026-12-28T07:19:06.213Z"
   },
   "Wil Ledezma": {
     "error": "eBay fetch failed (403)",
