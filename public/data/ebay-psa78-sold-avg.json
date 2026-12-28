@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-28T07:16:18.326Z",
+    "updatedAt": "2026-12-28T23:34:39.291Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 392,
-      "endIdx": 400,
+      "startIdx": 400,
+      "endIdx": 408,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3600,35 +3600,35 @@
   },
   "Wil Ledezma": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:19:52.251Z"
+    "erroredAt": "2026-12-28T23:34:55.313Z"
   },
   "Wilfredo Rodriguez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:20:13.043Z"
+    "erroredAt": "2026-12-28T23:35:17.800Z"
   },
   "Wilfredo Tovar": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:20:34.460Z"
+    "erroredAt": "2026-12-28T23:35:40.536Z"
   },
   "William Bergolla": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:20:55.168Z"
+    "erroredAt": "2026-12-28T23:36:02.425Z"
   },
   "William Contreras": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:21:15.690Z"
+    "erroredAt": "2026-12-28T23:36:25.730Z"
   },
   "William Cuevas": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:21:38.928Z"
+    "erroredAt": "2026-12-28T23:36:48.087Z"
   },
   "Williams Perez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:21:59.199Z"
+    "erroredAt": "2026-12-28T23:37:08.291Z"
   },
   "Willians Astudillo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T08:22:21.286Z"
+    "erroredAt": "2026-12-28T23:37:32.436Z"
   },
   "Willie Canate": {
     "error": "eBay fetch failed (403)",
