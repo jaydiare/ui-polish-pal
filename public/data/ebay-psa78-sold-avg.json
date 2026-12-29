@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-28T23:34:39.291Z",
+    "updatedAt": "2026-12-29T07:35:44.137Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 400,
-      "endIdx": 408,
+      "startIdx": 408,
+      "endIdx": 416,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-29T00:00:00.000Z"
+      "asOf": "2026-12-30T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3632,35 +3632,35 @@
   },
   "Willie Canate": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:30:16.592Z"
+    "erroredAt": "2026-12-29T07:36:01.008Z"
   },
   "Willie Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:30:38.622Z"
+    "erroredAt": "2026-12-29T07:36:21.561Z"
   },
   "Willson Contreras": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:31:01.126Z"
+    "erroredAt": "2026-12-29T07:36:41.848Z"
   },
   "Wilmer Flores": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:31:23.541Z"
+    "erroredAt": "2026-12-29T07:37:05.722Z"
   },
   "Wilmer Font": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:31:44.094Z"
+    "erroredAt": "2026-12-29T07:37:28.394Z"
   },
   "Wilson Alvarez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:32:05.867Z"
+    "erroredAt": "2026-12-29T07:37:48.059Z"
   },
   "Wilson Ramos": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:32:25.740Z"
+    "erroredAt": "2026-12-29T07:38:08.509Z"
   },
   "Wilyer Abreu": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-28T20:32:47.564Z"
+    "erroredAt": "2026-12-29T07:38:29.293Z"
   },
   "Yangervis Solarte": {
     "error": "eBay fetch failed (403)",
