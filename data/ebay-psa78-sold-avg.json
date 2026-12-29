@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-29T07:35:44.137Z",
+    "updatedAt": "2026-12-29T20:21:36.010Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 408,
-      "endIdx": 416,
+      "startIdx": 416,
+      "endIdx": 424,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3664,35 +3664,35 @@
   },
   "Yangervis Solarte": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:52:53.730Z"
+    "erroredAt": "2026-12-29T20:21:51.565Z"
   },
   "Yilber Diaz": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:53:15.641Z"
+    "erroredAt": "2026-12-29T20:22:12.552Z"
   },
   "Yoel Hernandez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:53:37.109Z"
+    "erroredAt": "2026-12-29T20:22:33.590Z"
   },
   "Yoendrys Gomez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:53:59.515Z"
+    "erroredAt": "2026-12-29T20:22:54.021Z"
   },
   "Yoervis Medina": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:54:23.189Z"
+    "erroredAt": "2026-12-29T20:23:15.415Z"
   },
   "Yohan Pino": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:54:43.561Z"
+    "erroredAt": "2026-12-29T20:23:35.672Z"
   },
   "Yohander Mendez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:55:03.562Z"
+    "erroredAt": "2026-12-29T20:23:58.002Z"
   },
   "Yohel Pozo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-11-29T07:55:26.772Z"
+    "erroredAt": "2026-12-29T20:24:19.291Z"
   },
   "Yohendrick Pinango": {
     "error": "eBay fetch failed (403)",
