@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-30T19:51:00.145Z",
+    "updatedAt": "2026-12-31T07:08:21.905Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 432,
-      "endIdx": 440,
+      "startIdx": 440,
+      "endIdx": 448,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2026-12-31T00:00:00.000Z"
+      "asOf": "2027-01-01T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -3760,35 +3760,35 @@
   },
   "Oscar Torres": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T02:59:26.333Z"
+    "erroredAt": "2026-12-31T07:08:37.566Z"
   },
   "Amleto Monacelli": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T02:59:47.327Z"
+    "erroredAt": "2026-12-31T07:09:00.765Z"
   },
   "Andres Borregales": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:00:06.986Z"
+    "erroredAt": "2026-12-31T07:09:21.722Z"
   },
   "Salomon Rondon": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:00:28.282Z"
+    "erroredAt": "2026-12-31T07:09:43.422Z"
   },
   "Yangel Herrera": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:00:48.928Z"
+    "erroredAt": "2026-12-31T07:10:03.384Z"
   },
   "Cristian Casseres Jr.": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:01:12.531Z"
+    "erroredAt": "2026-12-31T07:10:26.233Z"
   },
   "Wuilker Farinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:01:34.152Z"
+    "erroredAt": "2026-12-31T07:10:46.592Z"
   },
   "Alejandro Moreno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-01T03:01:56.358Z"
+    "erroredAt": "2026-12-31T07:11:10.094Z"
   },
   "Dani Pereira": {
     "error": "eBay fetch failed (403)",
