@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-31T07:08:21.905Z",
+    "updatedAt": "2026-12-31T20:06:56.611Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 440,
-      "endIdx": 448,
+      "startIdx": 448,
+      "endIdx": 456,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -3792,35 +3792,35 @@
   },
   "Dani Pereira": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:23:24.579Z"
+    "erroredAt": "2026-12-31T20:07:12.138Z"
   },
   "David Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:23:45.160Z"
+    "erroredAt": "2026-12-31T20:07:34.915Z"
   },
   "Emilio Renteria": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:24:06.788Z"
+    "erroredAt": "2026-12-31T20:07:56.513Z"
   },
   "Gustavo Caraballo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:24:30.652Z"
+    "erroredAt": "2026-12-31T20:08:17.309Z"
   },
   "Josef Martinez": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:24:51.654Z"
+    "erroredAt": "2026-12-31T20:08:38.805Z"
   },
   "Junior Moreno": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:25:13.529Z"
+    "erroredAt": "2026-12-31T20:08:59.677Z"
   },
   "Kevin Kelsy": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:25:36.720Z"
+    "erroredAt": "2026-12-31T20:09:19.565Z"
   },
   "Rafael Romo": {
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-02T03:25:59.979Z"
+    "erroredAt": "2026-12-31T20:09:43.669Z"
   },
   "Telasco Segovia": {
     "error": "eBay fetch failed (403)",
