@@ -1,18 +1,18 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-16T06:52:39.534158Z",
+    "generatedAt": "2027-01-01T21:07:07.955978Z",
     "period": {
-      "start": "2026-12-02",
-      "end": "2026-12-16"
+      "start": "2026-12-18",
+      "end": "2027-01-01"
     },
     "focusSport": "Baseball",
     "version": "1.1",
-    "llmUsed": false
+    "llmUsed": true
   },
   "stats": {
     "period": {
-      "start": "2026-12-02",
-      "end": "2026-12-16"
+      "start": "2026-12-18",
+      "end": "2027-01-01"
     },
     "focusSport": "Baseball",
     "totalAthletes": 577,
@@ -20,40 +20,12 @@
     "sportSummary": {
       "Baseball": {
         "athleteCount": 503,
-        "avgPrice": 5.92,
-        "medianPrice": 2.81,
+        "avgPrice": 5.91,
+        "medianPrice": 2.93,
         "avgChange": 3.82
       }
     },
     "indexTrend": [
-      {
-        "date": "2026-11-11",
-        "all": 433.2,
-        "baseball": 457.9,
-        "soccer": 220.2,
-        "basketball": 263.6
-      },
-      {
-        "date": "2026-11-16",
-        "all": 442.6,
-        "baseball": 467.7,
-        "soccer": 225,
-        "basketball": 260.4
-      },
-      {
-        "date": "2026-11-21",
-        "all": 443.2,
-        "baseball": 468.3,
-        "soccer": 226.8,
-        "basketball": 258.8
-      },
-      {
-        "date": "2026-11-26",
-        "all": 443.6,
-        "baseball": 469,
-        "soccer": 223.2,
-        "basketball": 258.7
-      },
       {
         "date": "2026-12-02",
         "all": 461.4,
@@ -74,254 +46,282 @@
         "baseball": 466.7,
         "soccer": 215,
         "basketball": 256.2
+      },
+      {
+        "date": "2026-12-16",
+        "all": 448.5,
+        "baseball": 476.7,
+        "soccer": 222,
+        "basketball": 292
+      },
+      {
+        "date": "2026-12-21",
+        "all": 435.4,
+        "baseball": 462.6,
+        "soccer": 215.6,
+        "basketball": 291.8
+      },
+      {
+        "date": "2026-12-26",
+        "all": 431.9,
+        "baseball": 458.2,
+        "soccer": 218.9,
+        "basketball": 291.4
+      },
+      {
+        "date": "2026-12-31",
+        "all": 429.6,
+        "baseball": 455.5,
+        "soccer": 219.4,
+        "basketball": 292.4
       }
     ],
     "topMovers": {
       "gainers": [
         {
-          "name": "Toby Hernandez",
+          "name": "Carlos Sanabria",
           "sport": "Baseball",
-          "listedPrice": 4.51,
+          "listedPrice": 8.97,
           "soldPrice": null,
-          "listedPriceChange": 171.69,
+          "listedPriceChange": 205.1,
           "soldPriceChange": null,
-          "cv": 0.6591,
-          "daysOnMarket": 619,
-          "listings": 44,
-          "dataPoints": 14
+          "cv": 0.7746,
+          "daysOnMarket": 563,
+          "listings": 4,
+          "dataPoints": 15
         },
         {
-          "name": "Ronald Acuna Jr.",
+          "name": "Jesus Rodriguez",
           "sport": "Baseball",
-          "listedPrice": 4.77,
+          "listedPrice": 5.13,
           "soldPrice": null,
-          "listedPriceChange": 138.5,
+          "listedPriceChange": 107.69,
           "soldPriceChange": null,
-          "cv": 0.6699,
-          "daysOnMarket": 278,
-          "listings": 68,
-          "dataPoints": 14
+          "cv": 0.4931,
+          "daysOnMarket": 36,
+          "listings": 80,
+          "dataPoints": 15
         },
         {
-          "name": "Wilyer Abreu",
+          "name": "Gregor Blanco",
           "sport": "Baseball",
-          "listedPrice": 11.49,
+          "listedPrice": 3.19,
           "soldPrice": null,
-          "listedPriceChange": 83.25,
+          "listedPriceChange": 104.49,
           "soldPriceChange": null,
-          "cv": 0.6756,
-          "daysOnMarket": 116,
-          "listings": 68,
-          "dataPoints": 14
+          "cv": 0.5131,
+          "daysOnMarket": 1130,
+          "listings": 78,
+          "dataPoints": 15
+        },
+        {
+          "name": "Cesar Izturis",
+          "sport": "Baseball",
+          "listedPrice": 6.45,
+          "soldPrice": null,
+          "listedPriceChange": 95.45,
+          "soldPriceChange": null,
+          "cv": 0.4622,
+          "daysOnMarket": 842,
+          "listings": 80,
+          "dataPoints": 15
         },
         {
           "name": "Omar Vizquel",
           "sport": "Baseball",
-          "listedPrice": 8.61,
+          "listedPrice": 12.36,
           "soldPrice": null,
-          "listedPriceChange": 82.03,
+          "listedPriceChange": 72.14,
           "soldPriceChange": null,
-          "cv": 0.7123,
-          "daysOnMarket": 260,
-          "listings": 69,
-          "dataPoints": 14
-        },
-        {
-          "name": "Urbano Lugo",
-          "sport": "Baseball",
-          "listedPrice": 3.04,
-          "soldPrice": null,
-          "listedPriceChange": 78.82,
-          "soldPriceChange": null,
-          "cv": 0.57,
-          "daysOnMarket": 559,
-          "listings": 75,
-          "dataPoints": 14
-        },
-        {
-          "name": "Javier Sanoja",
-          "sport": "Baseball",
-          "listedPrice": 10.43,
-          "soldPrice": null,
-          "listedPriceChange": 75.59,
-          "soldPriceChange": null,
-          "cv": 0.4849,
-          "daysOnMarket": 117,
-          "listings": 75,
-          "dataPoints": 14
-        },
-        {
-          "name": "Manny Trillo",
-          "sport": "Baseball",
-          "listedPrice": 2.08,
-          "soldPrice": null,
-          "listedPriceChange": 70.49,
-          "soldPriceChange": null,
-          "cv": 0,
-          "daysOnMarket": 429,
-          "listings": 75,
-          "dataPoints": 14
-        },
-        {
-          "name": "Alfredo Gonzalez",
-          "sport": "Baseball",
-          "listedPrice": 8.99,
-          "soldPrice": null,
-          "listedPriceChange": 67.72,
-          "soldPriceChange": null,
-          "cv": 0.2123,
-          "daysOnMarket": 913,
+          "cv": 0.5844,
+          "daysOnMarket": 249,
           "listings": 76,
-          "dataPoints": 14
+          "dataPoints": 15
+        },
+        {
+          "name": "Willians Astudillo",
+          "sport": "Baseball",
+          "listedPrice": 3.35,
+          "soldPrice": null,
+          "listedPriceChange": 68.34,
+          "soldPriceChange": null,
+          "cv": 0.233,
+          "daysOnMarket": 640,
+          "listings": 80,
+          "dataPoints": 15
+        },
+        {
+          "name": "Carlos Narvaez",
+          "sport": "Baseball",
+          "listedPrice": 6.27,
+          "soldPrice": null,
+          "listedPriceChange": 68.1,
+          "soldPriceChange": null,
+          "cv": 0.545,
+          "daysOnMarket": 140,
+          "listings": 73,
+          "dataPoints": 15
+        },
+        {
+          "name": "Elias Diaz",
+          "sport": "Baseball",
+          "listedPrice": 3.68,
+          "soldPrice": null,
+          "listedPriceChange": 62.83,
+          "soldPriceChange": null,
+          "cv": 0.594,
+          "daysOnMarket": 426,
+          "listings": 77,
+          "dataPoints": 15
+        },
+        {
+          "name": "Ronald Acuna Jr.",
+          "sport": "Baseball",
+          "listedPrice": 3.47,
+          "soldPrice": null,
+          "listedPriceChange": 61.4,
+          "soldPriceChange": null,
+          "cv": 0.3952,
+          "daysOnMarket": 220,
+          "listings": 66,
+          "dataPoints": 15
         }
       ],
       "losers": [
         {
-          "name": "Robert Perez",
+          "name": "Jesus Luzardo",
           "sport": "Baseball",
-          "listedPrice": 7.99,
+          "listedPrice": 2.56,
           "soldPrice": null,
-          "listedPriceChange": -84.78,
+          "listedPriceChange": -58.44,
           "soldPriceChange": null,
-          "cv": null,
-          "daysOnMarket": 1046,
-          "listings": 1,
-          "dataPoints": 14
-        },
-        {
-          "name": "Edgmer Escalona",
-          "sport": "Baseball",
-          "listedPrice": 5.99,
-          "soldPrice": null,
-          "listedPriceChange": -73.9,
-          "soldPriceChange": null,
-          "cv": null,
-          "daysOnMarket": 493,
-          "listings": 1,
-          "dataPoints": 14
+          "cv": 0.317,
+          "daysOnMarket": 213,
+          "listings": 77,
+          "dataPoints": 15
         }
       ]
     },
     "mostVolatile": [
       {
-        "name": "Carlos Zambrano",
+        "name": "Carlos Sanabria",
         "sport": "Baseball",
-        "listedPrice": 2.46,
+        "listedPrice": 8.97,
         "soldPrice": null,
-        "listedPriceChange": 11.82,
+        "listedPriceChange": 205.1,
         "soldPriceChange": null,
-        "cv": 0.7395,
-        "daysOnMarket": 813,
-        "listings": 77,
-        "dataPoints": 14
+        "cv": 0.7746,
+        "daysOnMarket": 563,
+        "listings": 4,
+        "dataPoints": 15
       },
       {
-        "name": "Omar Vizquel",
+        "name": "Magglio Ordonez",
         "sport": "Baseball",
-        "listedPrice": 8.61,
+        "listedPrice": 5.6,
         "soldPrice": null,
-        "listedPriceChange": 82.03,
+        "listedPriceChange": 41.06,
         "soldPriceChange": null,
-        "cv": 0.7123,
-        "daysOnMarket": 260,
-        "listings": 69,
-        "dataPoints": 14
-      },
-      {
-        "name": "Johan Santana",
-        "sport": "Baseball",
-        "listedPrice": 20.87,
-        "soldPrice": null,
-        "listedPriceChange": 9.73,
-        "soldPriceChange": null,
-        "cv": 0.711,
-        "daysOnMarket": 271,
-        "listings": 76,
-        "dataPoints": 14
-      },
-      {
-        "name": "Andruw Monasterio",
-        "sport": "Baseball",
-        "listedPrice": 4.5,
-        "soldPrice": null,
-        "listedPriceChange": 15.68,
-        "soldPriceChange": null,
-        "cv": 0.6972,
-        "daysOnMarket": 283,
-        "listings": 76,
-        "dataPoints": 14
-      },
-      {
-        "name": "Luis Curvelo",
-        "sport": "Baseball",
-        "listedPrice": 5.61,
-        "soldPrice": null,
-        "listedPriceChange": 23.84,
-        "soldPriceChange": null,
-        "cv": 0.6947,
-        "daysOnMarket": 110,
-        "listings": 79,
-        "dataPoints": 14
-      },
-      {
-        "name": "Wilmer Flores",
-        "sport": "Baseball",
-        "listedPrice": 3.41,
-        "soldPrice": null,
-        "listedPriceChange": 17.99,
-        "soldPriceChange": null,
-        "cv": 0.6871,
-        "daysOnMarket": 618,
+        "cv": 0.6875,
+        "daysOnMarket": 323,
         "listings": 74,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
-        "name": "Luinder Avila",
+        "name": "Ozzie Guillen",
         "sport": "Baseball",
-        "listedPrice": 7.3,
+        "listedPrice": 3.44,
         "soldPrice": null,
-        "listedPriceChange": 3.11,
+        "listedPriceChange": 21.13,
         "soldPriceChange": null,
-        "cv": 0.6767,
-        "daysOnMarket": 126,
-        "listings": 79,
-        "dataPoints": 14
+        "cv": 0.6853,
+        "daysOnMarket": 416,
+        "listings": 70,
+        "dataPoints": 15
       },
       {
         "name": "Wilyer Abreu",
         "sport": "Baseball",
-        "listedPrice": 11.49,
+        "listedPrice": 11.63,
         "soldPrice": null,
-        "listedPriceChange": 83.25,
+        "listedPriceChange": 20.52,
         "soldPriceChange": null,
-        "cv": 0.6756,
-        "daysOnMarket": 116,
-        "listings": 68,
-        "dataPoints": 14
+        "cv": 0.6736,
+        "daysOnMarket": 130,
+        "listings": 69,
+        "dataPoints": 15
+      },
+      {
+        "name": "Francisco Rodriguez",
+        "sport": "Baseball",
+        "listedPrice": 4.45,
+        "soldPrice": null,
+        "listedPriceChange": 26.78,
+        "soldPriceChange": null,
+        "cv": 0.6728,
+        "daysOnMarket": 463,
+        "listings": 76,
+        "dataPoints": 15
       },
       {
         "name": "Keider Montero",
         "sport": "Baseball",
         "listedPrice": 3.94,
         "soldPrice": null,
-        "listedPriceChange": -27.97,
+        "listedPriceChange": -19.26,
         "soldPriceChange": null,
-        "cv": 0.6731,
-        "daysOnMarket": 129,
-        "listings": 78,
-        "dataPoints": 14
+        "cv": 0.655,
+        "daysOnMarket": 150,
+        "listings": 77,
+        "dataPoints": 15
       },
       {
-        "name": "Ronald Acuna Jr.",
+        "name": "Daniel Palencia",
         "sport": "Baseball",
-        "listedPrice": 4.77,
+        "listedPrice": 5.91,
         "soldPrice": null,
-        "listedPriceChange": 138.5,
+        "listedPriceChange": -4.52,
         "soldPriceChange": null,
-        "cv": 0.6699,
-        "daysOnMarket": 278,
-        "listings": 68,
-        "dataPoints": 14
+        "cv": 0.6498,
+        "daysOnMarket": 211,
+        "listings": 76,
+        "dataPoints": 15
+      },
+      {
+        "name": "Victor Martinez",
+        "sport": "Baseball",
+        "listedPrice": 8.96,
+        "soldPrice": null,
+        "listedPriceChange": -21.13,
+        "soldPriceChange": null,
+        "cv": 0.6384,
+        "daysOnMarket": 322,
+        "listings": 72,
+        "dataPoints": 15
+      },
+      {
+        "name": "Eduardo Rodriguez",
+        "sport": "Baseball",
+        "listedPrice": 5.37,
+        "soldPrice": null,
+        "listedPriceChange": 0.56,
+        "soldPriceChange": null,
+        "cv": 0.635,
+        "daysOnMarket": 311,
+        "listings": 77,
+        "dataPoints": 15
+      },
+      {
+        "name": "Urbano Lugo",
+        "sport": "Baseball",
+        "listedPrice": 4.13,
+        "soldPrice": null,
+        "listedPriceChange": 31.95,
+        "soldPriceChange": null,
+        "cv": 0.6287,
+        "daysOnMarket": 381,
+        "listings": 74,
+        "dataPoints": 15
       }
     ],
     "cheapestListed": [
@@ -330,24 +330,24 @@
         "sport": "Baseball",
         "listedPrice": 0.77,
         "soldPrice": null,
-        "listedPriceChange": -1.28,
+        "listedPriceChange": 0.0,
         "soldPriceChange": null,
         "cv": 0.112,
-        "daysOnMarket": 677,
+        "daysOnMarket": 585,
         "listings": 76,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
-        "name": "Alvaro Espinoza",
+        "name": "Luis Sojo",
         "sport": "Baseball",
-        "listedPrice": 0.86,
+        "listedPrice": 0.85,
         "soldPrice": null,
-        "listedPriceChange": 4.88,
+        "listedPriceChange": -15.84,
         "soldPriceChange": null,
-        "cv": 0.1855,
-        "daysOnMarket": 645,
-        "listings": 79,
-        "dataPoints": 14
+        "cv": 0.1922,
+        "daysOnMarket": 429,
+        "listings": 78,
+        "dataPoints": 15
       },
       {
         "name": "Tony Castillo",
@@ -356,22 +356,34 @@
         "soldPrice": null,
         "listedPriceChange": 0.0,
         "soldPriceChange": null,
-        "cv": 0.1947,
-        "daysOnMarket": 624,
-        "listings": 79,
-        "dataPoints": 14
+        "cv": 0.1933,
+        "daysOnMarket": 547,
+        "listings": 80,
+        "dataPoints": 15
       },
       {
-        "name": "Wilson Alvarez",
+        "name": "Juan Castillo",
         "sport": "Baseball",
-        "listedPrice": 0.92,
+        "listedPrice": 0.88,
         "soldPrice": null,
-        "listedPriceChange": -1.08,
+        "listedPriceChange": -32.82,
         "soldPriceChange": null,
-        "cv": 0.2607,
-        "daysOnMarket": 951,
-        "listings": 76,
-        "dataPoints": 14
+        "cv": 0.1906,
+        "daysOnMarket": 592,
+        "listings": 78,
+        "dataPoints": 15
+      },
+      {
+        "name": "Oscar Azocar",
+        "sport": "Baseball",
+        "listedPrice": 0.93,
+        "soldPrice": null,
+        "listedPriceChange": -2.11,
+        "soldPriceChange": null,
+        "cv": 0.1097,
+        "daysOnMarket": 551,
+        "listings": 75,
+        "dataPoints": 15
       },
       {
         "name": "Jorge Rondon",
@@ -381,420 +393,430 @@
         "listedPriceChange": 0.0,
         "soldPriceChange": null,
         "cv": 0,
-        "daysOnMarket": 1501,
+        "daysOnMarket": 988,
         "listings": 5,
-        "dataPoints": 14
-      },
-      {
-        "name": "Oscar Hernandez",
-        "sport": "Baseball",
-        "listedPrice": 0.99,
-        "soldPrice": null,
-        "listedPriceChange": 0.0,
-        "soldPriceChange": null,
-        "cv": 0.0072,
-        "daysOnMarket": 900,
-        "listings": 21,
-        "dataPoints": 14
-      },
-      {
-        "name": "Oscar Azocar",
-        "sport": "Baseball",
-        "listedPrice": 1.02,
-        "soldPrice": null,
-        "listedPriceChange": -5.56,
-        "soldPriceChange": null,
-        "cv": 0.1481,
-        "daysOnMarket": 534,
-        "listings": 76,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
         "name": "Carlos Quintana",
         "sport": "Baseball",
-        "listedPrice": 1.02,
-        "soldPrice": null,
-        "listedPriceChange": 18.6,
-        "soldPriceChange": null,
-        "cv": 0.311,
-        "daysOnMarket": 609,
-        "listings": 76,
-        "dataPoints": 14
-      },
-      {
-        "name": "Luis Sojo",
-        "sport": "Baseball",
         "listedPrice": 1.03,
         "soldPrice": null,
-        "listedPriceChange": 7.29,
+        "listedPriceChange": 19.77,
         "soldPriceChange": null,
-        "cv": 0.327,
-        "daysOnMarket": 565,
+        "cv": 0.3125,
+        "daysOnMarket": 472,
         "listings": 78,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
-        "name": "Carlos Carrasco",
+        "name": "Julio Machado",
         "sport": "Baseball",
-        "listedPrice": 1.07,
+        "listedPrice": 1.04,
         "soldPrice": null,
-        "listedPriceChange": 1.9,
+        "listedPriceChange": -7.14,
         "soldPriceChange": null,
-        "cv": 0.2763,
-        "daysOnMarket": 970,
-        "listings": 79,
-        "dataPoints": 14
+        "cv": 0.319,
+        "daysOnMarket": 476,
+        "listings": 78,
+        "dataPoints": 15
+      },
+      {
+        "name": "Richard Hidalgo",
+        "sport": "Baseball",
+        "listedPrice": 1.04,
+        "soldPrice": null,
+        "listedPriceChange": -2.8,
+        "soldPriceChange": null,
+        "cv": 0.3225,
+        "daysOnMarket": 593,
+        "listings": 76,
+        "dataPoints": 15
+      },
+      {
+        "name": "Avisail Garcia",
+        "sport": "Baseball",
+        "listedPrice": 1.06,
+        "soldPrice": null,
+        "listedPriceChange": -26.9,
+        "soldPriceChange": null,
+        "cv": 0.1589,
+        "daysOnMarket": 693,
+        "listings": 76,
+        "dataPoints": 15
       }
     ],
     "mostLiquid": [
       {
-        "name": "Jose Fernandez",
-        "sport": "Baseball",
-        "listedPrice": 16.13,
-        "soldPrice": null,
-        "listedPriceChange": -11.52,
-        "soldPriceChange": null,
-        "cv": 0.5313,
-        "daysOnMarket": 22,
-        "listings": 80,
-        "dataPoints": 14
-      },
-      {
-        "name": "Jose Franco",
-        "sport": "Baseball",
-        "listedPrice": 7.14,
-        "soldPrice": null,
-        "listedPriceChange": -19.41,
-        "soldPriceChange": null,
-        "cv": 0.4036,
-        "daysOnMarket": 22,
-        "listings": 80,
-        "dataPoints": 14
-      },
-      {
         "name": "Eliezer Alfonzo",
         "sport": "Baseball",
-        "listedPrice": 16.92,
+        "listedPrice": 18.99,
         "soldPrice": null,
-        "listedPriceChange": -4.73,
+        "listedPriceChange": 0.32,
         "soldPriceChange": null,
         "cv": 0,
-        "daysOnMarket": 25,
+        "daysOnMarket": 22,
         "listings": 4,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
         "name": "Jeferson Quero",
         "sport": "Baseball",
-        "listedPrice": 14.81,
+        "listedPrice": 13.79,
         "soldPrice": null,
-        "listedPriceChange": 3.78,
+        "listedPriceChange": 44.55,
         "soldPriceChange": null,
-        "cv": 0.3498,
-        "daysOnMarket": 25,
-        "listings": 72,
-        "dataPoints": 14
+        "cv": 0.4285,
+        "daysOnMarket": 23,
+        "listings": 75,
+        "dataPoints": 15
       },
       {
-        "name": "Isaias Chavez",
+        "name": "Jose Franco",
         "sport": "Baseball",
-        "listedPrice": 500.38,
+        "listedPrice": 8.31,
         "soldPrice": null,
-        "listedPriceChange": 0.27,
+        "listedPriceChange": 17.54,
         "soldPriceChange": null,
-        "cv": null,
-        "daysOnMarket": 28,
-        "listings": 1,
-        "dataPoints": 14
+        "cv": 0.5129,
+        "daysOnMarket": 30,
+        "listings": 80,
+        "dataPoints": 15
+      },
+      {
+        "name": "Jose Fernandez",
+        "sport": "Baseball",
+        "listedPrice": 15.44,
+        "soldPrice": null,
+        "listedPriceChange": -10.18,
+        "soldPriceChange": null,
+        "cv": 0.2819,
+        "daysOnMarket": 32,
+        "listings": 78,
+        "dataPoints": 15
       },
       {
         "name": "Jesus Rodriguez",
         "sport": "Baseball",
-        "listedPrice": 2.85,
+        "listedPrice": 5.13,
         "soldPrice": null,
-        "listedPriceChange": -14.93,
+        "listedPriceChange": 107.69,
         "soldPriceChange": null,
-        "cv": 0.2046,
-        "daysOnMarket": 30,
+        "cv": 0.4931,
+        "daysOnMarket": 36,
         "listings": 80,
-        "dataPoints": 14
+        "dataPoints": 15
       },
       {
         "name": "Luis Hernandez",
         "sport": "Baseball",
-        "listedPrice": 64.32,
+        "listedPrice": 53.56,
         "soldPrice": null,
-        "listedPriceChange": -24.81,
+        "listedPriceChange": -2.65,
         "soldPriceChange": null,
-        "cv": 0.2198,
-        "daysOnMarket": 33,
-        "listings": 78,
-        "dataPoints": 14
+        "cv": 0.267,
+        "daysOnMarket": 39,
+        "listings": 77,
+        "dataPoints": 15
+      },
+      {
+        "name": "Yohendrick Pinango",
+        "sport": "Baseball",
+        "listedPrice": 8.73,
+        "soldPrice": null,
+        "listedPriceChange": 3.8,
+        "soldPriceChange": null,
+        "cv": 0.1876,
+        "daysOnMarket": 39,
+        "listings": 75,
+        "dataPoints": 15
       },
       {
         "name": "William Contreras",
         "sport": "Baseball",
-        "listedPrice": 27.78,
+        "listedPrice": 33.14,
         "soldPrice": null,
-        "listedPriceChange": 15.56,
+        "listedPriceChange": -27.93,
         "soldPriceChange": null,
-        "cv": 0.4225,
-        "daysOnMarket": 35,
-        "listings": 76,
-        "dataPoints": 14
+        "cv": 0.4645,
+        "daysOnMarket": 40,
+        "listings": 73,
+        "dataPoints": 15
       },
       {
         "name": "Ethan Salas",
         "sport": "Baseball",
-        "listedPrice": 31.91,
+        "listedPrice": 34.31,
         "soldPrice": null,
-        "listedPriceChange": -31.9,
+        "listedPriceChange": 14.25,
         "soldPriceChange": null,
-        "cv": 0.3706,
-        "daysOnMarket": 44,
-        "listings": 58,
-        "dataPoints": 14
+        "cv": 0.2892,
+        "daysOnMarket": 42,
+        "listings": 65,
+        "dataPoints": 15
       },
       {
-        "name": "Jedixson Paez",
+        "name": "Isaias Chavez",
         "sport": "Baseball",
-        "listedPrice": 6.51,
+        "listedPrice": 500,
         "soldPrice": null,
-        "listedPriceChange": -12.5,
+        "listedPriceChange": 0.32,
         "soldPriceChange": null,
-        "cv": 0.472,
-        "daysOnMarket": 53,
-        "listings": 80,
-        "dataPoints": 14
+        "cv": null,
+        "daysOnMarket": 48,
+        "listings": 1,
+        "dataPoints": 15
       }
     ],
     "anomalies": [
       {
-        "name": "Alex Cabrera",
-        "sport": "Baseball",
-        "listedPrice": 13.99,
-        "soldPrice": null,
-        "listedPriceChange": 52.73,
-        "soldPriceChange": null,
-        "cv": 0,
-        "daysOnMarket": 1088,
-        "listings": 3,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +52.7%"
-        ]
-      },
-      {
         "name": "Jose Lopez",
         "sport": "Baseball",
-        "listedPrice": 3.94,
+        "listedPrice": 4.82,
         "soldPrice": null,
-        "listedPriceChange": 52.12,
+        "listedPriceChange": 55.48,
         "soldPriceChange": null,
-        "cv": 0.5582,
-        "daysOnMarket": 945,
+        "cv": 0.3372,
+        "daysOnMarket": 681,
         "listings": 79,
-        "dataPoints": 14,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +52.1%"
-        ]
-      },
-      {
-        "name": "Manny Trillo",
-        "sport": "Baseball",
-        "listedPrice": 2.08,
-        "soldPrice": null,
-        "listedPriceChange": 70.49,
-        "soldPriceChange": null,
-        "cv": 0,
-        "daysOnMarket": 429,
-        "listings": 75,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +70.5%"
+          "Price moved +55.5%"
         ]
       },
       {
         "name": "Omar Vizquel",
         "sport": "Baseball",
-        "listedPrice": 8.61,
+        "listedPrice": 12.36,
         "soldPrice": null,
-        "listedPriceChange": 82.03,
+        "listedPriceChange": 72.14,
         "soldPriceChange": null,
-        "cv": 0.7123,
-        "daysOnMarket": 260,
-        "listings": 69,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +82.0%"
-        ]
-      },
-      {
-        "name": "Alfredo Gonzalez",
-        "sport": "Baseball",
-        "listedPrice": 8.99,
-        "soldPrice": null,
-        "listedPriceChange": 67.72,
-        "soldPriceChange": null,
-        "cv": 0.2123,
-        "daysOnMarket": 913,
+        "cv": 0.5844,
+        "daysOnMarket": 249,
         "listings": 76,
-        "dataPoints": 14,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +67.7%"
+          "Price moved +72.1%"
         ]
       },
       {
-        "name": "Edgmer Escalona",
+        "name": "Brusdar Graterol",
         "sport": "Baseball",
-        "listedPrice": 5.99,
+        "listedPrice": 5.56,
         "soldPrice": null,
-        "listedPriceChange": -73.9,
+        "listedPriceChange": 53.59,
         "soldPriceChange": null,
-        "cv": null,
-        "daysOnMarket": 493,
-        "listings": 1,
-        "dataPoints": 14,
+        "cv": 0.4903,
+        "daysOnMarket": 532,
+        "listings": 74,
+        "dataPoints": 15,
         "reason": [
-          "Price moved -73.9%"
+          "Price moved +53.6%"
         ]
       },
       {
-        "name": "Felix Hernandez",
+        "name": "Carlos Narvaez",
         "sport": "Baseball",
-        "listedPrice": 59.07,
+        "listedPrice": 6.27,
         "soldPrice": null,
-        "listedPriceChange": 51.38,
+        "listedPriceChange": 68.1,
         "soldPriceChange": null,
-        "cv": 0.4811,
-        "daysOnMarket": 157,
-        "listings": 72,
-        "dataPoints": 14,
+        "cv": 0.545,
+        "daysOnMarket": 140,
+        "listings": 73,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +51.4%"
+          "Price moved +68.1%"
         ]
       },
       {
-        "name": "Jackson Chourio",
+        "name": "Carlos Sanabria",
         "sport": "Baseball",
-        "listedPrice": 4.52,
+        "listedPrice": 8.97,
         "soldPrice": null,
-        "listedPriceChange": -51.76,
+        "listedPriceChange": 205.1,
         "soldPriceChange": null,
-        "cv": 0.3001,
-        "daysOnMarket": 71,
-        "listings": 66,
-        "dataPoints": 14,
+        "cv": 0.7746,
+        "daysOnMarket": 563,
+        "listings": 4,
+        "dataPoints": 15,
         "reason": [
-          "Price moved -51.8%"
+          "Price moved +205.1%"
         ]
       },
       {
-        "name": "Javier Sanoja",
+        "name": "Carlos Zambrano",
         "sport": "Baseball",
-        "listedPrice": 10.43,
+        "listedPrice": 1.47,
         "soldPrice": null,
-        "listedPriceChange": 75.59,
+        "listedPriceChange": -54.21,
         "soldPriceChange": null,
-        "cv": 0.4849,
-        "daysOnMarket": 117,
+        "cv": 0.3971,
+        "daysOnMarket": 870,
+        "listings": 73,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved -54.2%"
+        ]
+      },
+      {
+        "name": "Cesar Izturis",
+        "sport": "Baseball",
+        "listedPrice": 6.45,
+        "soldPrice": null,
+        "listedPriceChange": 95.45,
+        "soldPriceChange": null,
+        "cv": 0.4622,
+        "daysOnMarket": 842,
+        "listings": 80,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved +95.5%"
+        ]
+      },
+      {
+        "name": "Elias Diaz",
+        "sport": "Baseball",
+        "listedPrice": 3.68,
+        "soldPrice": null,
+        "listedPriceChange": 62.83,
+        "soldPriceChange": null,
+        "cv": 0.594,
+        "daysOnMarket": 426,
+        "listings": 77,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved +62.8%"
+        ]
+      },
+      {
+        "name": "Gregor Blanco",
+        "sport": "Baseball",
+        "listedPrice": 3.19,
+        "soldPrice": null,
+        "listedPriceChange": 104.49,
+        "soldPriceChange": null,
+        "cv": 0.5131,
+        "daysOnMarket": 1130,
+        "listings": 78,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved +104.5%"
+        ]
+      },
+      {
+        "name": "Omar Infante",
+        "sport": "Baseball",
+        "listedPrice": 3.26,
+        "soldPrice": null,
+        "listedPriceChange": 56.73,
+        "soldPriceChange": null,
+        "cv": 0.4749,
+        "daysOnMarket": 769,
+        "listings": 78,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved +56.7%"
+        ]
+      },
+      {
+        "name": "Ranger Suarez",
+        "sport": "Baseball",
+        "listedPrice": 7.23,
+        "soldPrice": null,
+        "listedPriceChange": -51.12,
+        "soldPriceChange": null,
+        "cv": 0.4925,
+        "daysOnMarket": 233,
         "listings": 75,
-        "dataPoints": 14,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +75.6%"
-        ]
-      },
-      {
-        "name": "Jose Pirela",
-        "sport": "Baseball",
-        "listedPrice": 10.93,
-        "soldPrice": null,
-        "listedPriceChange": 56.81,
-        "soldPriceChange": null,
-        "cv": 0.6182,
-        "daysOnMarket": 364,
-        "listings": 69,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +56.8%"
-        ]
-      },
-      {
-        "name": "Luis Salazar",
-        "sport": "Baseball",
-        "listedPrice": 1.71,
-        "soldPrice": null,
-        "listedPriceChange": 51.33,
-        "soldPriceChange": null,
-        "cv": 0.4072,
-        "daysOnMarket": 651,
-        "listings": 77,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +51.3%"
-        ]
-      },
-      {
-        "name": "Martin Prado",
-        "sport": "Baseball",
-        "listedPrice": 3.16,
-        "soldPrice": null,
-        "listedPriceChange": 51.92,
-        "soldPriceChange": null,
-        "cv": 0.5001,
-        "daysOnMarket": 646,
-        "listings": 77,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved +51.9%"
-        ]
-      },
-      {
-        "name": "Robert Perez",
-        "sport": "Baseball",
-        "listedPrice": 7.99,
-        "soldPrice": null,
-        "listedPriceChange": -84.78,
-        "soldPriceChange": null,
-        "cv": null,
-        "daysOnMarket": 1046,
-        "listings": 1,
-        "dataPoints": 14,
-        "reason": [
-          "Price moved -84.8%"
+          "Price moved -51.1%"
         ]
       },
       {
         "name": "Ronald Acuna Jr.",
         "sport": "Baseball",
-        "listedPrice": 4.77,
+        "listedPrice": 3.47,
         "soldPrice": null,
-        "listedPriceChange": 138.5,
+        "listedPriceChange": 61.4,
         "soldPriceChange": null,
-        "cv": 0.6699,
-        "daysOnMarket": 278,
-        "listings": 68,
-        "dataPoints": 14,
+        "cv": 0.3952,
+        "daysOnMarket": 220,
+        "listings": 66,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +138.5%"
+          "Price moved +61.4%"
         ]
       },
       {
-        "name": "Toby Hernandez",
+        "name": "Willians Astudillo",
         "sport": "Baseball",
-        "listedPrice": 4.51,
+        "listedPrice": 3.35,
         "soldPrice": null,
-        "listedPriceChange": 171.69,
+        "listedPriceChange": 68.34,
         "soldPriceChange": null,
-        "cv": 0.6591,
-        "daysOnMarket": 619,
-        "listings": 44,
-        "dataPoints": 14,
+        "cv": 0.233,
+        "daysOnMarket": 640,
+        "listings": 80,
+        "dataPoints": 15,
         "reason": [
-          "Price moved +171.7%"
+          "Price moved +68.3%"
+        ]
+      },
+      {
+        "name": "Dave Concepcion",
+        "sport": "Baseball",
+        "listedPrice": 7.51,
+        "soldPrice": 3.15,
+        "listedPriceChange": 57.44,
+        "soldPriceChange": 0.0,
+        "cv": 0.3081,
+        "daysOnMarket": 236,
+        "listings": 55,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved +57.4%"
+        ]
+      },
+      {
+        "name": "Jesus Luzardo",
+        "sport": "Baseball",
+        "listedPrice": 2.56,
+        "soldPrice": null,
+        "listedPriceChange": -58.44,
+        "soldPriceChange": null,
+        "cv": 0.317,
+        "daysOnMarket": 213,
+        "listings": 77,
+        "dataPoints": 15,
+        "reason": [
+          "Price moved -58.4%"
         ]
       }
     ]
   },
-  "textSummary": "=== VZLA Sports Baseball Market Report ===\nPeriod: 2026-12-02 → 2026-12-16\nBaseball athletes analyzed: 503\n\nAvg listed price: $5.92  |  Median: $2.81  |  Avg change: +3.8%\n\nTOP GAINERS:\n  ▲ Toby Hernandez: +171.7% ($4.51)\n  ▲ Ronald Acuna Jr.: +138.5% ($4.77)\n  ▲ Wilyer Abreu: +83.2% ($11.49)\n  ▲ Omar Vizquel: +82.0% ($8.61)\n  ▲ Urbano Lugo: +78.8% ($3.04)\n\nTOP LOSERS:\n  ▼ Robert Perez: -84.8% ($7.99)\n  ▼ Edgmer Escalona: -73.9% ($5.99)\n\nANOMALIES (18):\n  ⚠ Alex Cabrera: Price moved +52.7%\n  ⚠ Jose Lopez: Price moved +52.1%\n  ⚠ Manny Trillo: Price moved +70.5%\n  ⚠ Omar Vizquel: Price moved +82.0%\n  ⚠ Alfredo Gonzalez: Price moved +67.7%\n\nVALUE PICKS (cheapest listed):\n  💰 Fred Manrique: $0.77\n  💰 Alvaro Espinoza: $0.86\n  💰 Tony Castillo: $0.86\n  💰 Wilson Alvarez: $0.92\n  💰 Jorge Rondon: $0.99\n"
+  "narrative": {
+    "headline": "Venezuelan baseball card market surges with massive gains",
+    "summary": "The market experienced strong positive momentum with an average price increase of 3.82 percent across 503 athletes. Carlos Sanabria led the rally with a staggering 205.1 percent price surge, offsetting rare dips like Jesus Luzardo's correction.",
+    "keyInsights": [
+      "Carlos Sanabria dominated gains with a 205.1 percent price spike and high volatility.",
+      "Jesus Luzardo suffered the steepest drop, falling 58.44 percent.",
+      "Overall market health remains robust with an average card price of 5.91."
+    ],
+    "watchList": [
+      {
+        "name": "Carlos Sanabria",
+        "reason": "Massive momentum and high volatility."
+      },
+      {
+        "name": "Jesus Luzardo",
+        "reason": "Potential buy-low candidate after steep correction."
+      }
+    ],
+    "riskAlerts": [
+      "High volatility in top gainers like Carlos Sanabria warrants caution."
+    ]
+  },
+  "textSummary": "=== VZLA Sports Baseball Market Report ===\nPeriod: 2026-12-18 → 2027-01-01\nBaseball athletes analyzed: 503\n\nAvg listed price: $5.91  |  Median: $2.93  |  Avg change: +3.8%\n\nTOP GAINERS:\n  ▲ Carlos Sanabria: +205.1% ($8.97)\n  ▲ Jesus Rodriguez: +107.7% ($5.13)\n  ▲ Gregor Blanco: +104.5% ($3.19)\n  ▲ Cesar Izturis: +95.5% ($6.45)\n  ▲ Omar Vizquel: +72.1% ($12.36)\n\nTOP LOSERS:\n  ▼ Jesus Luzardo: -58.4% ($2.56)\n\nANOMALIES (16):\n  ⚠ Jose Lopez: Price moved +55.5%\n  ⚠ Omar Vizquel: Price moved +72.1%\n  ⚠ Brusdar Graterol: Price moved +53.6%\n  ⚠ Carlos Narvaez: Price moved +68.1%\n  ⚠ Carlos Sanabria: Price moved +205.1%\n\nVALUE PICKS (cheapest listed):\n  💰 Fred Manrique: $0.77\n  💰 Luis Sojo: $0.85\n  💰 Tony Castillo: $0.86\n  💰 Juan Castillo: $0.88\n  💰 Oscar Azocar: $0.93\n\nAI NARRATIVE:\nVenezuelan baseball card market surges with massive gains\n\nThe market experienced strong positive momentum with an average price increase of 3.82 percent across 503 athletes. Carlos Sanabria led the rally with a staggering 205.1 percent price surge, offsetting rare dips like Jesus Luzardo's correction."
 }
