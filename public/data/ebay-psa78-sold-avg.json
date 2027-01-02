@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2027-01-01T07:30:28.457Z",
+    "updatedAt": "2027-01-02T06:58:09.913Z",
     "source": "eBay public sold listings (HTML scrape, LH_Sold=1)",
     "note": "PSA 7 + PSA 8 sold comps. Two queries per athlete. Strict per-grade title filter. Taguchi winsorized mean. USD via CBSA.",
     "targetGrades": [
@@ -8,8 +8,8 @@
       8
     ],
     "batchInfo": {
-      "startIdx": 456,
-      "endIdx": 464,
+      "startIdx": 0,
+      "endIdx": 8,
       "totalAthletes": 464
     },
     "maxPages": 3,
@@ -27,7 +27,7 @@
     },
     "fx": {
       "source": "CBSA Exchange Rates API",
-      "asOf": "2027-01-02T00:00:00.000Z"
+      "asOf": "2027-01-03T00:00:00.000Z"
     }
   },
   "Adbert Alzolay": {
@@ -58,7 +58,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:07:18.424Z"
+    "erroredAt": "2027-01-02T06:58:25.511Z"
   },
   "Adrian Sanchez": {
     "psa7": {
@@ -88,7 +88,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:07:40.514Z"
+    "erroredAt": "2027-01-02T06:58:48.209Z"
   },
   "Al Pedrique": {
     "psa7": {
@@ -118,7 +118,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:08:01.601Z"
+    "erroredAt": "2027-01-02T06:59:11.192Z"
   },
   "Albert Suarez": {
     "psa7": {
@@ -148,7 +148,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:08:23.782Z"
+    "erroredAt": "2027-01-02T06:59:31.862Z"
   },
   "Alberto Callaspo": {
     "psa7": {
@@ -178,7 +178,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:08:47.046Z"
+    "erroredAt": "2027-01-02T06:59:52.252Z"
   },
   "Alberto Gonzalez": {
     "psa7": {
@@ -208,7 +208,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:09:08.499Z"
+    "erroredAt": "2027-01-02T07:00:15.290Z"
   },
   "Alcides Escobar": {
     "psa7": {
@@ -238,7 +238,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:09:29.947Z"
+    "erroredAt": "2027-01-02T07:00:35.893Z"
   },
   "Alejandro Freire": {
     "psa7": {
@@ -268,7 +268,7 @@
       "lastKnownSoldAt": null
     },
     "error": "eBay fetch failed (403)",
-    "erroredAt": "2026-12-04T21:09:52.710Z"
+    "erroredAt": "2027-01-02T07:00:56.505Z"
   },
   "Alejandro Machado": {
     "psa7": {
